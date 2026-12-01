@@ -120,6 +120,7 @@ test("Unicode block and undo are idempotent, retrying SHA conflicts preserves ot
     added_at: "2026-11-30T12:00:00Z",
   };
   const transport: typeof fetch = async (url, init) => {
+    assert.equal(init?.redirect, "manual");
     assert.equal(
       new Headers(init?.headers).get("Authorization"),
       "Bearer test-pat",

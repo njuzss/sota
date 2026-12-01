@@ -113,7 +113,7 @@ export async function handleRequest(
       const read = await transport(contents + "?ref=main", {
         headers: ghHeaders,
         cache: "no-store",
-        redirect: "error",
+        redirect: "manual",
       });
       if (!read.ok) throw new ApiError(502, "读取 GitHub 偏好文件失败");
       const file = (await read.json()) as {
@@ -140,7 +140,7 @@ export async function handleRequest(
       };
       const write = await transport(contents, {
         method: "PUT",
-        redirect: "error",
+        redirect: "manual",
         headers: { ...ghHeaders, "Content-Type": "application/json" },
         body: JSON.stringify({
           message: "Update trending project preferences",
