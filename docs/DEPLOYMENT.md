@@ -43,7 +43,7 @@ https://docs.github.com/en/pages/getting-started-with-github-pages/using-custom-
 
 4. 在 GitHub Actions 的仓库 **Variables** 中设置 `VITE_PREFERENCES_WORKER_ORIGIN`，值为部署输出中的 HTTPS origin（无路径、无末尾斜线）。此变量只包含公开地址。手动运行一次 Deploy SOTA 将地址编入网页。Worker 的 `ALLOWED_ORIGINS` 默认允许 `https://njuzss.github.io`；使用自定义域时改为对应 origin 后重新部署。
 5. 打开「热门项目 → 项目黑名单」，点击「同步最新黑名单」验证管理员口令及 GitHub 读取。拉黑一次再撤销，检查 GitHub 产生两次文件变更，以及管理页读回的状态。使用独立 PAT 写入会触发偏好路径上的 Pages 发布。浏览器标签页在云端确认后立即更新；其他设备可点击同步，或在自动出版后刷新查看快照。
-6. 黑名单文件在 main 可读后，将 [热门项目任务规则](../TASK_PROMPTS.md#3-daily-trending-projects) 的「用户偏好与重复推荐」替换进现有 ChatGPT 云端任务「SOTA V2 · 热门项目」，保留任务中的其余交付规则、时区、调度与启用状态。保存后读回，核对选题开始与每次写入前两次检查及失败停止条件。
+6. 黑名单文件在 main 可读后，将 [热门项目任务规则](../TASK_PROMPTS.md#3-daily-trending-projects) 的「用户偏好与重复推荐」替换进当前已启用、每次新开会话且向 `data/reports/trending/` 交付的 ChatGPT 云端任务，保留任务中的其余交付规则、时区、调度与启用状态。保存后读回，核对选题开始与每次写入前两次检查及失败停止条件。
 
 本地调试可用 `npx wrangler@4 dev --config worker/wrangler.toml --var ALLOWED_ORIGINS:http://127.0.0.1:5173`，在 Vite 启动环境设置 `VITE_PREFERENCES_WORKER_ORIGIN=http://127.0.0.1:8787`。Wrangler 从本地已忽略的 `worker/.dev.vars` 读取 secrets。使用真实 PAT 时本地 Worker 同样写入 main；自动测试使用模拟 GitHub 服务。口令仅在标签页内存中保留，刷新或退出后重新输入。轮换口令或 PAT 时重新执行对应的 secret put。
 
