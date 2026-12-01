@@ -1,0 +1,230 @@
+{
+  "schema_version": 1,
+  "channel": "frontier",
+  "date": "2026-12-01",
+  "generated_at": "2026-12-01T06:02:49.575Z",
+  "title": "每日前沿简报",
+  "summary": "本期最值得关注的方向是小型开放模型、多模态检索与工程化智能体的能力进展：Mistral、IBM、Ai2 和 NVIDIA 公布了新模型或可复用训练流程。OpenAI 提出超智能能力阈值与共同安全标准，GitHub 在开发者自动化与通知系统方面持续更新。中国11月两套制造业 PMI 调查显示景气分化；医学方面，NIH RNA 技术挑战赛推进，同时关注 IL-6 抑制剂随机试验的阴性证据。",
+  "items": [
+    {
+      "title": "OpenAI 提议制定共同的前沿 AI 能力阈值和安全标准",
+      "summary": "OpenAI 在11月30日公开提出围绕超智能能力阈值和安全保障建立行业共通标准，并强调人类应持续控制 AI 系统的发展方向。该文提出方向性原则，而不是已经生效的行业监管制度。",
+      "why_it_matters": "前沿实验室之间的竞争和安全治理正在从企业自律转向可比较的能力门槛与监控机制。",
+      "category": "AI",
+      "tags": [
+        "AI safety",
+        "Governance"
+      ],
+      "source_name": "OpenAI",
+      "source_url": "https://openai.com/index/people-must-remain-in-control-of-the-future/",
+      "image_url": null,
+      "published_at": "2026-11-30T00:00:00Z",
+      "evidence": "strong",
+      "extra": {}
+    },
+    {
+      "title": "Mistral 发布开源多模态嵌入模型 Clipstral",
+      "summary": "Mistral 11月30日公布1.24B参数的 Clipstral，统一处理图像、视频与多语言文本嵌入，并以 Apache 2.0 发布权重和推理代码。官方展示了37项检索与分类基准，领先性结论仍需独立评测。",
+      "why_it_matters": "可本地部署的跨媒体语义检索底座有助于构建视频搜索、图片管理及多模态 RAG。",
+      "category": "OPEN_SOURCE",
+      "tags": [
+        "Mistral",
+        "Multimodal",
+        "Embeddings"
+      ],
+      "source_name": "Mistral AI",
+      "source_url": "https://mistral.ai/news/mistral-multimodal-embed/",
+      "image_url": null,
+      "published_at": "2026-11-30T00:00:00Z",
+      "evidence": "moderate",
+      "extra": {}
+    },
+    {
+      "title": "IBM 发布 Granite Docling V2 小型文档转换模型",
+      "summary": "IBM 于11月30日发布 Granite Docling V2 500M 和 2B 两个紧凑视觉语言模型，旨在单步提取文档层级、表格、公式和阅读顺序。官方称500M版本可在特定测试设备上达到每秒18.49页，需注意测试条件。",
+      "why_it_matters": "文档预处理直接决定 RAG、企业知识库及 Agent 是否获得结构正确的上下文。",
+      "category": "AI",
+      "tags": [
+        "IBM Granite",
+        "Document parsing",
+        "RAG"
+      ],
+      "source_name": "IBM Granite / Hugging Face",
+      "source_url": "https://huggingface.co/blog/ibm-granite/granite-docling-v2-compact-vision-language-models",
+      "image_url": null,
+      "published_at": "2026-11-30T00:00:00Z",
+      "evidence": "moderate",
+      "extra": {}
+    },
+    {
+      "title": "Ai2 发布完整开放训练过程的小模型系列 Olmicro",
+      "summary": "Allen Institute for AI 推出275M到2.7B五个尺度的 Olmicro 模型，公布训练代码、数据、中间检查点及评测。其混合循环与注意力架构支持64K上下文，官方称能显著降低长文本 KV 缓存需求。",
+      "why_it_matters": "完整开放训练配方和大量中间检查点，为低算力模型机制研究与强化学习实验提供了可复现基础。",
+      "category": "OPEN_SOURCE",
+      "tags": [
+        "Ai2",
+        "Open weights",
+        "Hybrid architecture"
+      ],
+      "source_name": "Allen Institute for AI",
+      "source_url": "https://huggingface.co/blog/allenai/olmicro",
+      "image_url": null,
+      "published_at": "2026-11-30T00:00:00Z",
+      "evidence": "strong",
+      "extra": {}
+    },
+    {
+      "title": "Hugging Face 发布2026年秋季开源 AI 生态报告",
+      "summary": "Hugging Face 11月30日发布开源生态观察，覆盖模型、数据集、许可证、机器人和评测增长。报告指出中国实验室的 Qwen、Kimi、DeepSeek 等模型在平台最受欢迎开放模型中占重要位置，属于平台口径而非全市场统计。",
+      "why_it_matters": "提供观察全球开放模型技术扩散、社区重心及机器人数据生态的直接平台数据。",
+      "category": "TECH",
+      "tags": [
+        "Hugging Face",
+        "Open ecosystem",
+        "China AI"
+      ],
+      "source_name": "Hugging Face",
+      "source_url": "https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026",
+      "image_url": null,
+      "published_at": "2026-11-30T00:00:00Z",
+      "evidence": "strong",
+      "extra": {}
+    },
+    {
+      "title": "NVIDIA 公开可验证奖励训练浏览器操作 Agent 的流程",
+      "summary": "NVIDIA 开发者博客展示利用 Nemotron 3.5 Super VL、NeMo Gym 和 NeMo RL 将浏览器支持工单流程改造成可自动评分的训练环境。教程覆盖任务执行、结果验证与微调前后比较，并配有示例代码和数据。",
+      "why_it_matters": "让 Computer Use Agent 具备可重复的回归评估与训练闭环，比仅依靠主观成功案例更利于企业落地。",
+      "category": "AI",
+      "tags": [
+        "Nemotron",
+        "Computer use",
+        "Reinforcement learning"
+      ],
+      "source_name": "NVIDIA Developer Blog",
+      "source_url": "https://developer.nvidia.com/blog/post-train-nvidia-nemotron-3-5-super-vl-for-specialized-computer-use-agents",
+      "image_url": null,
+      "published_at": null,
+      "evidence": "moderate",
+      "extra": {}
+    },
+    {
+      "title": "AWS 介绍微调计算量测量与欧盟 AI 法案合规流程",
+      "summary": "AWS 发布工程方案，结合 SageMaker AI 与开源 Fine-Tuning FLOPs Meter 记录 LLM 微调计算量，帮助团队评估欧盟 AI 法案适用要求并保存审计信息。示例属于 AWS 的实现建议，并非监管机构的合规认证。",
+      "why_it_matters": "模型微调工作流正逐渐把可追溯计算账本与合规证据生成集成到流水线。",
+      "category": "TECH",
+      "tags": [
+        "SageMaker",
+        "EU AI Act",
+        "MLOps"
+      ],
+      "source_name": "AWS Machine Learning Blog",
+      "source_url": "https://aws.amazon.com/blogs/machine-learning/navigating-eu-ai-act-requirements-for-llm-fine-tuning-on-amazon-sagemaker-ai/",
+      "image_url": null,
+      "published_at": null,
+      "evidence": "moderate",
+      "extra": {}
+    },
+    {
+      "title": "GitHub Copilot for JetBrains 预览定时自动化任务",
+      "summary": "GitHub 于11月30日更新 JetBrains 插件，加入自动创建和定期运行任务的预览能力，同时增加自选模型和代码变更审查等改进。自动化为预览功能，具体可用性依赖产品版本与权限。",
+      "why_it_matters": "编程智能体正在从会话中按需执行转向集成 IDE 的定时任务与持续协作。",
+      "category": "TECH",
+      "tags": [
+        "GitHub Copilot",
+        "JetBrains",
+        "Automation"
+      ],
+      "source_name": "GitHub Changelog",
+      "source_url": "https://github.blog/changelog/2026-11-30-automation-and-more-in-github-copilot-for-jetbrains/",
+      "image_url": null,
+      "published_at": "2026-11-30T00:00:00Z",
+      "evidence": "strong",
+      "extra": {}
+    },
+    {
+      "title": "GitHub 12月1日起逐步调整通知订阅规则",
+      "summary": "GitHub 11月24日预告将自12月1日起用约一周迁移通知系统，以统一订阅行为并修复意外通知。变更分批推进，不能推断所有用户今日已经切换。",
+      "why_it_matters": "大型仓库和开发团队的评论、Issue 与 PR 事件通知可能出现可感知变化。",
+      "category": "TECH",
+      "tags": [
+        "GitHub",
+        "Notifications",
+        "Workflow"
+      ],
+      "source_name": "GitHub Changelog",
+      "source_url": "https://github.blog/changelog/2026-11-24-more-predictable-notifications-on-github-com/",
+      "image_url": null,
+      "published_at": "2026-11-24T00:00:00Z",
+      "evidence": "strong",
+      "extra": {}
+    },
+    {
+      "title": "中国11月民间制造业 PMI 降至51.6",
+      "summary": "12月1日公布的 RatingDog / S&P Global 制造业 PMI 从10月52.0回落到11月51.6，仍处于扩张区间。该调查样本与国家统计局官方制造业 PMI 不同，不能混同或简单认定冲突。",
+      "why_it_matters": "不同企业样本之间的景气差异是理解中国出口驱动与内需复苏不均衡的重要信号。",
+      "category": "MACRO",
+      "tags": [
+        "China PMI",
+        "Manufacturing",
+        "S&P Global"
+      ],
+      "source_name": "Reuters / RatingDog PMI",
+      "source_url": "https://www.reuters.com/world/china/china-factory-activity-expands-slowest-pace-3-months-private-pmi-shows-2026-12-01/",
+      "image_url": null,
+      "published_at": "2026-12-01T01:49:06Z",
+      "evidence": "moderate",
+      "extra": {}
+    },
+    {
+      "title": "国家统计局11月制造业 PMI 49.4，非制造业49.7",
+      "summary": "国家统计局11月30日公布11月制造业 PMI 49.4，比上月上升0.1个百分点；非制造业商务活动指数49.7，综合 PMI 产出指数50.0。总体制造业仍处收缩区间，综合产出指数重回临界点。",
+      "why_it_matters": "对官方经济政策、产业链订单与利率预期的分析，应结合官方调查与民间制造业调查的结构差异。",
+      "category": "CHINA",
+      "tags": [
+        "NBS",
+        "PMI",
+        "Macro"
+      ],
+      "source_name": "国家统计局",
+      "source_url": "https://www.stats.gov.cn/sj/zxfbhjd/202611/t20261130_1965955.html",
+      "image_url": null,
+      "published_at": "2026-11-30T00:00:00Z",
+      "evidence": "strong",
+      "extra": {}
+    },
+    {
+      "title": "NIH 启动 RNA 疾病治疗新技术挑战赛下一阶段",
+      "summary": "美国国立卫生研究院的 Targeting RNA in Disease with Novel Technologies 挑战赛第二阶段首个环节于12月1日开放提交，围绕新的 RNA 靶向治疗技术和可推广方案。该项目属于研究资助及创新竞赛，不代表相关疗法已证明有效。",
+      "why_it_matters": "RNA 定向干预技术仍在快速扩展，新的挑战赛可能推动递送平台与治疗机制的早期创新。",
+      "category": "MEDICINE",
+      "tags": [
+        "NIH",
+        "RNA therapeutics",
+        "Research funding"
+      ],
+      "source_name": "National Institutes of Health",
+      "source_url": "https://www.nih.gov/challenges/targeting-rna-disease-novel-technologies-trdnt-challenge-phase-ii-stage-i",
+      "image_url": null,
+      "published_at": null,
+      "evidence": "strong",
+      "extra": {}
+    },
+    {
+      "title": "NEJM 随机试验：IL-6 抑制剂未显著降低高风险患者心血管事件",
+      "summary": "11月7日发表的随机双盲安慰剂对照研究测试 ziltivekimab 治疗合并动脉粥样硬化性心血管病、慢性肾病和炎症升高的患者。试验未发现心血管事件风险显著下降，属于值得关注的阴性结果，而非治疗获益证据。",
+      "why_it_matters": "高质量阴性随机试验有助于避免依据生物标志物改善过度推断临床终点获益。",
+      "category": "MEDICINE",
+      "tags": [
+        "IL-6",
+        "Cardiovascular",
+        "RCT"
+      ],
+      "source_name": "New England Journal of Medicine",
+      "source_url": "https://www.nejm.org/doi/full/10.1056/NEJMoa2612126",
+      "image_url": null,
+      "published_at": "2026-11-07T00:00:00Z",
+      "evidence": "strong",
+      "extra": {}
+    }
+  ]
+}
