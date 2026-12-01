@@ -13,11 +13,12 @@ const routes = [
   "archive",
   "search",
   "settings",
+  "preferences",
   ...manifest.dates.map((date) => `day/${date}`),
 ];
 for (const route of routes) {
   if (
-    !/^(frontier|trending|market|archive|search|settings|day\/\d{4}-\d{2}-\d{2})$/.test(
+    !/^(frontier|trending|market|archive|search|settings|preferences|day\/\d{4}-\d{2}-\d{2})$/.test(
       route,
     )
   )

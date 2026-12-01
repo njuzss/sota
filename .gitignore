@@ -17,3 +17,8 @@ web/public/data/
 web/public/data.previous/
 web/public/.publication-*/
 data/reports/**/*.tmp
+!data/preferences/
+data/preferences/*
+!data/preferences/trending.json
+.dev.vars*
+.wrangler/

@@ -2,6 +2,7 @@ import { readFile, readdir } from "node:fs/promises";
 import { join, relative, resolve } from "node:path";
 import type { RawReport, SourceAdapter, SourceArtifact } from "./contracts.js";
 import { reportName } from "./adapters.js";
+import { projectIds, type EditionPolicies } from "./trending-preferences.js";
 import { hash, parseReport } from "./parser.js";
 
 export type ReportError = { source_id: string; error: string };
@@ -13,6 +14,7 @@ export class ReportDirectoryAdapter implements SourceAdapter {
   constructor(
     readonly root: string,
     private fixtureHashes = new Set<string>(),
+    private policies?: EditionPolicies,
   ) {
     this.root = resolve(root);
     this.scope = `repository:${this.root}`;
@@ -48,6 +50,15 @@ export class ReportDirectoryAdapter implements SourceAdapter {
           const { report } = parseReport(text);
           if (report.channel !== meta.channel || report.date !== meta.date)
             throw new Error("目录/文件名与 JSON channel/date 不一致");
+          const blocked = this.policies?.get(id);
+          if (blocked === null)
+            throw new Error("无法验证这份稿件提交时的热门项目偏好");
+          if (report.channel === "trending" && blocked?.size) {
+            for (const item of report.items) {
+              const match = projectIds(item).find((key) => blocked.has(key));
+              if (match) throw new Error(`稿件提交时项目已被屏蔽：${match}`);
+            }
+          }
           this.payloads.set(id, text);
           artifacts.push({
             id,

@@ -4,6 +4,7 @@ on:
     branches: [main]
     paths:
       - "data/reports/**"
+      - "data/preferences/**"
       - "src/**"
       - "web/**"
       - "scripts/**"
@@ -51,6 +52,7 @@ jobs:
         id: pages
       - run: npm run build
         env:
+          VITE_PREFERENCES_WORKER_ORIGIN: ${{ vars.VITE_PREFERENCES_WORKER_ORIGIN }}
           PAGES_BASE_PATH: ${{ steps.pages.outputs.base_path }}/
       - uses: actions/upload-pages-artifact@v4
         with:

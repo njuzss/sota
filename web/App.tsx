@@ -41,6 +41,11 @@ const timeLabel = (date: string | null) =>
     : "尚未同步";
 const text = (value: unknown) => (typeof value === "string" ? value : "");
 
+import {
+  PreferencesProvider,
+  PreferencesPage,
+  ProjectAction,
+} from "./trending-preferences";
 import { api } from "./publication-client";
 
 function useApi<T>(path: string) {
@@ -81,7 +86,7 @@ function ScrollToPage() {
 }
 export function App() {
   return (
-    <>
+    <PreferencesProvider>
       <ScrollToPage />
       <a className="skip-link" href="#main">
         跳到正文
@@ -131,6 +136,7 @@ export function App() {
             <Route path="/day/:date" element={<DayPage />} />
             <Route path="/archive" element={<ArchivePage />} />
             <Route path="/search" element={<SearchPage />} />
+            <Route path="/preferences" element={<PreferencesPage />} />
             <Route path="/settings" element={<SettingsPage />} />
             {channels.map((c) => (
               <Route
@@ -161,7 +167,7 @@ export function App() {
           </p>
         </footer>
       </div>
-    </>
+    </PreferencesProvider>
   );
 }
 function DayPage() {
@@ -332,11 +338,13 @@ function Item({
   item,
   lead = false,
   pick = false,
+  trending = false,
   prefix = "",
 }: {
   item: PublishedItem;
   lead?: boolean;
   pick?: boolean;
+  trending?: boolean;
   prefix?: string;
 }) {
   const [imageFailed, setImageFailed] = useState(false);
@@ -398,6 +406,7 @@ function Item({
         ) : (
           <span>{item.source_name || "来源未提供"}</span>
         )}
+        {trending && <ProjectAction item={item} />}
         {item.published_at && (
           <time dateTime={item.published_at}>
             {timeLabel(item.published_at)}
@@ -439,6 +448,11 @@ function ReportSection({
           {info.name}
           <small>{info.english}</small>
         </h2>
+        {channel === "trending" && !prefix && (
+          <Link className="pref-link" to="/preferences">
+            项目黑名单
+          </Link>
+        )}
         <span className="section-count">
           {report
             ? channel === "market"
@@ -469,6 +483,9 @@ function ReportSection({
                     key={item.id}
                     item={item}
                     prefix={prefix}
+                    trending={
+                      channel === "trending" && report.source_type !== "fixture"
+                    }
                     pick={
                       report.body.channel === "trending" &&
                       report.body.top_picks.some(
@@ -783,6 +800,11 @@ function ChannelPage({ channel }: { channel: Channel }) {
             ? "按日期阅读市场观察"
             : `${data.reports.reduce((s, r) => s + r.items.length, 0)} 条内容`}
         </p>
+        {channel === "trending" && (
+          <Link className="pref-link" to="/preferences">
+            项目黑名单
+          </Link>
+        )}
       </PageTitle>
       {!data.reports.length && (
         <p className="empty-state">该频道还没有日报。</p>
@@ -878,6 +900,11 @@ function SettingsPage() {
       <PageTitle english="PUBLICATION STATUS" title="云端出版状态">
         <p>已出版的日报随时可读。新稿件由云端发布流程更新。</p>
       </PageTitle>
+      <p>
+        <Link className="pref-link" to="/preferences">
+          管理热门项目黑名单 ↗
+        </Link>
+      </p>
       <dl className="settings-details">
         <div>
           <dt>出版方式</dt>

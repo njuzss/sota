@@ -76,3 +76,9 @@ npm run migrate -- --source /Users/zss/ai/docs/personal-hot --out data/reports -
 沿用 BrowserRouter 的阅读 URL，为已存在的日期与固定页面生成真实 HTML 目录入口。已知深链接刷新不依赖 SPA 重写；未知路径由 Pages 404.html 显示空态，HTTP 仍为 404。详见 docs/ARCHITECTURE.md 和 docs/VALIDATION.md。
 
 AIHOT 仅为旧版展示思路参考；未引入采集/模型流水线、PostgreSQL、队列或后台服务。旧 njuzss/ai、原始 Drive/本地源稿及既有任务保持不变，可回退。docs/V1_REQUIREMENTS.md 仅为历史参考，当前正式链路以本仓库 REQUIREMENTS.md 为准。
+
+## 热门项目黑名单
+
+在热门项目卡片点击「不再推荐」，第一次操作时输入管理员口令。云端确认后，同一项目的卡片提供「撤销不再推荐」。「热门项目 → 项目黑名单」可查看列表、同步 GitHub 最新状态或恢复推荐。偏好影响后续选题，已出版的日报仍可按原文阅读。
+
+黑名单保存在本公开仓库 main 分支的 `data/preferences/trending.json`。日常阅读只需静态快照，管理员写入通过 Cloudflare Worker。偏好和提交历史公开可读。部署步骤见 [偏好服务部署](docs/DEPLOYMENT.md#热门项目偏好服务)。生产者使用 [热门项目任务规则](TASK_PROMPTS.md#3-daily-trending-projects)。

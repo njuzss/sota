@@ -49,6 +49,8 @@ export function createPublicationClient(
     let result: unknown;
     if (url.pathname === "/api/archive")
       result = await resource("archive.json");
+    else if (url.pathname === "/api/preferences/trending")
+      result = await resource("preferences/trending.json");
     else if (url.pathname === "/api/status") {
       const status = await load<AppStatus>(`${index.root}/status.json`);
       result = {

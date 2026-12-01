@@ -1,0 +1,12 @@
+name = "sota-trending-preferences"
+main = "index.ts"
+compatibility_date = "2026-11-01"
+workers_dev = true
+preview_urls = false
+
+[vars]
+ALLOWED_ORIGINS = "https://njuzss.github.io"
+
+[dev]
+ip = "127.0.0.1"
+local_protocol = "http"

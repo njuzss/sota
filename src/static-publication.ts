@@ -1,4 +1,5 @@
-import { mkdir, writeFile } from "node:fs/promises";
+import { parsePreferences } from "./trending-preferences.js";
+import { mkdir, readFile, writeFile } from "node:fs/promises";
 import { join } from "node:path";
 import {
   CHANNELS,
@@ -91,10 +92,12 @@ export async function exportPublication(
       tokens: ftsWords(row.tokens),
     });
   }
-  const revision = hash(JSON.stringify({ days, documents, errors })).slice(
-    0,
-    24,
+  const preferences = parsePreferences(
+    JSON.parse(await readFile("data/preferences/trending.json", "utf8")),
   );
+  const revision = hash(
+    JSON.stringify({ days, documents, errors, preferences }),
+  ).slice(0, 24);
   const root = `revisions/${revision}`;
   const output = join(destination, root);
   const json = async (path: string, value: unknown) => {
@@ -103,6 +106,7 @@ export async function exportPublication(
     await writeFile(target, JSON.stringify(value));
   };
   for (const day of days) await json(`day/${day.date}.json`, day);
+  await json("preferences/trending.json", preferences);
   await json("archive.json", { days: archive });
   const shards: SearchShard[] = [];
   for (const channel of channels) {

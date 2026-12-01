@@ -1,14 +1,24 @@
 import "dotenv/config";
 import { resolve } from "node:path";
+import { committedTrendingPolicy } from "./trending-policy.js";
 import { buildPublication } from "../src/build-publication.js";
 const demo = process.argv.includes("--demo");
 const source = resolve(
   demo ? "fixtures/reports" : process.env.SOURCE_DIR || "data/reports",
 );
-const { result, manifest } = await buildPublication(source, "web/public/data", {
-  demo,
-  allowEmpty: !demo || process.argv.includes("--allow-empty"),
-});
+const policies =
+  !demo && process.env.BUILD_COMMIT && source === resolve("data/reports")
+    ? committedTrendingPolicy(process.cwd(), process.env.BUILD_COMMIT)
+    : undefined;
+const { result, manifest } = await buildPublication(
+  source,
+  "web/public/data",
+  {
+    demo,
+    allowEmpty: !demo || process.argv.includes("--allow-empty"),
+  },
+  policies,
+);
 console.log(
   JSON.stringify({
     reports: result.imported,

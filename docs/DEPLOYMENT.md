@@ -28,3 +28,24 @@ https://docs.github.com/en/pages/getting-started-with-github-pages/using-custom-
 - 部署失败到 Actions 查日志并重跑。静态页面只能呈现上一次生效版本，不自动检测尚未生效的新失败。
 - 回退代码/日报：在 njuzss/sota 对问题提交执行 git revert 并推送 main，让工作流重建。原稿 Git 历史可恢复；不删除 Drive 原件或旧项目。
 - 任务交付回退需用户确认，恢复其保留的旧 Prompt 与来源。新站验证稳定之前，旧本地服务不主动停用。
+
+## 热门项目偏好服务
+
+1. 先把本版代码及初始 `data/preferences/trending.json` 合入 `njuzss/sota` 的 `main`。文件是唯一持久化来源，保留已有条目。Worker 遇到缺失、未知版本或损坏文件时会返回错误。
+2. 在 Cloudflare 选择要部署的账户。在 GitHub 创建仅对 `njuzss/sota` 有 Contents 读写权限的 fine-grained PAT。为管理员另生成高熵随机口令，并保存在密码管理器。Worker 使用固定仓库、分支和文件路径。管理员在浏览器只输入管理员口令。
+3. 在仓库根目录运行以下命令，通过 Wrangler 的交互式安全输入设置两个 Worker secrets。首次部署至 secrets 配好之前，API 返回服务未配置。
+
+   ```sh
+   npx wrangler@4 deploy --config worker/wrangler.toml
+   npx wrangler@4 secret put GITHUB_TOKEN --config worker/wrangler.toml
+   npx wrangler@4 secret put ADMIN_TOKEN --config worker/wrangler.toml
+   ```
+
+4. 在 GitHub Actions 的仓库 **Variables** 中设置 `VITE_PREFERENCES_WORKER_ORIGIN`，值为部署输出中的 HTTPS origin（无路径、无末尾斜线）。此变量只包含公开地址。手动运行一次 Deploy SOTA 将地址编入网页。Worker 的 `ALLOWED_ORIGINS` 默认允许 `https://njuzss.github.io`；使用自定义域时改为对应 origin 后重新部署。
+5. 打开「热门项目 → 项目黑名单」，点击「同步最新黑名单」验证管理员口令及 GitHub 读取。拉黑一次再撤销，检查 GitHub 产生两次文件变更，以及管理页读回的状态。使用独立 PAT 写入会触发偏好路径上的 Pages 发布。浏览器标签页在云端确认后立即更新；其他设备可点击同步，或在自动出版后刷新查看快照。
+6. 黑名单文件在 main 可读后，将 [热门项目任务规则](../TASK_PROMPTS.md#3-daily-trending-projects) 的「用户偏好与重复推荐」替换进现有 ChatGPT 云端任务「SOTA V2 · 热门项目」，保留任务中的其余交付规则、时区、调度与启用状态。保存后读回，核对选题开始与每次写入前两次检查及失败停止条件。
+
+本地调试可用 `npx wrangler@4 dev --config worker/wrangler.toml --var ALLOWED_ORIGINS:http://127.0.0.1:5173`，在 Vite 启动环境设置 `VITE_PREFERENCES_WORKER_ORIGIN=http://127.0.0.1:8787`。Wrangler 从本地已忽略的 `worker/.dev.vars` 读取 secrets。使用真实 PAT 时本地 Worker 同样写入 main；自动测试使用模拟 GitHub 服务。口令仅在标签页内存中保留，刷新或退出后重新输入。轮换口令或 PAT 时重新执行对应的 secret put。
+
+
+正式 Pages 构建还会沿 main 的提交顺序读取每份热门项目稿件交付时的黑名单。即使生产者漏检，命中项目的该期热门稿也会进入「出版状态 → 解析失败」，同日其他有效频道继续出版。修正该份稿件后可重新出版。以后拉黑或解除某个项目仅改变新交付的校验规则。该检查使用部署工作流全量 checkout 的 `BUILD_COMMIT`；普通本地预览可在完整克隆中设置同一变量复现。

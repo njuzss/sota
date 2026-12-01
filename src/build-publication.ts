@@ -1,3 +1,4 @@
+import type { EditionPolicies } from "./trending-preferences.js";
 import { resolve } from "node:path";
 import { mkdir, mkdtemp, rename, rm } from "node:fs/promises";
 import { Store } from "./db.js";
@@ -11,6 +12,7 @@ export async function buildPublication(
   source: string,
   output: string,
   options = { demo: false, allowEmpty: false },
+  policies?: EditionPolicies,
 ) {
   output = resolve(output);
   const parent = resolve(output, "..");
@@ -20,7 +22,11 @@ export async function buildPublication(
   try {
     const adapter = options.demo
       ? new FileSystemAdapter(source, "fixture")
-      : new ReportDirectoryAdapter(source, await knownFixtureHashes());
+      : new ReportDirectoryAdapter(
+          source,
+          await knownFixtureHashes(),
+          policies,
+        );
     if (options.demo) {
       const scan = adapter.scan.bind(adapter);
       adapter.scan = async () => {
