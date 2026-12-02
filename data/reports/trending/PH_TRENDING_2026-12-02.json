@@ -1,0 +1,328 @@
+{
+  "schema_version": 1,
+  "channel": "trending",
+  "date": "2026-12-02",
+  "generated_at": "2026-12-02T04:47:41.855Z",
+  "title": "Daily Trending Projects",
+  "summary": "今日观察到编码技能、CLI 化与研发运维智能体持续受到关注，同时视频剪辑、知识管理和本地推理也值得试用。热度采用 GitHub Trending 日榜快照，非精确滚动24小时增长；暂未独立核实其他社区热度。",
+  "top_picks": [
+    "cathrynlavery/diagram-design",
+    "HKUDS/CLI-Anything",
+    "Tracer-Cloud/opensre"
+  ],
+  "items": [
+    {
+      "title": "cathrynlavery/diagram-design",
+      "summary": "面向编码助手的图解设计技能，支持独立 HTML/SVG 图表。",
+      "why_it_matters": "适合架构文档与技术汇报。",
+      "category": "Agent Skills",
+      "tags": [
+        "图解",
+        "Codex",
+        "SVG"
+      ],
+      "source_name": "GitHub",
+      "source_url": "https://github.com/cathrynlavery/diagram-design",
+      "image_url": null,
+      "published_at": null,
+      "evidence": null,
+      "extra": {
+        "repo": "cathrynlavery/diagram-design",
+        "github_stars": 77197,
+        "stars_growth": "+897 today",
+        "trend_signal": "GitHub Trending 日榜；榜单显示新增 897 stars",
+        "language": "HTML",
+        "recommendation_type": "new_discovery",
+        "last_recommended_at": null,
+        "repeat_reason": null,
+        "trend_source_url": "https://github.com/trending"
+      }
+    },
+    {
+      "title": "HKUDS/CLI-Anything",
+      "summary": "将软件能力包装为智能体可操作的命令行接口。",
+      "why_it_matters": "可研究已有桌面工具如何接入 Agent 工作流。",
+      "category": "CLI",
+      "tags": [
+        "CLI",
+        "Agent"
+      ],
+      "source_name": "GitHub",
+      "source_url": "https://github.com/HKUDS/CLI-Anything",
+      "image_url": null,
+      "published_at": null,
+      "evidence": null,
+      "extra": {
+        "repo": "HKUDS/CLI-Anything",
+        "github_stars": 69463,
+        "stars_growth": "+618 today",
+        "trend_signal": "GitHub Trending 日榜；榜单显示新增 618 stars",
+        "language": "Python",
+        "recommendation_type": "new_discovery",
+        "last_recommended_at": null,
+        "repeat_reason": null,
+        "trend_source_url": "https://github.com/trending"
+      }
+    },
+    {
+      "title": "Tracer-Cloud/opensre",
+      "summary": "针对 CI/CD 可靠性的开源智能体。",
+      "why_it_matters": "适合研究流水线故障诊断和研发运维自动化。",
+      "category": "DevOps",
+      "tags": [
+        "CI/CD",
+        "SRE"
+      ],
+      "source_name": "GitHub",
+      "source_url": "https://github.com/Tracer-Cloud/opensre",
+      "image_url": null,
+      "published_at": null,
+      "evidence": null,
+      "extra": {
+        "repo": "Tracer-Cloud/opensre",
+        "github_stars": 17343,
+        "stars_growth": "+314 today",
+        "trend_signal": "GitHub Trending 日榜；榜单显示新增 314 stars",
+        "language": "Python",
+        "recommendation_type": "new_discovery",
+        "last_recommended_at": null,
+        "repeat_reason": null,
+        "trend_source_url": "https://github.com/trending"
+      }
+    },
+    {
+      "title": "mvanhorn/last30days-skill",
+      "summary": "聚合多个社区和网页的近期讨论，形成研究摘要。",
+      "why_it_matters": "可评估其作为趋势简报发现层的价值，仍需独立核验来源。",
+      "category": "Agent Skills",
+      "tags": [
+        "Research",
+        "Skills"
+      ],
+      "source_name": "GitHub",
+      "source_url": "https://github.com/mvanhorn/last30days-skill",
+      "image_url": null,
+      "published_at": null,
+      "evidence": null,
+      "extra": {
+        "repo": "mvanhorn/last30days-skill",
+        "github_stars": 78981,
+        "stars_growth": "+757 today",
+        "trend_signal": "GitHub Trending 日榜；榜单显示新增 757 stars",
+        "language": "Python",
+        "recommendation_type": "new_discovery",
+        "last_recommended_at": null,
+        "repeat_reason": null,
+        "trend_source_url": "https://github.com/trending"
+      }
+    },
+    {
+      "title": "obra/superpowers",
+      "summary": "将软件开发方法论封装为智能体技能体系。",
+      "why_it_matters": "适合比较规划、实现和验证的结构化工作流。",
+      "category": "Agent Skills",
+      "tags": [
+        "Agent",
+        "研发流程"
+      ],
+      "source_name": "GitHub",
+      "source_url": "https://github.com/obra/superpowers",
+      "image_url": null,
+      "published_at": null,
+      "evidence": null,
+      "extra": {
+        "repo": "obra/superpowers",
+        "github_stars": 330630,
+        "stars_growth": "+1022 today",
+        "trend_signal": "GitHub Trending 日榜；榜单显示新增 1022 stars",
+        "language": "Shell",
+        "recommendation_type": "new_discovery",
+        "last_recommended_at": null,
+        "repeat_reason": null,
+        "trend_source_url": "https://github.com/trending"
+      }
+    },
+    {
+      "title": "zhouxiaoka/autoclip",
+      "summary": "本地优先的 AI 视频剪辑工具，提供长视频转短片与字幕等能力。",
+      "why_it_matters": "可测试访谈、家庭视频和课程素材的剪辑效率。",
+      "category": "Creative tools",
+      "tags": [
+        "Video",
+        "MCP"
+      ],
+      "source_name": "GitHub",
+      "source_url": "https://github.com/zhouxiaoka/autoclip",
+      "image_url": null,
+      "published_at": null,
+      "evidence": null,
+      "extra": {
+        "repo": "zhouxiaoka/autoclip",
+        "github_stars": 20241,
+        "stars_growth": "+799 today",
+        "trend_signal": "GitHub Trending 日榜；榜单显示新增 799 stars",
+        "language": "Python",
+        "recommendation_type": "new_discovery",
+        "last_recommended_at": null,
+        "repeat_reason": null,
+        "trend_source_url": "https://github.com/trending"
+      }
+    },
+    {
+      "title": "firecrawl/firecrawl",
+      "summary": "为智能体提供网页内容获取和知识接入能力。",
+      "why_it_matters": "适合评估检索系统的数据采集层。",
+      "category": "Developer tools",
+      "tags": [
+        "Web",
+        "RAG"
+      ],
+      "source_name": "GitHub",
+      "source_url": "https://github.com/firecrawl/firecrawl",
+      "image_url": null,
+      "published_at": null,
+      "evidence": null,
+      "extra": {
+        "repo": "firecrawl/firecrawl",
+        "github_stars": 214591,
+        "stars_growth": "+814 today",
+        "trend_signal": "GitHub Trending 日榜；榜单显示新增 814 stars",
+        "language": "TypeScript",
+        "recommendation_type": "new_discovery",
+        "last_recommended_at": null,
+        "repeat_reason": null,
+        "trend_source_url": "https://github.com/trending"
+      }
+    },
+    {
+      "title": "toeverything/AFFiNE",
+      "summary": "开源知识管理与协作工作空间，兼顾文档和画布。",
+      "why_it_matters": "适合评估个人知识库与项目规划的统一体验。",
+      "category": "Productivity",
+      "tags": [
+        "知识库",
+        "白板"
+      ],
+      "source_name": "GitHub",
+      "source_url": "https://github.com/toeverything/AFFiNE",
+      "image_url": null,
+      "published_at": null,
+      "evidence": null,
+      "extra": {
+        "repo": "toeverything/AFFiNE",
+        "github_stars": 81331,
+        "stars_growth": "+485 today",
+        "trend_signal": "GitHub Trending 日榜；榜单显示新增 485 stars",
+        "language": "TypeScript",
+        "recommendation_type": "new_discovery",
+        "last_recommended_at": null,
+        "repeat_reason": null,
+        "trend_source_url": "https://github.com/trending"
+      }
+    },
+    {
+      "title": "openvinotoolkit/openvino",
+      "summary": "面向模型优化与推理部署的开源工具包。",
+      "why_it_matters": "可用于比较本地硬件推理和模型部署路径。",
+      "category": "AI infrastructure",
+      "tags": [
+        "Inference",
+        "Edge AI"
+      ],
+      "source_name": "GitHub",
+      "source_url": "https://github.com/openvinotoolkit/openvino",
+      "image_url": null,
+      "published_at": null,
+      "evidence": null,
+      "extra": {
+        "repo": "openvinotoolkit/openvino",
+        "github_stars": 13479,
+        "stars_growth": "+164 today",
+        "trend_signal": "GitHub Trending 日榜；榜单显示新增 164 stars",
+        "language": "C++",
+        "recommendation_type": "new_discovery",
+        "last_recommended_at": null,
+        "repeat_reason": null,
+        "trend_source_url": "https://github.com/trending"
+      }
+    },
+    {
+      "title": "jingyaogong/minimind",
+      "summary": "面向小规模语言模型训练的教学项目。",
+      "why_it_matters": "适合理解训练、模型架构与推理的完整链路。",
+      "category": "AI research",
+      "tags": [
+        "LLM",
+        "学习"
+      ],
+      "source_name": "GitHub",
+      "source_url": "https://github.com/jingyaogong/minimind",
+      "image_url": null,
+      "published_at": null,
+      "evidence": null,
+      "extra": {
+        "repo": "jingyaogong/minimind",
+        "github_stars": 74322,
+        "stars_growth": "+699 today",
+        "trend_signal": "GitHub Trending 日榜；榜单显示新增 699 stars",
+        "language": "Python",
+        "recommendation_type": "repeat_hot",
+        "last_recommended_at": "2026-12-01",
+        "repeat_reason": "持续登上今日榜单，仍具入门实验价值。",
+        "trend_source_url": "https://github.com/trending"
+      }
+    },
+    {
+      "title": "google-labs-code/stitch-skills",
+      "summary": "与 Stitch MCP 配合的标准化设计技能集合。",
+      "why_it_matters": "适合测试界面设计到编码的智能体协作。",
+      "category": "Agent Skills",
+      "tags": [
+        "UI",
+        "MCP"
+      ],
+      "source_name": "GitHub",
+      "source_url": "https://github.com/google-labs-code/stitch-skills",
+      "image_url": null,
+      "published_at": null,
+      "evidence": null,
+      "extra": {
+        "repo": "google-labs-code/stitch-skills",
+        "github_stars": 15302,
+        "stars_growth": "+465 today",
+        "trend_signal": "GitHub Trending 日榜；榜单显示新增 465 stars",
+        "language": "TypeScript",
+        "recommendation_type": "repeat_hot",
+        "last_recommended_at": "2026-12-01",
+        "repeat_reason": "今日仍在榜，设计技能对多种编码助手具有复用价值。",
+        "trend_source_url": "https://github.com/trending"
+      }
+    },
+    {
+      "title": "XiaoYouChR/Ghost-Downloader-3",
+      "summary": "开源下载工具。",
+      "why_it_matters": "适合关注桌面软件体验和下载任务管理。",
+      "category": "Desktop apps",
+      "tags": [
+        "下载",
+        "桌面"
+      ],
+      "source_name": "GitHub",
+      "source_url": "https://github.com/XiaoYouChR/Ghost-Downloader-3",
+      "image_url": null,
+      "published_at": null,
+      "evidence": null,
+      "extra": {
+        "repo": "XiaoYouChR/Ghost-Downloader-3",
+        "github_stars": 22773,
+        "stars_growth": "+821 today",
+        "trend_signal": "GitHub Trending 日榜；榜单显示新增 821 stars",
+        "language": "Python",
+        "recommendation_type": "repeat_hot",
+        "last_recommended_at": "2026-12-01",
+        "repeat_reason": "昨日入选后仍有显著榜单新增关注。",
+        "trend_source_url": "https://github.com/trending"
+      }
+    }
+  ]
+}
