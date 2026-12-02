@@ -1,0 +1,115 @@
+{
+  "schema_version": 1,
+  "channel": "market",
+  "date": "2026-12-02",
+  "generated_at": "2026-12-02T15:32:33+08:00",
+  "title": "A股收盘点评",
+  "market_open": true,
+  "indices": [
+    {
+      "name": "上证指数",
+      "code": "000001",
+      "close": null,
+      "change_pct": 0.4
+    },
+    {
+      "name": "深证成指",
+      "code": "399001",
+      "close": null,
+      "change_pct": 0.55
+    },
+    {
+      "name": "创业板指",
+      "code": "399006",
+      "close": null,
+      "change_pct": 0.62
+    },
+    {
+      "name": "科创50",
+      "code": "000688",
+      "close": null,
+      "change_pct": null
+    }
+  ],
+  "metrics": {
+    "turnover": "约1.82万亿元（沪深两市）",
+    "up_count": null,
+    "down_count": null,
+    "limit_up": null,
+    "limit_down": null
+  },
+  "leading_sectors": [
+    {
+      "name": "国产算力与芯片",
+      "reason": "华为算力及算力芯片个股活跃，显示科技主题修复，具体催化尚未独立确认。 "
+    },
+    {
+      "name": "人形机器人及PCB",
+      "reason": "多个相关标的触及涨停，体现科技产业链内部扩散。 "
+    },
+    {
+      "name": "食品饮料",
+      "reason": "部分食品股表现活跃，但不代表整个消费板块同步上涨。"
+    }
+  ],
+  "lagging_sectors": [
+    {
+      "name": "汽车",
+      "reason": "多只整车股回落，板块相对偏弱，具体驱动尚不明确。"
+    }
+  ],
+  "sentiment": {
+    "stage": "缩量修复",
+    "summary": "市场宽度改善，科技方向较强，但量能未确认趋势反转。",
+    "evidence": [
+      "财联社转引收评显示超过3800只股票上涨，科创50涨近2%。",
+      "沪深成交较前日减少813亿元。",
+      "前一交易日创业板跌2.88%，本日反弹幅度仍有限。"
+    ]
+  },
+  "analysis": "已确认事实：12月2日三大指数收涨，市场探底回升，国产算力、机器人及PCB表现较活跃。澎湃新闻早间报道央行开展7060亿元隔夜逆回购，利率1.25%；该数字为操作规模而非净投放。两融早间披露融资余额增加155.32亿元，不代表当日收盘资金流向。市场解释：成长方向反弹可能与前日大跌后的风险偏好修复有关，但缩量意味着持续性仍需验证。推断：若科技主线不能吸引增量成交，轮动可能加快。不确定性：精确收盘点位、涨跌停及涨跌家数未获可靠一致数据，部分复盘网页疑似沿用昨日行情，故不采用；未确认新的政策或行业事件直接驱动本日上涨。",
+  "outlook": {
+    "horizon": "1-5 trading days",
+    "scenarios": [
+      {
+        "name": "修复延续",
+        "conditions": "若成交回升且算力、芯片上涨扩散至更多个股",
+        "implication": "成长板块修复可能延续，关注科创50相对强度。"
+      },
+      {
+        "name": "缩量轮动",
+        "conditions": "若成交继续收缩且热点快速切换",
+        "implication": "指数可能震荡，个股分化加剧。 "
+      },
+      {
+        "name": "再次承压",
+        "conditions": "若科技高位股回落、市场宽度恶化或外部利率预期上升",
+        "implication": "成长股可能重新承压，防御方向相对占优。"
+      }
+    ],
+    "risks": [
+      "缩量反弹持续性不足",
+      "高位题材拥挤与连板退潮",
+      "海外利率和汇率波动"
+    ],
+    "opportunities": [
+      "国产算力及芯片的订单与业绩验证",
+      "机器人、PCB产业链的成交扩散",
+      "消费方向是否出现持续改善"
+    ]
+  },
+  "sources": [
+    {
+      "name": "PANews转引财联社：12月2日收评",
+      "url": "https://tw.tradingview.com/news/panews%3Ab3b811a21acdf%3A0/"
+    },
+    {
+      "name": "澎湃新闻：12月2日开盘及资金信息",
+      "url": "https://m.thepaper.cn/newsDetail_forward_34606225"
+    },
+    {
+      "name": "PANews转引财联社：12月1日收评",
+      "url": "https://tw.tradingview.com/news/panews%3A123e7ad42acdf%3A0/"
+    }
+  ]
+}
