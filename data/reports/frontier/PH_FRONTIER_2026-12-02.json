@@ -1,0 +1,214 @@
+{
+  "schema_version": 1,
+  "channel": "frontier",
+  "date": "2026-12-02",
+  "generated_at": "2026-12-02T04:48:43.374Z",
+  "title": "每日前沿简报",
+  "summary": "AI 前沿集中在开放权重编码模型、模拟训练与企业级 Harness；AWS re:Invent 带来团队智能体和软件验证方案。医学方面关注口服靶向药物与更新的临床指南，宏观方面美制造业仍扩张、欧元区通胀回落；国产算力需求变化仍需验证。",
+  "items": [
+    {
+      "title": "Amazon 发布面向软件工程的开放权重模型 Ergo",
+      "summary": "Amazon Frontier Model Research 公布 Ergo，可自部署或通过 Bedrock 使用。其在 DeepSWE 等基准上具有竞争力，但结果主要来自发布方测试。",
+      "why_it_matters": "开放权重、高吞吐与企业代码工作流的结合值得跟踪，实际内网部署仍要验证硬件成本与任务成功率。",
+      "category": "AI",
+      "tags": [
+        "开源权重",
+        "Coding Agent",
+        "Trainium"
+      ],
+      "source_name": "Amazon FMR",
+      "source_url": "https://www.aboutamazon.com/amazon-ergo",
+      "image_url": null,
+      "published_at": null,
+      "evidence": "moderate",
+      "extra": {}
+    },
+    {
+      "title": "Ai2 开放 DR Tulu 2 与模拟研究训练框架",
+      "summary": "4B 参数深度研究 Agent 通过离线模拟检索环境进行强化学习。团队同时开放模型、数据及 DR-Anything 环境构建方法。",
+      "why_it_matters": "为专业领域研究 Agent 的低成本训练和可复现实验提供路径，基准优势有待独立复现。",
+      "category": "AI",
+      "tags": [
+        "Deep Research",
+        "RL",
+        "Agent"
+      ],
+      "source_name": "Ai2",
+      "source_url": "https://allenai.org/blog/dr-tulu2",
+      "image_url": null,
+      "published_at": null,
+      "evidence": "moderate",
+      "extra": {}
+    },
+    {
+      "title": "IBM：不换模型，通过 Harness 配置提升 Agent 表现",
+      "summary": "IBM Research 在 VAKRA 基准上使用同一 GPT-OSS-120B 改进 CUGA 的工具选择与执行配置。多跳任务成功率由19%提升至52.8%，属于该团队实验。",
+      "why_it_matters": "企业内网模型能力固定时，Harness 工程可能比单纯更换提示词更有价值；应通过实际产品回归集验证。",
+      "category": "AI",
+      "tags": [
+        "Harness",
+        "CUGA",
+        "企业Agent"
+      ],
+      "source_name": "IBM Research",
+      "source_url": "https://huggingface.co/blog/ibm-research/cuga-lessons-from-vakra",
+      "image_url": null,
+      "published_at": null,
+      "evidence": "moderate",
+      "extra": {}
+    },
+    {
+      "title": "AWS Project C2 将智能体与形式化推理结合",
+      "summary": "AWS 在 re:Invent 介绍将自动推理用于软件缺陷发现的项目。公司称其在22个开源软件项目中发现逾800个缺陷，现向部分客户开放。",
+      "why_it_matters": "并发和线程安全等复杂缺陷的验证值得关注，实际误报率和独立评估尚需跟踪。",
+      "category": "TECH",
+      "tags": [
+        "形式化方法",
+        "软件质量",
+        "Agent"
+      ],
+      "source_name": "Amazon",
+      "source_url": "https://www.aboutamazon.com/news/aws/aws-re-invent-2026-ai-news-updates",
+      "image_url": null,
+      "published_at": null,
+      "evidence": "moderate",
+      "extra": {}
+    },
+    {
+      "title": "AWS Kiro Crew 扩展团队级共享智能体",
+      "summary": "AWS 宣布共享 Crew，可让团队共同使用记忆、技能和调度配置，并由成员接管或修正任务。",
+      "why_it_matters": "将个人编码 Agent 的经验转化为团队资产，是企业研发流程治理值得探索的方向。",
+      "category": "AI",
+      "tags": [
+        "Kiro",
+        "团队协作",
+        "Skills"
+      ],
+      "source_name": "Amazon",
+      "source_url": "https://www.aboutamazon.com/news/aws/aws-re-invent-2026-ai-news-updates",
+      "image_url": null,
+      "published_at": null,
+      "evidence": "strong",
+      "extra": {}
+    },
+    {
+      "title": "OpenAI 与 AWS 扩展企业 AI 合作",
+      "summary": "双方宣布拓展 Bedrock 上的企业安全模型与工程支持。OpenAI 同时提及 Bedrock Managed Agents 的公开预览及 Codex 接入。",
+      "why_it_matters": "企业 AI 的竞争逐渐覆盖托管执行、工具链与安全治理，而不只是模型 API。",
+      "category": "AI",
+      "tags": [
+        "OpenAI",
+        "AWS",
+        "Codex"
+      ],
+      "source_name": "OpenAI",
+      "source_url": "https://openai.com/index/openai-aws-reinvent-2026/",
+      "image_url": null,
+      "published_at": null,
+      "evidence": "strong",
+      "extra": {}
+    },
+    {
+      "title": "口服 IL-23 受体拮抗剂在克罗恩病 IIb 期达到主要终点",
+      "summary": "强生公布 icotrokinra 的 ICONIC-CD 顶线数据，称第12周近七成受试者达到临床应答，并报告最高剂量组的次要终点结果。III期试验正在开展。",
+      "why_it_matters": "口服靶向炎症通路药物有望丰富炎症性肠病治疗选择；应答并不等于缓解，完整对照组、安全性及长期疗效仍需核实。",
+      "category": "MEDICINE",
+      "tags": [
+        "IBD",
+        "IL-23",
+        "临床试验"
+      ],
+      "source_name": "Johnson & Johnson",
+      "source_url": "https://www.prnewswire.com/news-releases/johnson--johnson-announces-icotyde-icotrokinra-study-met-primary-endpoint-in-first-crohns-disease-data-readout-with-nearly-70-of-patients-achieving-clinical-response-at-week-12-302953173.html",
+      "image_url": null,
+      "published_at": "2026-12-01T07:30:00-05:00",
+      "evidence": "moderate",
+      "extra": {}
+    },
+    {
+      "title": "JAMA 发布2026年 HIV 治疗及生物医学预防更新建议",
+      "summary": "International Antiviral Society–USA 专家组在 JAMA 发布两篇更新建议，分别覆盖成人 HIV 抗逆转录病毒治疗与 HIV/性传播感染生物医学预防。",
+      "why_it_matters": "临床指南是理解治疗与预防证据转化的重要入口，应结合推荐等级及适用人群阅读。",
+      "category": "MEDICINE",
+      "tags": [
+        "指南",
+        "HIV",
+        "循证医学"
+      ],
+      "source_name": "JAMA",
+      "source_url": "https://jamanetwork.com/journals/jama/newonline/2026/12",
+      "image_url": null,
+      "published_at": null,
+      "evidence": "strong",
+      "extra": {}
+    },
+    {
+      "title": "美国11月 ISM 制造业 PMI 为55.4",
+      "summary": "ISM 数据显示，11月制造业 PMI 较10月55.5略降，新订单与就业分项升至56.9和54.2，价格分项为70.2。",
+      "why_it_matters": "需求保持扩张但投入价格仍高，观察后续通胀、政策利率与企业盈利的相互影响。",
+      "category": "MACRO",
+      "tags": [
+        "美国",
+        "PMI",
+        "利率"
+      ],
+      "source_name": "ISM",
+      "source_url": "https://www.prnewswire.com/news-releases/manufacturing-pmi-at-55-4-november-2026-ism-manufacturing-pmi-report-302952974.html",
+      "image_url": null,
+      "published_at": "2026-12-01T10:00:00-05:00",
+      "evidence": "strong",
+      "extra": {}
+    },
+    {
+      "title": "欧元区11月通胀初值回落至3.7%",
+      "summary": "Eurostat 初步估计11月年通胀率为3.7%，低于10月的4.0%。本次属于初值而非最终数据。",
+      "why_it_matters": "通胀回落可能影响欧央行政策预期，但仍高于其2%中期目标。",
+      "category": "MACRO",
+      "tags": [
+        "欧元区",
+        "CPI",
+        "ECB"
+      ],
+      "source_name": "Eurostat",
+      "source_url": "https://ec.europa.eu/eurostat/web/products-euro-indicators/w/2-01122026-ap",
+      "image_url": null,
+      "published_at": null,
+      "evidence": "strong",
+      "extra": {}
+    },
+    {
+      "title": "路透：国内头部互联网企业调整 AI 芯片采购预算",
+      "summary": "路透12月2日报道称，腾讯、阿里巴巴和字节跳动在美国限制措施后将部分英伟达相关预算转向国产芯片。信息来自消息人士，未视为三家公司正式确认。",
+      "why_it_matters": "国产算力需求可能发生结构性变化，需跟踪实际订单、交付能力和软件生态适配进展。",
+      "category": "CHINA",
+      "tags": [
+        "国产算力",
+        "半导体",
+        "AI"
+      ],
+      "source_name": "Reuters",
+      "source_url": "https://www.reuters.com/business/retail-consumer/tencent-alibaba-bytedance-shift-nvidia-budgets-domestic-chips-after-us-curbs-2026-12-02/",
+      "image_url": null,
+      "published_at": "2026-12-02T04:19:00Z",
+      "evidence": "moderate",
+      "extra": {}
+    },
+    {
+      "title": "礼来称加拿大批准每日一次口服 GLP-1 减重药",
+      "summary": "礼来加拿大公告称 Foundayo（orforglipron）获准用于体重管理，为当地首款每日一次的口服 GLP-1 减重药。适应证及禁忌以当地监管文件为准。",
+      "why_it_matters": "口服方案可能改变治疗便利性与市场竞争格局；不能将获批直接解读为优于所有注射制剂。",
+      "category": "MEDICINE",
+      "tags": [
+        "GLP-1",
+        "肥胖",
+        "新药"
+      ],
+      "source_name": "Lilly Canada",
+      "source_url": "https://www.newswire.ca/news-releases/lilly-s-foundayo-r-orforglipron-approved-as-canada-s-first-and-only-once-daily-glp-1-pill-for-weight-loss-819355194.html",
+      "image_url": null,
+      "published_at": null,
+      "evidence": "moderate",
+      "extra": {}
+    }
+  ]
+}
