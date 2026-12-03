@@ -5,6 +5,7 @@ on:
     paths:
       - "data/reports/**"
       - "data/preferences/**"
+      - "data/research/**"
       - "src/**"
       - "web/**"
       - "scripts/**"
@@ -53,6 +54,7 @@ jobs:
       - run: npm run build
         env:
           VITE_PREFERENCES_WORKER_ORIGIN: ${{ vars.VITE_PREFERENCES_WORKER_ORIGIN }}
+          VITE_TOPIC_RADAR_ORIGIN: ${{ vars.VITE_TOPIC_RADAR_ORIGIN || 'https://sota-topic-radar.zssai.workers.dev' }}
           PAGES_BASE_PATH: ${{ steps.pages.outputs.base_path }}/
       - uses: actions/upload-pages-artifact@v4
         with:

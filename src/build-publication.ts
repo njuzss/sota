@@ -11,7 +11,9 @@ import { ReportDirectoryAdapter, knownFixtureHashes } from "./report-source.js";
 export async function buildPublication(
   source: string,
   output: string,
-  options = { demo: false, allowEmpty: false },
+  options: { demo: boolean; allowEmpty: boolean; prepareOutput?: (directory: string) => Promise<void> } = {
+    demo: false, allowEmpty: false,
+  },
   policies?: EditionPolicies,
 ) {
   output = resolve(output);
@@ -59,6 +61,7 @@ export async function buildPublication(
       options.demo,
       errors,
     );
+    await options.prepareOutput?.(temporary);
     const backup = `${output}.previous`;
     await rm(backup, { recursive: true, force: true });
     let backedUp = false;
