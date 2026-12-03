@@ -1,0 +1,323 @@
+{
+  "schema_version": 1,
+  "channel": "trending",
+  "date": "2026-12-03",
+  "generated_at": "2026-12-03T01:53:59.573Z",
+  "title": "Daily Trending Projects",
+  "summary": "本期选出 12 个值得关注的项目，覆盖开发工具、Agent 工作流及桌面创作。热度依据 GitHub Trending 日榜快照、Show HN 与 Product Hunt 近期发布；GitHub 日榜星标不等同于精确滚动 24 小时增长，未交叉核实的社区热度不作量化。",
+  "top_picks": [
+    "ice5kysl/hrun",
+    "relai-ai/agent-eval-loop",
+    "raine/draftmux"
+  ],
+  "items": [
+    {
+      "title": "ice5kysl/hrun",
+      "summary": "一个 Go CLI 加本地 Web 面板，把本机 Mac 和 SSH 开发主机的编码会话放到同一工作区。",
+      "why_it_matters": "适合要在笔记本、远程开发机之间切换的人：可按项目管理启动配置，不用每次手工恢复目录和终端上下文。先在非生产主机试用和检查配置。",
+      "category": "CLI / 本地工具",
+      "tags": [
+        "CLI",
+        "本地工具"
+      ],
+      "source_name": "GitHub",
+      "source_url": "https://github.com/ice5kysl/hrun",
+      "image_url": null,
+      "published_at": null,
+      "evidence": null,
+      "extra": {
+        "repo": "ice5kysl/hrun",
+        "official_url": "https://ice5kysl.github.io/hrun/",
+        "github_stars": null,
+        "stars_growth": null,
+        "language": "Go",
+        "trend_signal": "近期 Product Hunt 上架，项目官网有界面与 CLI 演示；这是发布信号，不是大规模采用证明。",
+        "trend_source_url": "https://www.producthunt.com/products/hrun",
+        "recommendation_type": "新发现"
+      }
+    },
+    {
+      "title": "relai-ai/agent-eval-loop",
+      "summary": "把已合并的 PR 及其历史基线做成可重跑的编码 Agent 评测，分开记录测试通过、可合并性、代码库适配度、耗时和成本。",
+      "why_it_matters": "要比较两套 skills 或模型时，可用同一组冻结用例做前后对照。评测只覆盖选入的任务，不能据此保证所有代码改动都合格。",
+      "category": "Agent 评测",
+      "tags": [
+        "Agent 评测"
+      ],
+      "source_name": "GitHub",
+      "source_url": "https://github.com/relai-ai/agent-eval-loop",
+      "image_url": null,
+      "published_at": null,
+      "evidence": null,
+      "extra": {
+        "repo": "relai-ai/agent-eval-loop",
+        "official_url": "https://github.com/relai-ai/agent-eval-loop",
+        "github_stars": null,
+        "stars_growth": null,
+        "language": null,
+        "trend_signal": "Product Hunt 近期发布；项目仓库公开了已合并 PR 到冻结评测的流程。",
+        "trend_source_url": "https://www.producthunt.com/products/relai-agent-eval-loop/awards",
+        "recommendation_type": "新发现"
+      }
+    },
+    {
+      "title": "raine/draftmux",
+      "summary": "把编码 Agent 生成的文字送到一个带预览的编辑器，能手工改 Markdown，也能选中局部让 Agent 重写。",
+      "why_it_matters": "PR 描述和团队更新常常只需要精修一段，不必在聊天里重生成整份。先确认当前 Agent 和操作系统的支持情况。",
+      "category": "写作 / 桌面工具",
+      "tags": [
+        "写作",
+        "桌面工具"
+      ],
+      "source_name": "GitHub",
+      "source_url": "https://github.com/raine/draftmux",
+      "image_url": null,
+      "published_at": null,
+      "evidence": null,
+      "extra": {
+        "repo": "raine/draftmux",
+        "official_url": "https://draftmux.raine.dev/",
+        "github_stars": null,
+        "stars_growth": null,
+        "language": null,
+        "trend_signal": "Show HN 讨论集中在 Agent 文稿编辑，以及预览能否改进人读起来的文字质量。",
+        "trend_source_url": "https://news.ycombinator.com/item?id=50713581",
+        "recommendation_type": "新发现"
+      }
+    },
+    {
+      "title": "praveenperera/warpspec",
+      "summary": "把部分 TLA+ 规格编译为可在多核 CPU 或 NVIDIA GPU 上遍历的显式状态模型，支持输出反例轨迹。",
+      "why_it_matters": "可拿小型协议规格和 TLC 对照，试验大状态空间的并行探索。项目仍处 early alpha，作者报告的加速属于具体模型和硬件，不宜外推。",
+      "category": "形式化验证",
+      "tags": [
+        "形式化验证"
+      ],
+      "source_name": "GitHub",
+      "source_url": "https://github.com/praveenperera/warpspec",
+      "image_url": null,
+      "published_at": null,
+      "evidence": null,
+      "extra": {
+        "repo": "praveenperera/warpspec",
+        "official_url": "https://github.com/praveenperera/warpspec",
+        "github_stars": null,
+        "stars_growth": null,
+        "language": "Rust",
+        "trend_signal": "作者公开了 PaxosCommit 等基准与实现细节，相关演示进入 Show HN。",
+        "trend_source_url": "https://news.ycombinator.com/item?id=50730725",
+        "recommendation_type": "新发现",
+        "technical_source_url": "https://praveenperera.com/blog/tla-model-checking-4600x-faster-on-a-gpu/"
+      }
+    },
+    {
+      "title": "Guitarist-Tools/guitarist.tools",
+      "summary": "开源吉他练习工作室，整合制谱、区间循环和音箱建模；桌面版还有本地分轨及随歌曲速度变化的节拍器。",
+      "why_it_matters": "练难段时可以减速循环，或静音原吉他并跟伴奏练。网页与桌面版的功能不完全相同，分轨应看桌面版。",
+      "category": "音乐 / 创作",
+      "tags": [
+        "音乐",
+        "创作"
+      ],
+      "source_name": "GitHub",
+      "source_url": "https://github.com/Guitarist-Tools/guitarist.tools",
+      "image_url": null,
+      "published_at": null,
+      "evidence": null,
+      "extra": {
+        "repo": "Guitarist-Tools/guitarist.tools",
+        "official_url": "https://guitarist.tools/",
+        "github_stars": null,
+        "stars_growth": null,
+        "language": null,
+        "trend_signal": "近期在 Show HN 获得讨论；作者官网和仓库提供可试的网页及桌面版本。",
+        "trend_source_url": "https://news.ycombinator.com/item?id=50735795",
+        "recommendation_type": "新发现"
+      }
+    },
+    {
+      "title": "devicedaw/device",
+      "summary": "跨平台开源数字音频工作站，使用实时 C++ 音频引擎和 Rust 界面，支持录音、编排、混音与常见插件。",
+      "why_it_matters": "可用一段素材试录音、编辑和导出，看看是否适合轻量创作。还是预览阶段，暂不适合将唯一的长期工程迁过去。",
+      "category": "音乐 / 桌面工具",
+      "tags": [
+        "音乐",
+        "桌面工具"
+      ],
+      "source_name": "GitHub",
+      "source_url": "https://github.com/devicedaw/device",
+      "image_url": null,
+      "published_at": null,
+      "evidence": null,
+      "extra": {
+        "repo": "devicedaw/device",
+        "official_url": "https://devicedaw.github.io/",
+        "github_stars": null,
+        "stars_growth": null,
+        "language": null,
+        "trend_signal": "开发者在 Show HN 公开跨平台试用，讨论聚焦插件、导出和成熟度。",
+        "trend_source_url": "https://news.ycombinator.com/item?id=50704595",
+        "recommendation_type": "新发现"
+      }
+    },
+    {
+      "title": "Pryzmera",
+      "summary": "面向大型 PDF 和高分辨率图片的 Windows 阅读器，提供缩放、平移与文本搜索。",
+      "why_it_matters": "适合手上有工程图或大型扫描件的人用自己的最慢文件对照现用工具。厂商展示的倍数不当作独立基准。",
+      "category": "PDF / Windows",
+      "tags": [
+        "PDF",
+        "Windows"
+      ],
+      "source_name": "Pryzmera 官网",
+      "source_url": "https://pryzmera.com/",
+      "image_url": null,
+      "published_at": null,
+      "evidence": null,
+      "extra": {
+        "repo": null,
+        "official_url": "https://pryzmera.com/",
+        "github_stars": null,
+        "stars_growth": null,
+        "language": null,
+        "trend_signal": "在 Show HN 获得讨论，首要卖点是大型文档导航的流畅度。",
+        "trend_source_url": "https://news.ycombinator.com/item?id=50730306",
+        "recommendation_type": "新发现"
+      }
+    },
+    {
+      "title": "cathrynlavery/diagram-design",
+      "summary": "让编码助手生成自包含 HTML/SVG 图解的技能，包含流程、系统架构、时间线等图形模板。",
+      "why_it_matters": "适合需要可离线预览或放进项目文档的图解。使用前仍要核对绘制出来的边界、依赖和数据流。",
+      "category": "Agent Skills",
+      "tags": [
+        "Agent Skills"
+      ],
+      "source_name": "GitHub",
+      "source_url": "https://github.com/cathrynlavery/diagram-design",
+      "image_url": null,
+      "published_at": null,
+      "evidence": null,
+      "extra": {
+        "repo": "cathrynlavery/diagram-design",
+        "official_url": "https://github.com/cathrynlavery/diagram-design",
+        "github_stars": 77923,
+        "stars_growth": "+809（GitHub Trending 日榜快照）",
+        "language": "HTML",
+        "trend_signal": "仍在 GitHub Trending 日榜，图解工具持续获得关注。",
+        "trend_source_url": "https://github.com/trending",
+        "recommendation_type": "持续热门",
+        "last_recommended_at": "2026-12-02",
+        "repeat_reason": "连续上榜且关注度仍高；可直接拿一页架构文档对比生成质量。"
+      }
+    },
+    {
+      "title": "HKUDS/CLI-Anything",
+      "summary": "为已有软件生成可脚本调用的命令行接口，使 Agent 不必完全依赖桌面点击。",
+      "why_it_matters": "适合先选一个非敏感、可重复验证的小流程，比较 CLI 与界面操作的可维护性；生成的接口不能替代人工验收。",
+      "category": "Agent 工具 / CLI",
+      "tags": [
+        "Agent 工具",
+        "CLI"
+      ],
+      "source_name": "GitHub",
+      "source_url": "https://github.com/HKUDS/CLI-Anything",
+      "image_url": null,
+      "published_at": null,
+      "evidence": null,
+      "extra": {
+        "repo": "HKUDS/CLI-Anything",
+        "official_url": "https://clianything.cc/",
+        "github_stars": 70002,
+        "stars_growth": "+577（GitHub Trending 日榜快照）",
+        "language": "Python",
+        "trend_signal": "仍在 GitHub Trending 日榜，已有公开的工具目录。",
+        "trend_source_url": "https://github.com/trending",
+        "recommendation_type": "持续热门",
+        "last_recommended_at": "2026-12-02",
+        "repeat_reason": "连续上榜；把已有软件接入可重复的自动化，是与其他项目不同的用途。"
+      }
+    },
+    {
+      "title": "jingyaogong/minimind",
+      "summary": "用小规模模型和可读代码展示从数据准备、训练到推理的全流程。",
+      "why_it_matters": "入门者可以把教材里的 tokenizer、预训练和微调跟一套能复现的工程对应起来；训练耗时取决于配置。",
+      "category": "教育 / 开源 AI",
+      "tags": [
+        "教育",
+        "开源 AI"
+      ],
+      "source_name": "GitHub",
+      "source_url": "https://github.com/jingyaogong/minimind",
+      "image_url": null,
+      "published_at": null,
+      "evidence": null,
+      "extra": {
+        "repo": "jingyaogong/minimind",
+        "official_url": "https://github.com/jingyaogong/minimind",
+        "github_stars": 74844,
+        "stars_growth": "+557（GitHub Trending 日榜快照）",
+        "language": "Python",
+        "trend_signal": "继续出现在 GitHub Trending 日榜，中文学习资料和完整工程是主要看点。",
+        "trend_source_url": "https://github.com/trending",
+        "recommendation_type": "持续热门",
+        "last_recommended_at": "2026-12-02",
+        "repeat_reason": "连续上榜；小规模端到端实验仍有明确的学习价值。"
+      }
+    },
+    {
+      "title": "zhouxiaoka/autoclip",
+      "summary": "开源长视频剪辑桌面工具，帮助从播客、访谈或课程挑选片段、生成字幕与发布文案。",
+      "why_it_matters": "可以拿一段有授权的长视频试出片，重点复查时间轴、字幕和上下文完整性，而不是直接发布模型选中的片段。",
+      "category": "视频 / 创作",
+      "tags": [
+        "视频",
+        "创作"
+      ],
+      "source_name": "GitHub",
+      "source_url": "https://github.com/zhouxiaoka/autoclip",
+      "image_url": null,
+      "published_at": null,
+      "evidence": null,
+      "extra": {
+        "repo": "zhouxiaoka/autoclip",
+        "official_url": "https://github.com/zhouxiaoka/autoclip",
+        "github_stars": 21016,
+        "stars_growth": "+790（GitHub Trending 日榜快照）",
+        "language": "Python",
+        "trend_signal": "仍在 GitHub Trending 日榜，本地优先的视频剪辑路线有较强关注。",
+        "trend_source_url": "https://github.com/trending",
+        "recommendation_type": "持续热门",
+        "last_recommended_at": "2026-12-02",
+        "repeat_reason": "连续上榜且星标信号仍强；对内容二次剪辑是当天具有独立使用场景的选择。"
+      }
+    },
+    {
+      "title": "google-labs-code/stitch-skills",
+      "summary": "面向 Stitch MCP 的 Agent Skills 集合，把生成界面、整理设计描述等设计环节交给支持标准的编码助手。",
+      "why_it_matters": "适合用一个非生产页面验证从界面草图到编码的交接。不是脱离 Stitch 服务即可独立运行的一整套设计软件。",
+      "category": "设计 / Agent Skills",
+      "tags": [
+        "设计",
+        "Agent Skills"
+      ],
+      "source_name": "GitHub",
+      "source_url": "https://github.com/google-labs-code/stitch-skills",
+      "image_url": null,
+      "published_at": null,
+      "evidence": null,
+      "extra": {
+        "repo": "google-labs-code/stitch-skills",
+        "official_url": "https://github.com/google-labs-code/stitch-skills",
+        "github_stars": 15741,
+        "stars_growth": "+400（GitHub Trending 日榜快照）",
+        "language": "TypeScript",
+        "trend_signal": "仍在 GitHub Trending 日榜，有明确的官方技能库和兼容性说明。",
+        "trend_source_url": "https://github.com/trending",
+        "recommendation_type": "持续热门",
+        "last_recommended_at": "2026-12-02",
+        "repeat_reason": "连续上榜；设计上下文如何传给编码助手是不同于通用绘图的实用场景。"
+      }
+    }
+  ]
+}
