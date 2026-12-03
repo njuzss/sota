@@ -1,0 +1,257 @@
+{
+  "schema_version": 1,
+  "channel": "frontier",
+  "date": "2026-12-03",
+  "generated_at": "2026-12-03T01:54:10.615Z",
+  "title": "每日前沿简报",
+  "summary": "智能体方向，今天更值得看的是长时间连续操作、可重放的训练环境，以及本地与云端如何接力。临床上，提前推荐 HPV 疫苗改善了完成率，多灶性运动神经病出现积极的三期初步数据，而恩格列净在特定瓣膜置换人群的影像终点上得到阴性结果。产业与宏观方面，国内团队用机器人制备出魔角石墨烯样品，DuckDB 进入 Athena 预览，美国私营就业仍增但前值下修。",
+  "items": [
+    {
+      "title": "Lumine 2 开放权重，用像素和键鼠走完整段游戏主线",
+      "summary": "作者报告，Lumine 2 能在单张 RTX 5090 上边运行游戏边实时决策，走完《赛博朋克 2077》等作品的主线，并开放了权重、游戏轨迹和推理引擎。这是预印本中的作者测试，不能外推到通用桌面自动化。",
+      "why_it_matters": "比起单关卡分数，十几小时的交互更能暴露长期记忆、任务恢复和状态追踪的问题。",
+      "category": "AI",
+      "tags": [
+        "多模态",
+        "长程任务",
+        "开放权重"
+      ],
+      "source_name": "arXiv",
+      "source_url": "https://arxiv.org/abs/2612.02332",
+      "image_url": null,
+      "published_at": "2026-12-01T18:01:24Z",
+      "evidence": "moderate",
+      "extra": {
+        "weights_url": "https://huggingface.co/LumineResearch/Lumine2"
+      }
+    },
+    {
+      "title": "EnvOpt：把工具智能体的失败转成可执行的后训练任务",
+      "summary": "论文提出从行为轨迹归纳反复出现的错误，再把目标写成可执行训练环境，并依据训练结果修改下一轮环境。作者在 τ²-Bench、BFCL-v4 和 AppWorld 上报告了改善，尚待独立复现。",
+      "why_it_matters": "对企业智能体而言，是否能反复重放并验证失败，可能比单纯扩充提示词或堆积合成样本更有价值。",
+      "category": "AI",
+      "tags": [
+        "Agent",
+        "后训练",
+        "工具调用"
+      ],
+      "source_name": "arXiv",
+      "source_url": "https://arxiv.org/abs/2611.41901",
+      "image_url": null,
+      "published_at": "2026-11-30T18:59:23Z",
+      "evidence": "moderate",
+      "extra": {}
+    },
+    {
+      "title": "国内联合团队用机器人堆叠出魔角石墨烯超导样品",
+      "summary": "山西大学等团队把机器视觉、运动控制和强化学习用于二维材料自动组装，约 200 小时制备 100 个转角石墨烯样品。针对魔角开展的 44 次尝试中，经筛选和加工后有 16 个器件完成低温测量，其中 9 个表现出超导行为；9/16 不是整批制备成功率。",
+      "why_it_matters": "把高度依赖操作者经验的步骤变成可记录、可重复的软件流程，是 AI 辅助实验室比单纯生成研究建议更具体的进展。",
+      "category": "TECH",
+      "tags": [
+        "中国科研",
+        "实验自动化",
+        "量子材料"
+      ],
+      "source_name": "山西大学光电研究所",
+      "source_url": "https://ioe.sxu.edu.cn/dtbd/475812a0a53a478291a1839bade6fd6e.htm",
+      "image_url": "https://ioe.sxu.edu.cn/images/2026-12/9de1b51aa7e74be68e061c98ed41be78.png",
+      "published_at": null,
+      "evidence": "strong",
+      "extra": {
+        "source_date": "2026-12-01",
+        "paper_url": "https://doi.org/10.1038/s44460-026-00144-x"
+      }
+    },
+    {
+      "title": "JAMA：更早推荐 HPV 疫苗，更多孩子在 13 岁前完成两剂",
+      "summary": "美国 31 家儿科诊所进行集群随机试验，涉及约 6.2 万人。推荐 9–10 岁开始的诊所中，13 岁前完成两剂的比例为 61.7%，而推荐 11–12 岁开始的诊所为 45.1%；试验测量的是接种完成，不是癌症发生率。",
+      "why_it_matters": "对公共卫生服务而言，改变推荐开始时间可能改善完成率；不宜直接外推到不同国家的疫苗政策。",
+      "category": "MEDICINE",
+      "tags": [
+        "HPV",
+        "随机试验",
+        "疫苗接种"
+      ],
+      "source_name": "JAMA",
+      "source_url": "https://jamanetwork.com/journals/jama/fullarticle/2857548",
+      "image_url": null,
+      "published_at": null,
+      "evidence": "strong",
+      "extra": {
+        "source_date": "2026-12-02"
+      }
+    },
+    {
+      "title": "EMPASSION 三期：在研抗体在多灶性运动神经病中达到主要终点",
+      "summary": "argenx 公布一项纳入 154 人的三期试验的初步数据：第 24 周握力变化达到相对静脉注射免疫球蛋白的非劣效终点，并报告日常功能等关键次要指标改善。结果仍是企业发布的摘要，详细安全性及持续效果有待完整数据。",
+      "why_it_matters": "为长期依赖免疫球蛋白治疗的罕见病提供了新的候选方案，但不等于获批或可替代标准治疗。",
+      "category": "MEDICINE",
+      "tags": [
+        "罕见病",
+        "临床三期",
+        "补体"
+      ],
+      "source_name": "argenx",
+      "source_url": "https://argenx.com/news/2026/press-release-3413643",
+      "image_url": null,
+      "published_at": "2026-12-02T07:00:00+01:00",
+      "evidence": "moderate",
+      "extra": {}
+    },
+    {
+      "title": "EMPAVR 随机试验：瓣膜置换后加用恩格列净未显著降低左心室质量",
+      "summary": "《JAMA Cardiology》发表双盲、安慰剂对照试验：重度有症状主动脉瓣狭窄的患者完成经导管瓣膜置换后，6 个月恩格列净治疗并未带来显著更大的左心室质量下降。该结论针对特定人群、时段与影像终点。",
+      "why_it_matters": "为术后心脏结构改善假设提供了一个有用的阴性结果，不代表否定此类药物在既有适应证中的价值。",
+      "category": "MEDICINE",
+      "tags": [
+        "随机试验",
+        "心血管",
+        "SGLT2"
+      ],
+      "source_name": "JAMA Cardiology",
+      "source_url": "https://jamanetwork.com/journals/jamacardiology/article-abstract/2857473",
+      "image_url": null,
+      "published_at": null,
+      "evidence": "strong",
+      "extra": {
+        "source_date": "2026-12-02"
+      }
+    },
+    {
+      "title": "Qoder 上线 QBot，把定时跟进和任务交接放进常驻云端",
+      "summary": "官方文档显示，QBot 可以在云电脑中执行任务，也能把任务委派给本地或云端环境，并对指定事项设定后续检查。本地任务仍要求授权设备在线，不能把云端常驻理解成接管离线电脑。",
+      "why_it_matters": "值得拿来比较编程助手的真正差异：设备离线时哪些任务还能跑，以及环境、授权和代码状态如何交接。",
+      "category": "CHINA",
+      "tags": [
+        "Qoder",
+        "云端智能体",
+        "任务交接"
+      ],
+      "source_name": "Qoder",
+      "source_url": "https://forum.qoder.com/t/introducing-qbot-your-24-7-ai-team/14445",
+      "image_url": null,
+      "published_at": null,
+      "evidence": "strong",
+      "extra": {
+        "source_date": "2026-12-02",
+        "docs_url": "https://docs.qoder.com/qoder/qbot"
+      }
+    },
+    {
+      "title": "灵玑智能体操作系统 V1.0 在北京发布",
+      "summary": "通明湖中心发布面向智能体运行和协作的公共底座。它设计为叠加在现有操作系统之上，提供存量软件接入、跨端记忆和权限治理等共性能力，不能与替代 Windows 或 Linux 的新内核发行版划等号。",
+      "why_it_matters": "企业真正需要检验的是闭源存量系统的适配成本、细粒度授权和操作审计，发布演示不等于大规模生产验证。",
+      "category": "CHINA",
+      "tags": [
+        "智能体",
+        "信创",
+        "存量系统"
+      ],
+      "source_name": "开放北京",
+      "source_url": "https://open.beijing.gov.cn/html/kfdt/sddt/2026/12/1796203528272.html",
+      "image_url": null,
+      "published_at": null,
+      "evidence": "strong",
+      "extra": {
+        "source_date": "2026-12-02",
+        "launch_date": "2026-12-01",
+        "details_url": "https://www.ncsti.gov.cn/kjdt/kjrd/rgzn_kjrd/202612/t20261202_267011.html"
+      }
+    },
+    {
+      "title": "阿里云百炼上架智谱 GLM-5.4",
+      "summary": "百炼 12 月 2 日更新记载，智谱 GLM-5.4 支持图像、视频和文件输入，并标注 1M 上下文、128K 输出。此处的新变化是第三方云平台上架；规格来自平台说明，未独立实测。",
+      "why_it_matters": "对准备评估国产多模态代码模型的团队，多了一个入口；接入时仍需分别验证真实上下文、长文件回溯和计费。",
+      "category": "CHINA",
+      "tags": [
+        "智谱",
+        "多模态",
+        "Model Studio"
+      ],
+      "source_name": "阿里云百炼",
+      "source_url": "https://help.aliyun.com/zh/model-studio/newly-released-models",
+      "image_url": null,
+      "published_at": null,
+      "evidence": "strong",
+      "extra": {
+        "source_date": "2026-12-02"
+      }
+    },
+    {
+      "title": "Amazon Athena 开放 DuckDB 执行引擎预览",
+      "summary": "AWS 将 DuckDB 作为 Athena 的预览执行引擎，并支持查询 Apache Iceberg v3 表。可以建立或切换工作组试用；SQL 方言和工作负载兼容性需要单独验证。",
+      "why_it_matters": "同一类分析查询更容易从本地 DuckDB 过渡到云端托管执行，但不能假定所有引擎行为或成本相同。",
+      "category": "TECH",
+      "tags": [
+        "DuckDB",
+        "Iceberg",
+        "数据基础设施"
+      ],
+      "source_name": "AWS What's New",
+      "source_url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-athena-now-powered-by-duckdb/",
+      "image_url": null,
+      "published_at": null,
+      "evidence": "strong",
+      "extra": {
+        "source_date": "2026-12-01",
+        "engine_repo": "https://github.com/duckdb/duckdb"
+      }
+    },
+    {
+      "title": "GitHub 趋势观察：开源知识库 AFFiNE 再受关注",
+      "summary": "12 月 2 日 RepoRadar 快照收录 AFFiNE；项目仓库展示了把结构化文档、自由白板与工作区集成的做法。榜单不同位置的增长统计口径未核对，本期不引用精确涨星数，也不将其写成新版本发布。",
+      "why_it_matters": "适合想在同一项目里整理资料、思路图与执行计划的人，能否满足数据迁移和本地部署需求可以优先核对。",
+      "category": "OPEN_SOURCE",
+      "tags": [
+        "GitHub Trending",
+        "知识管理",
+        "可视化"
+      ],
+      "source_name": "AFFiNE GitHub",
+      "source_url": "https://github.com/toeverything/AFFiNE",
+      "image_url": null,
+      "published_at": null,
+      "evidence": "moderate",
+      "extra": {
+        "source_date": "2026-12-02",
+        "signal_url": "https://reporadar.spreix.com/reports/daily/2026-12-02"
+      }
+    },
+    {
+      "title": "美国 ADP：11 月私营部门新增 7.6 万个岗位",
+      "summary": "ADP 与 Stanford Digital Economy Lab 的报告估计，美国 11 月私营部门新增 7.6 万个岗位；10 月由初报 8.6 万下修至 6.7 万。ADP 统计的是私营就业，不能当作美国劳工统计局官方非农数。",
+      "why_it_matters": "同看当月增量和前值修订，比只看一个月的正负更能提醒市场留意就业趋势的不确定性。",
+      "category": "MACRO",
+      "tags": [
+        "美国",
+        "就业",
+        "ADP"
+      ],
+      "source_name": "ADP Research",
+      "source_url": "https://mediacenter.adp.com/2026-12-02-ADP-National-Employment-Report-Private-Sector-Employment-Increased-by-76%2C000-Jobs-in-November",
+      "image_url": null,
+      "published_at": "2026-12-02T08:15:00-05:00",
+      "evidence": "strong",
+      "extra": {}
+    },
+    {
+      "title": "瑞士 FINMA：信用、制裁和网络风险未来三年可能上升",
+      "summary": "FINMA 发布《2026 风险监测》，将房地产与按揭、其他信贷、流动性与融资、外包等纳入八项主要风险。监管机构预期未来三年其他信贷、制裁及网络风险可能上升，并强调财务与非财务风险的相互传导。",
+      "why_it_matters": "这份监管报告适合用来检视金融机构是否应把集中外包、运营韧性与资本风险联动评估；其中的展望不是已经发生的损失。",
+      "category": "MACRO",
+      "tags": [
+        "金融监管",
+        "运营韧性",
+        "风险管理"
+      ],
+      "source_name": "FINMA",
+      "source_url": "https://www.finma.ch/en/news/2026/12/20261202-mm-risikomonitor/",
+      "image_url": null,
+      "published_at": null,
+      "evidence": "strong",
+      "extra": {
+        "source_date": "2026-12-02"
+      }
+    }
+  ]
+}
