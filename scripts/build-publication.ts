@@ -1,7 +1,8 @@
 import "dotenv/config";
-import { resolve } from "node:path";
+import { join, resolve } from "node:path";
 import { committedTrendingPolicy } from "./trending-policy.js";
 import { buildPublication } from "../src/build-publication.js";
+import { buildResearch } from "./research-publication.js";
 const demo = process.argv.includes("--demo");
 const source = resolve(
   demo ? "fixtures/reports" : process.env.SOURCE_DIR || "data/reports",
@@ -16,6 +17,7 @@ const { result, manifest } = await buildPublication(
   {
     demo,
     allowEmpty: !demo || process.argv.includes("--allow-empty"),
+    prepareOutput: (directory) => buildResearch(demo ? "fixtures/research" : "data/research", join(directory, "research")),
   },
   policies,
 );

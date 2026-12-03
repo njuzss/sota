@@ -1674,3 +1674,12 @@ h3 {
 .pref-dialog input { display: block; width: 100%; padding: 10px; margin: 6px 0 18px; }
 .pref-notice { position: fixed; bottom: 18px; left: 50%; transform: translateX(-50%); z-index: 5; max-width: 95vw; width: max-content; background: var(--ink); color: white; padding: 8px 14px; }
 .pref-notice button { padding: 4px 8px; }
+.research-page { max-width: 54rem; margin: 2rem auto 4rem; padding: 0 1rem; }
+.research-page header { border-bottom: 2px solid currentColor; margin-bottom: 1.5rem; padding: 1rem 0; }
+.research-page header a { display: inline-block; margin-right: 1rem; }
+.research-list { list-style: none; padding: 0; }
+.research-list li { border-bottom: 1px solid #bbb3a3; padding: 1rem 0; }
+.research-list h2 { margin: .3em 0; }
+.research-page time { font-size: .9em; }
+.research-body { white-space: pre-wrap; overflow-wrap: anywhere; line-height: 1.75; }
+.research-actions { display: inline-flex; flex-wrap: wrap; gap: .55rem; }
