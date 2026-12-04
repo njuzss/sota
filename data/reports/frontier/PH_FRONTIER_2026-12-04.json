@@ -1,0 +1,274 @@
+{
+  "schema_version": 1,
+  "channel": "frontier",
+  "date": "2026-12-04",
+  "generated_at": "2026-12-04T00:06:19.833Z",
+  "title": "每日前沿简报",
+  "summary": "AI 方面，FrontierCS 2 将编码助手放进真实研发仓库做评测，Ai2 开放视觉网页智能体的训练资料，Google 和 OpenAI 则分别推进语音与常驻助手。临床研究值得区分随机试验全文、申办方主要结果和试验进度公告。国内看昇腾推理栈与二维晶体管；美国服务业订单改善，但调查中的就业分项转弱。",
+  "items": [
+    {
+      "title": "FrontierCS 2 用论文仓库检验编码智能体的研发能力",
+      "summary": "研究团队从 48 篇论文的公开仓库中移除关键实现，让智能体在限定时间内重做，用未见过的工作负载和原作者实现对照。团队公布的榜单中，最佳组合通过 28 项；分数测量的是模型与工具环境的组合。",
+      "why_it_matters": "给代码迁移验收一个参考：固定基线，保留评估者看不到的样本，避免用平均分掩盖关键场景的回退。",
+      "category": "AI",
+      "tags": [
+        "编码智能体",
+        "研发评测",
+        "软件工程"
+      ],
+      "source_name": "BAIR",
+      "source_url": "https://bair.berkeley.edu/blog/2026/12/02/fcs2/",
+      "image_url": null,
+      "published_at": null,
+      "evidence": "moderate",
+      "extra": {
+        "source_date": "2026-12-02"
+      }
+    },
+    {
+      "title": "Ai2 开放 MolmoWeb 2 的权重与训练资料",
+      "summary": "Ai2 发布三个规模的视觉网页智能体，以及权重、训练数据和代码。团队测试中，27B 版本在 Online-Mind2Web 的成功率从监督微调后的 64.8% 升至强化学习后的 75.3%。",
+      "why_it_matters": "可以复核训练方法，而不只比较产品演示；网站变化和评分方式仍会影响结果，不宜直接外推到生产可靠性。",
+      "category": "AI",
+      "tags": [
+        "视觉智能体",
+        "强化学习",
+        "开放权重"
+      ],
+      "source_name": "Ai2",
+      "source_url": "https://allenai.org/blog/molmoweb2",
+      "image_url": null,
+      "published_at": null,
+      "evidence": "moderate",
+      "extra": {
+        "source_date": "2026-12-02"
+      }
+    },
+    {
+      "title": "Gemini 4 Live 将首音延迟降至 0.39 秒（谷歌测试）",
+      "summary": "Google 发布 Gemini 4 Live 与独立的 Live Translate。前者提供可调推理级别，后者针对实时语音同传，两个模型开始通过 Gemini Live API 等渠道推出。",
+      "why_it_matters": "语音交互开始把首音速度和多步任务完成率分开优化；实际部署仍应在自己的网络和口音环境测试。",
+      "category": "AI",
+      "tags": [
+        "实时语音",
+        "同传",
+        "Gemini"
+      ],
+      "source_name": "Google",
+      "source_url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/",
+      "image_url": null,
+      "published_at": null,
+      "evidence": "moderate",
+      "extra": {
+        "source_date": "2026-12-02"
+      }
+    },
+    {
+      "title": "OpenAI 将 Dots 扩展到受支持地区的 ChatGPT Plus",
+      "summary": "官方公告称，Dots 向更多 Plus 用户开放，并加入 Activity 视图以查看进行中的工作。不同功能的地区和计划范围不完全相同。",
+      "why_it_matters": "把重复检查和一次性长任务分开管理更容易；是否适合交付，仍要看连接权限和可验证的最终结果。",
+      "category": "AI",
+      "tags": [
+        "ChatGPT",
+        "个人智能体",
+        "自动化"
+      ],
+      "source_name": "OpenAI",
+      "source_url": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt/",
+      "image_url": null,
+      "published_at": null,
+      "evidence": "strong",
+      "extra": {
+        "source_date": "2026-12-02"
+      }
+    },
+    {
+      "title": "局部递送厄达替尼的膀胱癌三期试验达到主要终点",
+      "summary": "强生称，MoonRISe-1 的首次计划期中分析显示，对存在 FGFR 改变的中危非肌层浸润性膀胱癌，局部递送装置相对膀胱灌注化疗改善无病生存。当前是申办方公布的主要结果，未在公告中给出完整效应量。",
+      "why_it_matters": "与实际治疗方案直接比较比单纯与观察比较更有参考价值；尚需查看复发、进展与不良反应的完整数据。",
+      "category": "MEDICINE",
+      "tags": [
+        "膀胱癌",
+        "随机三期",
+        "局部给药"
+      ],
+      "source_name": "Johnson & Johnson",
+      "source_url": "https://www.jnj.com/media-center/press-releases/johnson-johnson-reports-statistically-significant-improvement-in-disease-free-survival-with-erda-idrs-the-first-locally-delivered-targeted-therapy-in-intermediate-risk-bladder-cancer",
+      "image_url": null,
+      "published_at": null,
+      "evidence": "moderate",
+      "extra": {
+        "source_date": "2026-12-03"
+      }
+    },
+    {
+      "title": "重复前列腺活检研究：两种路径的感染都少，差异未达显著",
+      "summary": "PREVENT-2 随机试验中，完成符合方案活检的 961 人里，经会阴组出现 0/486 例感染，经直肠组为 2/475，差异未达统计显著。试验比较的是不常规使用预防抗生素的经会阴路径与有针对性预防的经直肠路径。",
+      "why_it_matters": "绝对事件数很少，不能把无显著差异解释为两种路径等效，也不能忽略两组抗生素策略的不同。",
+      "category": "MEDICINE",
+      "tags": [
+        "随机试验",
+        "活检",
+        "感染"
+      ],
+      "source_name": "JAMA Oncology",
+      "source_url": "https://jamanetwork.com/journals/jamaoncology/article-abstract/2857478",
+      "image_url": null,
+      "published_at": null,
+      "evidence": "strong",
+      "extra": {
+        "source_date": "2026-12-03"
+      }
+    },
+    {
+      "title": "Gotistobart 肺癌三期试验继续，尚非阳性疗效读出",
+      "summary": "BioNTech 与 OncoC4 宣布，转移性鳞状非小细胞肺癌的 PRESERVE-003 关键阶段将按原计划进入下一次期中分析。公告没有披露该阶段的最终疗效结果。",
+      "why_it_matters": "区分试验继续、期中分析和最终主要终点读出，避免把推进时间点误当作疗效确认。",
+      "category": "MEDICINE",
+      "tags": [
+        "肺癌",
+        "三期试验",
+        "期中分析"
+      ],
+      "source_name": "BioNTech",
+      "source_url": "https://www.biontech.com/us/en/home/mediaroom/news/statements/2026/12/PRESERVE-003-Phase-3-Clinical-Trial-of-Gotistobart-Advances-to-Second-Pre-Specified-Interim-Analysis.html",
+      "image_url": null,
+      "published_at": null,
+      "evidence": "moderate",
+      "extra": {
+        "source_date": "2026-12-03"
+      }
+    },
+    {
+      "title": "DeepInfer 提供 DeepSeek 模型在昇腾上的推理代码",
+      "summary": "DeepSeek 的 DeepInfer 仓库提供大规模推理实现，文档列出华为昇腾 950 与 NVIDIA SM100 相关支持。近期讨论焦点是国产芯片生产推理路径的可验证性。",
+      "why_it_matters": "可作为国产算力选型的试验起点；应拿同一模型、量化配置、上下文和并发来比吞吐、延迟与成本。",
+      "category": "CHINA",
+      "tags": [
+        "DeepSeek",
+        "昇腾",
+        "推理工程"
+      ],
+      "source_name": "DeepSeek GitHub",
+      "source_url": "https://github.com/deepseek-ai/DeepInfer",
+      "image_url": null,
+      "published_at": null,
+      "evidence": "moderate",
+      "extra": {}
+    },
+    {
+      "title": "中科院金属所用二维异质结改善 p 型晶体管表现",
+      "summary": "团队报告利用层间轨道杂化调控二维半导体的空穴浓度，降低电极接触电阻，并保持较好的关断表现。研究成果发表于 Nature Electronics。",
+      "why_it_matters": "二维互补逻辑的一道难题是兼顾 p 型掺杂和关断；这是器件级实验，还不是量产节点。",
+      "category": "CHINA",
+      "tags": [
+        "二维半导体",
+        "p 型晶体管",
+        "材料研究"
+      ],
+      "source_name": "中国科学院金属研究所",
+      "source_url": "https://imr.cas.cn/xwzx/kydt/202612/t20261202_8319023.html",
+      "image_url": null,
+      "published_at": null,
+      "evidence": "moderate",
+      "extra": {
+        "source_date": "2026-12-02"
+      }
+    },
+    {
+      "title": "AWS Trainium3SR 将预填充和解码分给不同芯片",
+      "summary": "AWS 公布的 Trainium3SR 用 Trainium3 处理预填充，由配套的 SRAM 芯片承担生成阶段的解码。发布方以自家模型展示结果，尚不能据此推断同类模型或不同负载的速度。",
+      "why_it_matters": "这把算力密集的读入和带宽敏感的生成分开优化；评估这类架构时，应分别看首 token 延迟、生成速度和并发吞吐。",
+      "category": "TECH",
+      "tags": [
+        "推理芯片",
+        "SRAM",
+        "预填充与解码"
+      ],
+      "source_name": "Amazon",
+      "source_url": "https://www.aboutamazon.com/news/aws/aws-trainium3sr-ai-inference-chip",
+      "image_url": null,
+      "published_at": null,
+      "evidence": "moderate",
+      "extra": {
+        "source_date": "2026-12-01"
+      }
+    },
+    {
+      "title": "北京通明湖论坛聚焦信创与 AI 融合",
+      "summary": "北京经开区的论坛公告列出基础软硬件与 AI 融合、智慧运维、RISC-V 以及央国企实践等议程。议程覆盖研发，也覆盖部署与运维。",
+      "why_it_matters": "值得留意有没有公开的实际迁移和运行指标；会议信息本身不等于项目通过生产验证。",
+      "category": "CHINA",
+      "tags": [
+        "信创",
+        "智慧运维",
+        "国产软件"
+      ],
+      "source_name": "北京市人民政府门户网站",
+      "source_url": "https://www.beijing.gov.cn/ywdt/gzdt/202612/t20261203_4965052.html",
+      "image_url": null,
+      "published_at": null,
+      "evidence": "strong",
+      "extra": {
+        "source_date": "2026-12-03"
+      }
+    },
+    {
+      "title": "美国 ISM 服务业 PMI 升至 55.8，就业分项却降至 48.9",
+      "summary": "11 月服务业 PMI 从 54.5 升至 55.8，新订单分项升至 61.9。就业分项回到收缩区间，价格分项从 73.0 降至 68.5，但仍在 50 以上。",
+      "why_it_matters": "需求、用工与成本没有朝同一方向变化；PMI 是扩散调查，不等于实际产出或就业增速。",
+      "category": "MACRO",
+      "tags": [
+        "美国",
+        "服务业",
+        "PMI"
+      ],
+      "source_name": "Institute for Supply Management",
+      "source_url": "https://www.ismworld.org/supply-management-news-and-reports/reports/ism-pmi-reports/services/november",
+      "image_url": null,
+      "published_at": null,
+      "evidence": "strong",
+      "extra": {
+        "source_date": "2026-12-03"
+      }
+    },
+    {
+      "title": "美国单周初请失业金降至 18.1 万",
+      "summary": "美国劳工部的季调初值显示，截至 11 月 28 日的一周，初请失业金人数为 18.1 万，比前周修正值少 1 万。该数值衡量申领，不直接反映招聘强弱。",
+      "why_it_matters": "临近假日的单周数字可能波动；与四周均值、续请和月度就业数据一起看更稳妥。",
+      "category": "MACRO",
+      "tags": [
+        "美国就业",
+        "初请失业金",
+        "高频数据"
+      ],
+      "source_name": "美国劳工部",
+      "source_url": "https://www.dol.gov/sites/dolgov/files/OPA/newsreleases/ui-claims/20261749.pdf",
+      "image_url": null,
+      "published_at": null,
+      "evidence": "strong",
+      "extra": {
+        "source_date": "2026-12-03"
+      }
+    },
+    {
+      "title": "Django 为三个受支持分支发布安全更新",
+      "summary": "Django 团队发布 6.1.4、6.0.11 和 5.2.20。项目建议按自己使用的受支持分支升级补丁版本。",
+      "why_it_matters": "维护者可检查直接及间接依赖中的 Django 版本，安排升级并做正常回归。",
+      "category": "OPEN_SOURCE",
+      "tags": [
+        "Django",
+        "Python",
+        "依赖维护"
+      ],
+      "source_name": "Django Project",
+      "source_url": "https://www.djangoproject.com/weblog/2026/dec/02/security-releases/",
+      "image_url": null,
+      "published_at": null,
+      "evidence": "strong",
+      "extra": {
+        "source_date": "2026-12-02"
+      }
+    }
+  ]
+}
