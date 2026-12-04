@@ -1,0 +1,254 @@
+{
+  "schema_version": 1,
+  "channel": "frontier",
+  "date": "2026-12-05",
+  "generated_at": "2026-12-04T23:57:03.698Z",
+  "title": "每日前沿简报",
+  "summary": "今天最值得关注的是终端研发工具与国产模型：Codex CLI 接入 Cloud 会话，Spring 开始孵化类型安全的智能体工作流，Qwen 已开放权重而 MiniMax M4 的首发公告仍将开放列为后续。临床研究中，小样本阴性试验和观察性关联都需要辨清证据边界。宏观方面，美国非农基本持平，消费者信心初值反而回升。",
+  "items": [
+    {
+      "title": "Qwen4-35B-A3B 开放权重：约 3B 激活，不等于 3B 级显存",
+      "summary": "通义千问于 12 月 4 日发布 Qwen4-35B-A3B，支持图文输入和最高 100 万 token 上下文。模型卡把语言主干、额外嵌入与多 token 预测模块分别列出。",
+      "why_it_matters": "本地部署要看实际权重、量化和上下文缓存，不能只根据每个 token 激活的参数数估算内存。",
+      "category": "CHINA",
+      "tags": [
+        "Qwen",
+        "开放权重",
+        "本地部署"
+      ],
+      "source_name": "Qwen Team",
+      "source_url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+      "image_url": null,
+      "published_at": null,
+      "evidence": "strong",
+      "extra": {
+        "source_date": "2026-12-04"
+      }
+    },
+    {
+      "title": "MiniMax 发布 M4，首发公告未同步开放权重",
+      "summary": "MiniMax 公布原生多模态 M4，官方列出约 2.74 万亿总参数、每 token 激活 660 亿参数和 100 万 token 上下文。首发公告明确把权重开放放在安全评估之后。",
+      "why_it_matters": "可跟踪长程编码的独立复测，但现在应区分 API 可用和权重可下载；两者对私有部署意义不同。",
+      "category": "CHINA",
+      "tags": [
+        "MiniMax",
+        "多模态",
+        "模型发布"
+      ],
+      "source_name": "MiniMax Research",
+      "source_url": "https://www.minimax.io/blog/m4",
+      "image_url": null,
+      "published_at": null,
+      "evidence": "strong",
+      "extra": {
+        "source_date": "2026-12-04"
+      }
+    },
+    {
+      "title": "Spring AI Agent 孵化类型安全的 Java/Kotlin 智能体工作流",
+      "summary": "Spring 团队与 JetBrains 合作推出实验项目，在 Spring AI 2.1 基础上增加类型化输入输出、图编排、持久化运行和 A2A 支持。团队计划将其并入 Spring AI 3.0，当前仍在孵化。",
+      "why_it_matters": "适合用小型内部原型验证结构化输出、人工审批及任务恢复，不宜立即当作正式生产依赖。",
+      "category": "AI",
+      "tags": [
+        "Spring",
+        "Java",
+        "Kotlin",
+        "Agent"
+      ],
+      "source_name": "Spring",
+      "source_url": "https://spring.io/blog/2026/12/03/spring-ai-agent-announcement/",
+      "image_url": null,
+      "published_at": null,
+      "evidence": "strong",
+      "extra": {
+        "source_date": "2026-12-03"
+      }
+    },
+    {
+      "title": "Codex CLI 0.174.0 在终端接入 Cloud 会话",
+      "summary": "新版本支持从 CLI 新建和恢复 Cloud 会话，可为新会话选环境；任务中心也能一起查看本地和已连接的云端任务。更新加入并排查看 diff，并扩展终端状态视图。",
+      "why_it_matters": "本地与云端任务更容易在一个入口切换，但本地未提交的代码、数据和依赖仍需单独确认可用性。",
+      "category": "AI",
+      "tags": [
+        "Codex",
+        "CLI",
+        "云端研发"
+      ],
+      "source_name": "OpenAI Codex Releases",
+      "source_url": "https://github.com/openai/codex/releases/tag/rust-v0.174.0",
+      "image_url": null,
+      "published_at": null,
+      "evidence": "strong",
+      "extra": {
+        "source_date": "2026-12-04"
+      }
+    },
+    {
+      "title": "Vercel AI SDK 7.1 支持在 Codex 会话运行中追加指导",
+      "summary": "Vercel 公告称，Codex 适配器接入 Codex app-server，调用者可以不等本轮结束就送入新的用户指示。版本还更新了工作流 Agent 相关能力。",
+      "why_it_matters": "对耗时任务，边运行边纠偏比结束后重开一轮更实用；不要把追加指导等同于撤销已经执行的操作。",
+      "category": "TECH",
+      "tags": [
+        "Vercel",
+        "Codex",
+        "工作流"
+      ],
+      "source_name": "Vercel",
+      "source_url": "https://vercel.com/blog/ai-sdk-7-1",
+      "image_url": null,
+      "published_at": null,
+      "evidence": "strong",
+      "extra": {}
+    },
+    {
+      "title": "Anthropic 公开希尔伯特空间不变子空间问题的反例稿及 Lean 实现",
+      "summary": "Anthropic 仓库公开了一份声称为 ℓ² 上不变子空间问题构造反例的手稿，并附 Lean 形式化和与原稿表述的差异说明。仓库提供额外内核复核方式，但这不等于已获独立数学界公认。",
+      "why_it_matters": "这类结果要分三层看：人的数学论证、机器核对的形式化陈述，以及原问题与该陈述是否一致。",
+      "category": "AI",
+      "tags": [
+        "数学研究",
+        "Lean",
+        "形式化验证"
+      ],
+      "source_name": "Anthropic formal-math",
+      "source_url": "https://github.com/anthropics/formal-math/blob/main/isp-hilbert-spaces/README.md",
+      "image_url": null,
+      "published_at": null,
+      "evidence": "moderate",
+      "extra": {}
+    },
+    {
+      "title": "OpenUI 再受关注：让模型从应用允许的组件里生成页面",
+      "summary": "OpenUI 以流式格式描述表单、表格等组件，由应用把模型输出解析并渲染；项目提供 React、Vue、Svelte 和 Angular 等运行时。12 月 4 日的 GitHub Trending 存档将其列上日榜。",
+      "why_it_matters": "对可审计的业务助手，限定可渲染组件比让模型自由生成可执行页面更便于控制；仍需由应用独立执行权限校验。",
+      "category": "OPEN_SOURCE",
+      "tags": [
+        "GitHub Trending",
+        "生成式界面",
+        "前端"
+      ],
+      "source_name": "Thesys GitHub",
+      "source_url": "https://github.com/thesysdev/openui",
+      "image_url": null,
+      "published_at": null,
+      "evidence": "moderate",
+      "extra": {
+        "trend_source": "https://trend.ondo.sh/github/r/thesysdev--openui/en.html"
+      }
+    },
+    {
+      "title": "儿童 ADHD 小型随机试验：居家经颅电刺激未改善主要工作记忆指标",
+      "summary": "44 名儿童和青少年参加了真实刺激与假刺激的随机比较，主要结局 n-back 工作记忆任务没有显著组间差异。个别由家长评估的次要结果有改善信号，但与主要结局不能互换。",
+      "why_it_matters": "当装置疗法同时公布多个结果时，应先看试验预设的主要指标和样本规模；这不是支持家庭自行尝试的证据。",
+      "category": "MEDICINE",
+      "tags": [
+        "儿童ADHD",
+        "随机试验",
+        "阴性结果"
+      ],
+      "source_name": "JAMA Network Open",
+      "source_url": "https://jamanetwork.com/journals/jamanetworkopen/fullarticle/2857287",
+      "image_url": null,
+      "published_at": "2026-12-03T16:00:00Z",
+      "evidence": "moderate",
+      "extra": {
+        "source_date": "2026-12-03"
+      }
+    },
+    {
+      "title": "前列腺癌淋巴结寡复发：15 次放疗方案的安全性证据仍有限",
+      "summary": "RHAPSODY 二期随机试验纳入 81 人。晚期 3 级及以上胃肠或泌尿毒性在 15 次分割组为 5.7%，25 次组没有观察到；事件少，无法从这个规模可靠判断两方案等效。",
+      "why_it_matters": "更短疗程可以减轻往返负担，但是否能普遍替代常规疗程，要看更多长期安全性和肿瘤控制数据。",
+      "category": "MEDICINE",
+      "tags": [
+        "前列腺癌",
+        "放疗",
+        "随机二期"
+      ],
+      "source_name": "JAMA Network Open",
+      "source_url": "https://jamanetwork.com/journals/jamanetworkopen/fullarticle/2857333",
+      "image_url": null,
+      "published_at": null,
+      "evidence": "moderate",
+      "extra": {
+        "source_date": "2026-12-04"
+      }
+    },
+    {
+      "title": "美国退伍军人队列：转换长期阿片方案与疼痛小幅下降相关",
+      "summary": "使用目标试验模拟方法的观察性研究纳入 3,746 名接受长期阿片治疗的退伍军人。12–18 个月时，转换丁丙诺啡组的疼痛评分较持续原方案组低，但研究不是随机分配。",
+      "why_it_matters": "它提供了后续试验线索，不能排除未测混杂，也不能据此自行减停或换药。",
+      "category": "MEDICINE",
+      "tags": [
+        "慢性疼痛",
+        "目标试验模拟",
+        "观察研究"
+      ],
+      "source_name": "JAMA Network Open",
+      "source_url": "https://jamanetwork.com/journals/jamanetworkopen/fullarticle/2857336",
+      "image_url": null,
+      "published_at": null,
+      "evidence": "moderate",
+      "extra": {
+        "source_date": "2026-12-04"
+      }
+    },
+    {
+      "title": "阿里巴巴宣布向科研人员开放「百慕大」科研系统",
+      "summary": "新华社援引阿里巴巴公告及负责人说明，系统基于千问，支持在研究人员主导下组织资料检索、对照与研究任务。公开消息没有给出可核实的完整访问条件或独立基准。",
+      "why_it_matters": "科研工作台是否实用，关键是能否把结论追溯到证据并复现，而不是一次调动多少智能体。",
+      "category": "CHINA",
+      "tags": [
+        "科研工作流",
+        "千问",
+        "证据溯源"
+      ],
+      "source_name": "新华社",
+      "source_url": "https://www.xinhuanet.com/tech/20261204/909d3ca211db4c76929e54f0d046b151/c.html",
+      "image_url": null,
+      "published_at": "2026-12-04T13:05:26+08:00",
+      "evidence": "moderate",
+      "extra": {
+        "source_date": "2026-12-04"
+      }
+    },
+    {
+      "title": "美国 11 月非农就业基本持平，失业率 4.0%",
+      "summary": "美国劳工统计局公布，11 月非农就业初值减少 6,000，9 月和 10 月合计下修 78,000。私人非农平均时薪环比上升 0.2%、同比上升 3.0%。",
+      "why_it_matters": "初读宜与后续修订、工资和家庭调查一起看；单月数据不能直接推断下次利率决定。",
+      "category": "MACRO",
+      "tags": [
+        "非农就业",
+        "美国",
+        "利率观察"
+      ],
+      "source_name": "美国劳工统计局",
+      "source_url": "https://www.bls.gov/news.release/empsit.nr0.htm",
+      "image_url": null,
+      "published_at": "2026-12-04T13:30:00Z",
+      "evidence": "strong",
+      "extra": {
+        "source_date": "2026-12-04"
+      }
+    },
+    {
+      "title": "密歇根大学 12 月消费者信心初值升至 55.7",
+      "summary": "消费者信心指数从 11 月 51.5 升至 55.7。未来一年通胀预期从 3.7% 降到 3.5%，但整体信心仍低于该年年初读数。",
+      "why_it_matters": "这是调查初值，不是实际消费增速；可和就业数据并读，理解预期与现实数据的方向差异。",
+      "category": "MACRO",
+      "tags": [
+        "美国",
+        "消费者信心",
+        "通胀预期"
+      ],
+      "source_name": "密歇根大学 Surveys of Consumers",
+      "source_url": "https://www.sca.isr.umich.edu/",
+      "image_url": null,
+      "published_at": "2026-12-04T15:00:00Z",
+      "evidence": "strong",
+      "extra": {
+        "source_date": "2026-12-04"
+      }
+    }
+  ]
+}
