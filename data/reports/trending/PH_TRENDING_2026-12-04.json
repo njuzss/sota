@@ -1,0 +1,319 @@
+{
+  "schema_version": 1,
+  "channel": "trending",
+  "date": "2026-12-04",
+  "generated_at": "2026-12-04T00:03:07.392Z",
+  "title": "Daily Trending Projects",
+  "summary": "本期最值得动手试的是三类小工具：用代码生成三维道具和平面图，以及用 JavaScript 做自己的 Mac 菜单栏组件。GitHub Trending、近期 Show HN 与 12 月 3 日项目榜各反映不同热度信号，不混算为滚动 24 小时增长。",
+  "top_picks": [
+    "wrong-nebula/forma",
+    "ChanMeng666/archlang",
+    "statico/macotron"
+  ],
+  "items": [
+    {
+      "title": "wrong-nebula/forma",
+      "summary": "纯 Rust 的无界面 3D 建模工具，提供 CLI、Wasm 和 MCP，以声明式管线执行几何操作和导出。",
+      "why_it_matters": "适合试做玩具、家具等可参数化的道具；它瞄准的是网格建模和预览，不等于替代 Blender 的动画或材质流程。",
+      "category": "3D / 创作工具",
+      "tags": [
+        "Rust",
+        "3D",
+        "MCP"
+      ],
+      "source_name": "GitHub",
+      "source_url": "https://github.com/wrong-nebula/forma",
+      "image_url": null,
+      "published_at": null,
+      "evidence": null,
+      "extra": {
+        "repo": "wrong-nebula/forma",
+        "github_stars": null,
+        "stars_growth": null,
+        "trend_signal": "入选 12 月 3 日 Daily Launch 的 GitHub 新项目榜。",
+        "trend_url": "https://dailylaunch.org/day/2026-12-03",
+        "language": "Rust",
+        "recommendation_type": "新发现"
+      }
+    },
+    {
+      "title": "ChanMeng666/archlang",
+      "summary": "用声明式文本描述房间、墙、门等元素，编译出带尺寸的 SVG、DXF 或 PDF，可做几何与布局检查。",
+      "why_it_matters": "适合把房间布局存入 Git，用 diff 审查修改；也可作为三维客厅的平面底稿，不能代替专业审图。",
+      "category": "开发工具 / CAD",
+      "tags": [
+        "平面图",
+        "DSL",
+        "CLI"
+      ],
+      "source_name": "GitHub",
+      "source_url": "https://github.com/ChanMeng666/archlang",
+      "image_url": null,
+      "published_at": null,
+      "evidence": null,
+      "extra": {
+        "repo": "ChanMeng666/archlang",
+        "github_stars": null,
+        "stars_growth": null,
+        "trend_signal": "近期作者在 Show HN 展示了在线编辑器，帖子进入 Show HN 前列。",
+        "trend_url": "https://news.ycombinator.com/item?id=50706368",
+        "language": "TypeScript",
+        "recommendation_type": "新发现"
+      }
+    },
+    {
+      "title": "statico/macotron",
+      "summary": "以 Swift 和 QuickJS 为基础，把菜单栏组件、窗口操作、热键等功能做成可编辑的 JavaScript 插件。",
+      "why_it_matters": "如果你想把自己电脑上的数据做成一个菜单栏小组件，它比通用系统监控更灵活；试装时先看插件使用的权限。",
+      "category": "macOS / 插件",
+      "tags": [
+        "菜单栏",
+        "QuickJS",
+        "Swift"
+      ],
+      "source_name": "GitHub",
+      "source_url": "https://github.com/statico/macotron",
+      "image_url": null,
+      "published_at": null,
+      "evidence": null,
+      "extra": {
+        "repo": "statico/macotron",
+        "github_stars": null,
+        "stars_growth": null,
+        "trend_signal": "作者新近在 Show HN 展示了可编程菜单栏插件，仍属早期社区信号。",
+        "trend_url": "https://news.ycombinator.com/item?id=50748684",
+        "language": "Swift",
+        "recommendation_type": "新发现"
+      }
+    },
+    {
+      "title": "hyscaler/HyScribe",
+      "summary": "尝试用 Rust 实现 WordPress 运行所需的能力，瞄准现有 WordPress 站点替换。",
+      "why_it_matters": "它的价值取决于插件、主题与数据能否原样迁移；值得用副本验证，不宜先在生产站切换。",
+      "category": "Web / CMS",
+      "tags": [
+        "Rust",
+        "WordPress",
+        "迁移"
+      ],
+      "source_name": "GitHub",
+      "source_url": "https://github.com/hyscaler/HyScribe",
+      "image_url": null,
+      "published_at": null,
+      "evidence": null,
+      "extra": {
+        "repo": "hyscaler/HyScribe",
+        "github_stars": null,
+        "stars_growth": null,
+        "trend_signal": "作者在 Show HN 发帖引发了对替换可行性和兼容性的讨论。",
+        "trend_url": "https://news.ycombinator.com/item?id=50744619",
+        "language": "Rust",
+        "recommendation_type": "新发现"
+      }
+    },
+    {
+      "title": "dellarb/registreasy",
+      "summary": "基于 CNCF Distribution 的轻量自托管镜像仓库，把浏览和读写账户管理包在一个容器里。",
+      "why_it_matters": "适合小团队或家庭实验室做简单分发；需要细粒度权限、审计或组织隔离时，需另行评估。",
+      "category": "自托管 / 开发工具",
+      "tags": [
+        "Docker",
+        "Registry",
+        "自托管"
+      ],
+      "source_name": "GitHub",
+      "source_url": "https://github.com/dellarb/registreasy",
+      "image_url": null,
+      "published_at": null,
+      "evidence": null,
+      "extra": {
+        "repo": "dellarb/registreasy",
+        "github_stars": null,
+        "stars_growth": null,
+        "trend_signal": "作者在 Show HN 展示了单容器、两个账户的设计。",
+        "trend_url": "https://news.ycombinator.com/item?id=50740889",
+        "language": null,
+        "recommendation_type": "新发现"
+      }
+    },
+    {
+      "title": "Koimsurai/Arke",
+      "summary": "以 Rust 和 GPUI 构建的 Windows 文件管理器，把目录列出、缩略图和文件操作放到界面线程之外，支持快速预览。",
+      "why_it_matters": "可以拿大目录和混合文件类型验证交互流畅性，不必把作者展示的基准当成自己的实测。",
+      "category": "Windows / 桌面工具",
+      "tags": [
+        "Rust",
+        "GPUI",
+        "文件管理"
+      ],
+      "source_name": "GitHub",
+      "source_url": "https://github.com/Koimsurai/Arke",
+      "image_url": null,
+      "published_at": null,
+      "evidence": null,
+      "extra": {
+        "repo": "Koimsurai/Arke",
+        "github_stars": null,
+        "stars_growth": null,
+        "trend_signal": "作者近期在 V2EX 分享了项目，亦入选 12 月 3 日新项目榜。",
+        "trend_url": "https://edge.v2ex.com/t/1260336",
+        "language": "Rust",
+        "recommendation_type": "新发现"
+      }
+    },
+    {
+      "title": "pithings/unkernel",
+      "summary": "把 Linux 内核编译到 WebAssembly，在浏览器或 Node.js 中探索不依赖传统 VM 启动流程的 Linux 用户态体验。",
+      "why_it_matters": "适合做可交互演示、研究浏览器中的运行时和隔离边界，不应直接当作生产容器替代品。",
+      "category": "系统实验",
+      "tags": [
+        "Linux",
+        "Wasm",
+        "运行时"
+      ],
+      "source_name": "GitHub",
+      "source_url": "https://github.com/pithings/unkernel",
+      "image_url": null,
+      "published_at": null,
+      "evidence": null,
+      "extra": {
+        "repo": "pithings/unkernel",
+        "github_stars": null,
+        "stars_growth": null,
+        "trend_signal": "登上 12 月 3 日 Daily Launch 榜单；项目仓库提供实现和可试用入口。",
+        "trend_url": "https://dailylaunch.org/day/2026-12-03",
+        "language": null,
+        "recommendation_type": "新发现"
+      }
+    },
+    {
+      "title": "robbietilton/Editroom",
+      "summary": "面向 Apple Silicon 的开源原生视频编辑器，仓库公开 Xcode 工程。",
+      "why_it_matters": "适合试剪一段本地素材、比较原生剪辑器的上手成本；先验证自己常用的格式和导出。",
+      "category": "macOS / 创作工具",
+      "tags": [
+        "视频剪辑",
+        "Apple Silicon",
+        "原生应用"
+      ],
+      "source_name": "GitHub",
+      "source_url": "https://github.com/robbietilton/Editroom",
+      "image_url": null,
+      "published_at": null,
+      "evidence": null,
+      "extra": {
+        "repo": "robbietilton/Editroom",
+        "github_stars": null,
+        "stars_growth": null,
+        "trend_signal": "入选 12 月 3 日 Daily Launch 开源工具榜。",
+        "trend_url": "https://dailylaunch.org/day/2026-12-03",
+        "language": "Swift",
+        "recommendation_type": "新发现"
+      }
+    },
+    {
+      "title": "FrigadeHQ/yogurt",
+      "summary": "在本地记录会议音频、转写并整理摘要，不需要让会议机器人入会。",
+      "why_it_matters": "值得测试中文和多人音频的效果；无机器人入会不等于可以跳过告知与组织授权。",
+      "category": "效率 / 本地 AI",
+      "tags": [
+        "会议纪要",
+        "本地推理",
+        "跨平台"
+      ],
+      "source_name": "GitHub",
+      "source_url": "https://github.com/FrigadeHQ/yogurt",
+      "image_url": null,
+      "published_at": null,
+      "evidence": null,
+      "extra": {
+        "repo": "FrigadeHQ/yogurt",
+        "github_stars": null,
+        "stars_growth": null,
+        "trend_signal": "入选近期新项目榜，官方 Releases 也持续记录 Windows、Linux 和浏览器会议支持的改进。",
+        "trend_url": "https://dailylaunch.org/day/2026-12-03",
+        "language": null,
+        "recommendation_type": "新发现"
+      }
+    },
+    {
+      "title": "RMvdesi/obsidian-prism",
+      "summary": "面向 Antigravity 的视觉界面实验，以动态光学效果和两套交互方式探索信息呈现。",
+      "why_it_matters": "主要适合做动效和交互原型参考；仓库名里虽有 Obsidian，不把它当作 Obsidian 笔记插件推荐。",
+      "category": "UI / 创意实验",
+      "tags": [
+        "界面设计",
+        "动效",
+        "Antigravity"
+      ],
+      "source_name": "GitHub",
+      "source_url": "https://github.com/RMvdesi/obsidian-prism",
+      "image_url": null,
+      "published_at": null,
+      "evidence": null,
+      "extra": {
+        "repo": "RMvdesi/obsidian-prism",
+        "github_stars": null,
+        "stars_growth": null,
+        "trend_signal": "登上 12 月 3 日 Daily Launch 开源项目榜。",
+        "trend_url": "https://dailylaunch.org/day/2026-12-03",
+        "language": null,
+        "recommendation_type": "新发现"
+      }
+    },
+    {
+      "title": "obra/superpowers",
+      "summary": "把澄清、规划、测试和评审等研发步骤整理为编码 Agent 可复用的技能。",
+      "why_it_matters": "适合给迁移比对、缺陷修复等重复工作建立一致的检查点；应保留团队自己的验收标准。",
+      "category": "Agent Skills",
+      "tags": [
+        "研发工作流",
+        "测试",
+        "编码助手"
+      ],
+      "source_name": "GitHub",
+      "source_url": "https://github.com/obra/superpowers",
+      "image_url": null,
+      "published_at": null,
+      "evidence": null,
+      "extra": {
+        "repo": "obra/superpowers",
+        "github_stars": 332227,
+        "stars_growth": "906（GitHub Trending 榜面 today，并非已核验的滚动 24 小时）",
+        "trend_signal": "GitHub Trending 日榜快照显示仍有明显关注。",
+        "trend_url": "https://github.com/trending",
+        "language": "Shell",
+        "recommendation_type": "持续热门",
+        "last_recommended_at": "2026-12-02",
+        "repeat_reason": "12 月 2 日入选后，当前 GitHub 日榜快照仍位居前列；可用于复用研发检查点。"
+      }
+    },
+    {
+      "title": "openvinotoolkit/openvino",
+      "summary": "Intel 推动的开源推理工具链，用于转换、优化和部署模型。",
+      "why_it_matters": "适合对照 CPU、集成 GPU 等已有硬件做实测；结果取决于模型、算子和目标设备。",
+      "category": "AI / 推理框架",
+      "tags": [
+        "推理",
+        "部署",
+        "CPU"
+      ],
+      "source_name": "GitHub",
+      "source_url": "https://github.com/openvinotoolkit/openvino",
+      "image_url": null,
+      "published_at": null,
+      "evidence": null,
+      "extra": {
+        "repo": "openvinotoolkit/openvino",
+        "github_stars": 13736,
+        "stars_growth": "128（GitHub Trending 榜面 today，并非已核验的滚动 24 小时）",
+        "trend_signal": "GitHub Trending 日榜快照上仍有新增关注。",
+        "trend_url": "https://github.com/trending",
+        "language": "C++",
+        "recommendation_type": "持续热门",
+        "last_recommended_at": "2026-12-02",
+        "repeat_reason": "12 月 2 日入选后，本轮日榜快照仍可见，且通用硬件推理部署具实用价值。"
+      }
+    }
+  ]
+}
