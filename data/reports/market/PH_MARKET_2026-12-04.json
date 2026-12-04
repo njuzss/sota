@@ -1,0 +1,128 @@
+{
+  "schema_version": 1,
+  "channel": "market",
+  "date": "2026-12-04",
+  "generated_at": "2026-12-04T15:32:26+08:00",
+  "title": "A股收盘点评",
+  "market_open": true,
+  "indices": [
+    {
+      "name": "上证指数",
+      "code": "000001",
+      "close": null,
+      "change_pct": -1.24
+    },
+    {
+      "name": "深证成指",
+      "code": "399001",
+      "close": null,
+      "change_pct": -3.03
+    },
+    {
+      "name": "创业板指",
+      "code": "399006",
+      "close": null,
+      "change_pct": -4.48
+    },
+    {
+      "name": "科创50",
+      "code": "000688",
+      "close": null,
+      "change_pct": null
+    },
+    {
+      "name": "科创综指",
+      "code": "000680",
+      "close": null,
+      "change_pct": null
+    }
+  ],
+  "metrics": {
+    "turnover": "约2.02万亿元（沪深两市）",
+    "up_count": null,
+    "down_count": null,
+    "limit_up": null,
+    "limit_down": null
+  },
+  "leading_sectors": [
+    {
+      "name": "网络安全与量子科技",
+      "reason": "部分个股逆势连板，具体催化尚未核实。"
+    },
+    {
+      "name": "华为产业链",
+      "reason": "局部题材保持活跃。"
+    },
+    {
+      "name": "白酒",
+      "reason": "逆势反弹，可能体现防御性轮动。"
+    }
+  ],
+  "lagging_sectors": [
+    {
+      "name": "电子特气",
+      "reason": "前日强势方向出现明显回撤。"
+    },
+    {
+      "name": "电池产业链",
+      "reason": "多只相关股票下挫。"
+    },
+    {
+      "name": "CPO",
+      "reason": "光通信相关股票显著调整。"
+    }
+  ],
+  "sentiment": {
+    "stage": "放量普跌、风险偏好下降（判断）",
+    "summary": "成长指数跌幅明显大于沪指，市场宽度恶化。",
+    "evidence": [
+      "财联社经PANews转述：沪深成交较前日增加约3950亿元，全市场接近5100只股票下跌。",
+      "创业板指跌4.48%，深证成指跌3.03%。"
+    ]
+  },
+  "analysis": "已确认事实（媒体收盘快讯）：主要指数冲高回落，成交放大；12月3日沪深成交约1.63万亿元。12月4日每日经济新闻报道央行开展2230亿元隔夜逆回购，利率1.25%，据Wind到期量计算净回笼2280亿元。市场解释：成长股集中调整与少数防御及主题方向相对抗跌并存，可能反映风险预算收缩；成交放大并不能证明资金净流出。推断：若后续宽度未修复，局部连板未必能带动整体反弹。不确定性：尚未取得交易所终值及独立完整收盘统计，指数点位、科创指数终值、精确涨跌家数及涨跌停数留空，不以午盘替代；未确认具体下跌触发事件，也不将公开市场净回笼直接归因为股市下跌。",
+  "outlook": {
+    "horizon": "1-5 trading days",
+    "scenarios": [
+      {
+        "name": "修复",
+        "conditions": "若下跌家数明显减少且成长指数企稳",
+        "implication": "超跌成长方向可能出现修复，但需成交结构确认。"
+      },
+      {
+        "name": "震荡分化",
+        "conditions": "若成交回落且防御与主题轮动延续",
+        "implication": "指数可能震荡，局部行情持续性仍待观察。"
+      },
+      {
+        "name": "继续承压",
+        "conditions": "若放量下跌延续且前期强势股补跌",
+        "implication": "风险偏好可能进一步下降。"
+      }
+    ],
+    "risks": [
+      "高波动成长股估值压缩",
+      "流动性变化与年末政策预期落差",
+      "主题交易拥挤"
+    ],
+    "opportunities": [
+      "观察网络安全与量子科技的持续性及业绩支撑",
+      "观察白酒相对强弱能否延续",
+      "观察算力及电池产业链是否出现宽度与量价同步修复"
+    ]
+  },
+  "sources": [
+    {
+      "name": "PANews转述财联社12月4日收评",
+      "url": "https://tw.tradingview.com/news/panews%3Accc925480acdf%3A0/"
+    },
+    {
+      "name": "PANews转述财联社12月3日收评",
+      "url": "https://tw.tradingview.com/news/panews%3A1832750f6acdf%3A0/"
+    },
+    {
+      "name": "每日经济新闻12月4日午间报道（仅用于公开市场操作）",
+      "url": "https://www.nbd.com.cn/articles/2026-12-04/4668071.html"
+    }
+  ]
+}
