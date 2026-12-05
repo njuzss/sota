@@ -1,0 +1,258 @@
+{
+  "schema_version": 1,
+  "channel": "frontier",
+  "date": "2026-12-06",
+  "generated_at": "2026-12-05T23:58:25.658Z",
+  "title": "每日前沿简报",
+  "summary": "天问二号首次取得小行星样品。腾讯与谷歌的研究分别给出了生产技能治理、推理后训练的新证据；临床方面，围手术期氯胺酮预防慢性术后疼痛未达显著。证监会征求意见稿、先进制造业集群名单和加拿大就业数据也值得留意。",
+  "items": [
+    {
+      "title": "天问二号首次取得小行星 2016HO3 样品",
+      "summary": "12 月 5 日，天问二号首次采样成功，探测器随后安全复飞。团队计划在确保安全的前提下继续采样和科学探测。",
+      "why_it_matters": "已经取得样品，但并未运回地球；返程和地面分析仍是后续里程碑。",
+      "category": "CHINA",
+      "tags": [
+        "深空探测",
+        "天问二号",
+        "小行星"
+      ],
+      "source_name": "中国科学院国家空间科学中心",
+      "source_url": "https://www.nssc.ac.cn/xwdt2015/xwsd2015/202612/t20261205_8321823.html",
+      "image_url": null,
+      "published_at": null,
+      "evidence": "strong",
+      "extra": {
+        "source_date": "2026-12-05"
+      }
+    },
+    {
+      "title": "腾讯 SkillTide：用生产反馈修订 Agent 技能并持续回归",
+      "summary": "团队把多轮执行记录转成案例，对技能做局部修改，并对只读任务重放、对写操作基于历史记录做模拟。六个月部署中，作者报告最近三个月技能相关问题占比从 15.29% 降至 3.05%，这是单一平台观察结果。",
+      "why_it_matters": "可借鉴的是把失败案例、技能变更和回归证据串起来，而不是把单企业报告的提升直接外推。",
+      "category": "AI",
+      "tags": [
+        "Agent Skills",
+        "回归测试",
+        "腾讯"
+      ],
+      "source_name": "arXiv",
+      "source_url": "https://arxiv.org/abs/2612.04441",
+      "image_url": null,
+      "published_at": "2026-12-02T09:35:41Z",
+      "evidence": "moderate",
+      "extra": {
+        "source_date": "2026-12-02"
+      }
+    },
+    {
+      "title": "谷歌提出不用标注推理过程的 Commitment Tuning",
+      "summary": "Google Research 将强化学习式目标和近似监督训练的目标置于同一连续谱，用参数调节对低成功概率样本的更新力度。作者实验显示，较强信号有助于走出冷启动，较弱信号更抗答案噪声。",
+      "why_it_matters": "使推理后训练的冷启动与抗噪取舍成为可测变量；不代表适用于任意底模或领域。",
+      "category": "AI",
+      "tags": [
+        "推理模型",
+        "强化学习",
+        "后训练"
+      ],
+      "source_name": "Google Research",
+      "source_url": "https://research.google/blog/commitment-tuning-training-reasoning-models-without-annotated-rationales/",
+      "image_url": null,
+      "published_at": null,
+      "evidence": "moderate",
+      "extra": {
+        "source_date": "2026-12-04"
+      }
+    },
+    {
+      "title": "NetHack+：把长程智能体测试做成可配置环境",
+      "summary": "团队提供可调游戏环境、检查点与更一致的基线接口，用以研究感知和控制摩擦对规划的影响。论文中检查点搜索改善游戏指标，但在更长任务上仍存在明显差距。",
+      "why_it_matters": "比只看最高分更容易区分状态恢复、工具接口、成本和规划分别带来的变化。",
+      "category": "AI",
+      "tags": [
+        "长程任务",
+        "Agent 评测",
+        "NetHack"
+      ],
+      "source_name": "arXiv",
+      "source_url": "https://arxiv.org/abs/2612.06161",
+      "image_url": null,
+      "published_at": null,
+      "evidence": "moderate",
+      "extra": {
+        "source_date": "2026-12-03"
+      }
+    },
+    {
+      "title": "大型随机试验：围手术期氯胺酮未显著预防慢性术后疼痛",
+      "summary": "ROCKet 多中心随机试验中 4,831 人接受手术；术后三个月慢性疼痛或死亡比例为氯胺酮组 22.6%、安慰剂组 24.6%，差异未达显著。氯胺酮组精神症状相关不良反应更常见。",
+      "why_it_matters": "应把长期疼痛预防与短期镇痛用途分开，小型试验的趋势不能代替这项较大试验。",
+      "category": "MEDICINE",
+      "tags": [
+        "麻醉",
+        "术后疼痛",
+        "随机试验"
+      ],
+      "source_name": "The Lancet",
+      "source_url": "https://www.sciencedirect.com/science/article/pii/S0140673626017642",
+      "image_url": null,
+      "published_at": null,
+      "evidence": "strong",
+      "extra": {
+        "source_date": "2026-12-03"
+      }
+    },
+    {
+      "title": "IgA 肾病药 VOYXACT 的正式批准申请获优先审评",
+      "summary": "大冢披露，FDA 将基于 VISIONARY 三期两年肾功能数据审查转为正式批准的申请，申请也纳入自动注射器。目标审评日期为 2027 年 4 月 6 日，优先审评不等于获批。",
+      "why_it_matters": "关键是长期肾功能终点能否支持既有加速批准；审评进度不是新的疗效证据。",
+      "category": "MEDICINE",
+      "tags": [
+        "IgA 肾病",
+        "优先审评",
+        "三期试验"
+      ],
+      "source_name": "Otsuka",
+      "source_url": "https://otsuka-us.com/voyxact-sBLA-filing-acceptance-update",
+      "image_url": null,
+      "published_at": null,
+      "evidence": "strong",
+      "extra": {
+        "source_date": "2026-12-04"
+      }
+    },
+    {
+      "title": "FDA 加速批准 tirabrutinib 治疗特定原发性中枢神经系统淋巴瘤",
+      "summary": "适用人群为已接受至少一线治疗、且既往治疗包含大剂量甲氨蝶呤方案的成人。FDA 公布的独立审查客观缓解率为 68%，中位缓解持续 9.3 个月；加速批准仍需后续确认临床获益。",
+      "why_it_matters": "这一罕见肿瘤多了一个有明确适应证的治疗选择，但缓解率不等于生存获益。",
+      "category": "MEDICINE",
+      "tags": [
+        "淋巴瘤",
+        "FDA",
+        "加速批准"
+      ],
+      "source_name": "FDA",
+      "source_url": "https://www.fda.gov/drugs/cancer-approvals/fda-grants-accelerated-approval-tirabrutinib-primary-central-nervous-system-lymphoma",
+      "image_url": null,
+      "published_at": null,
+      "evidence": "strong",
+      "extra": {
+        "source_date": "2026-12-03"
+      }
+    },
+    {
+      "title": "证监会就利用未公开信息交易的处罚实施规则征求意见",
+      "summary": "草案区分未公开信息和内幕信息，说明如何识别趋同交易，并拟按成交金额、时间与证券数量等划分处罚阶次。现阶段是征求意见稿，不是已生效规则。",
+      "why_it_matters": "证券机构可对照检查信息隔离、员工交易监测及留痕是否覆盖拟明确的认定要素。",
+      "category": "MACRO",
+      "tags": [
+        "证监会",
+        "证券监管",
+        "未公开信息"
+      ],
+      "source_name": "中国证监会",
+      "source_url": "https://www.csrc.gov.cn/csrc/c100028/c7675034/content.shtml",
+      "image_url": null,
+      "published_at": null,
+      "evidence": "strong",
+      "extra": {
+        "source_date": "2026-12-04"
+      }
+    },
+    {
+      "title": "工信部公布 16 个国家先进制造业集群",
+      "summary": "工信部公布经评审和公示确定的 16 个集群，上海、深广韶和杭甬的人工智能集群入选。名单是产业组织安排，不等于已公布资金投放或新增产值。",
+      "why_it_matters": "后续看跨城资源协同、共用服务和实际项目落地，不能仅凭入选推断单家公司受益。",
+      "category": "CHINA",
+      "tags": [
+        "产业政策",
+        "先进制造",
+        "人工智能"
+      ],
+      "source_name": "工业和信息化部",
+      "source_url": "https://www.miit.gov.cn/jgsj/ghs/wjfb/art/2026/art_e7a8f59775dc496cb40a2c2bb1954c96.html",
+      "image_url": null,
+      "published_at": null,
+      "evidence": "strong",
+      "extra": {
+        "source_date": "2026-12-04"
+      }
+    },
+    {
+      "title": "电网公平开放监管办法明确并网流程和时限",
+      "summary": "国家发改委公布办法，自 2027 年 1 月 1 日起施行。新规覆盖电源接网申请、设计方案答复、工程协议与并网验收，要求电网企业公开流程及时限。",
+      "why_it_matters": "项目能否在可预期的窗口完成并网，是比原则表述更具体的建设和投资变量。",
+      "category": "CHINA",
+      "tags": [
+        "并网",
+        "新能源",
+        "电力监管"
+      ],
+      "source_name": "国家发展改革委",
+      "source_url": "https://www.ndrc.gov.cn/xxgk/zcfb/fzggwl/202612/t20261204_1409265.html",
+      "image_url": null,
+      "published_at": null,
+      "evidence": "strong",
+      "extra": {
+        "source_date": "2026-12-04"
+      }
+    },
+    {
+      "title": "加拿大 11 月就业小幅上升，失业率降至 6.4%",
+      "summary": "加拿大统计局公布就业人数环比增加 2.4 万，失业率下降 0.3 个百分点至 6.4%。寻找工作人数减少也是失业率下降的原因，过去 12 个月就业人数基本未增。",
+      "why_it_matters": "单月失业率改善不等于就业全面转强，应一起看劳动参与情况与同比就业。",
+      "category": "MACRO",
+      "tags": [
+        "加拿大",
+        "就业",
+        "宏观数据"
+      ],
+      "source_name": "Statistics Canada",
+      "source_url": "https://www150.statcan.gc.ca/n1/daily-quotidien/261204/dq261204a-eng.htm",
+      "image_url": null,
+      "published_at": null,
+      "evidence": "strong",
+      "extra": {
+        "source_date": "2026-12-04"
+      }
+    },
+    {
+      "title": "Databasus 新增 PostgreSQL 物理备份验证",
+      "summary": "开源数据库备份工具 v3.76.0 增加 PostgreSQL 物理备份验证，还支持经 SSH 备份 SQLite。发行说明同时列出恢复验证容器的网络隔离调整。",
+      "why_it_matters": "备份任务成功不代表能恢复。值得在测试库对照恢复耗时、数据一致性以及隔离边界，再决定是否用于正式环境。",
+      "category": "OPEN_SOURCE",
+      "tags": [
+        "PostgreSQL",
+        "SQLite",
+        "备份恢复",
+        "开源"
+      ],
+      "source_name": "GitHub Releases",
+      "source_url": "https://github.com/databasus/databasus/releases/tag/v3.76.0",
+      "image_url": null,
+      "published_at": null,
+      "evidence": "strong",
+      "extra": {
+        "source_date": "2026-12-04"
+      }
+    },
+    {
+      "title": "NASA 的 Europa Clipper 完成地球引力助推",
+      "summary": "NASA 确认探测器 12 月 3 日飞掠地球，运行正常，仍计划于 2030 年抵达木星系统。团队也利用飞掠机会校准仪器。",
+      "why_it_matters": "这是长周期深空任务的轨道与设备验证节点，不是已经抵达木卫二。",
+      "category": "TECH",
+      "tags": [
+        "NASA",
+        "深空探测",
+        "木卫二"
+      ],
+      "source_name": "NASA Science",
+      "source_url": "https://science.nasa.gov/blogs/europa-clipper/2026/12/03/nasas-europa-clipper-successfully-completes-earth-gravity-assist/",
+      "image_url": null,
+      "published_at": null,
+      "evidence": "strong",
+      "extra": {
+        "source_date": "2026-12-03"
+      }
+    }
+  ]
+}
