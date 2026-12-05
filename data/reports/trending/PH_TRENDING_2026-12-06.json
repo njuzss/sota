@@ -1,0 +1,326 @@
+{
+  "schema_version": 1,
+  "channel": "trending",
+  "date": "2026-12-06",
+  "generated_at": "2026-12-05T23:57:36.282Z",
+  "title": "Daily Trending Projects",
+  "summary": "今日优先推荐 OpenMontageInc/OpenMontage、ersinkoc/phonebox、jundot/omlx。重点看能用小样本或闲置设备验证的项目，热度依据为最新可查 GitHub 日榜快照、12 月 5 日项目榜或近期 Show HN；不把榜面 stars today 当精确的滚动 24 小时增长。",
+  "top_picks": [
+    "OpenMontageInc/OpenMontage",
+    "ersinkoc/phonebox",
+    "jundot/omlx"
+  ],
+  "items": [
+    {
+      "title": "OpenMontageInc/OpenMontage",
+      "summary": "把编程助手接入视频制作流程，仓库提供素材剪辑、字幕、配音、合成与渲染等管线，并用 Backlot 显示制作进度。",
+      "why_it_matters": "用授权的短素材试一次由镜头清单到粗剪的流程；自带素材传不传外部服务，取决于启用的工具和供应商。",
+      "category": "Creative Tools",
+      "tags": [
+        "视频剪辑",
+        "FFmpeg",
+        "Agent"
+      ],
+      "source_name": "GitHub",
+      "source_url": "https://github.com/OpenMontageInc/OpenMontage",
+      "image_url": null,
+      "published_at": null,
+      "evidence": "moderate",
+      "extra": {
+        "repo": "OpenMontageInc/OpenMontage",
+        "github_stars": null,
+        "stars_growth": null,
+        "trend_signal": "12 月 5 日 GitHub Trending 收录快照；旧仓库地址已跳转至组织名下。",
+        "trend_source_url": "https://trending.magikaru.com/",
+        "language": null,
+        "recommendation_type": "新发现"
+      }
+    },
+    {
+      "title": "ersinkoc/phonebox",
+      "summary": "把闲置安卓手机当成电脑旁边的触控面板，显示系统指标、编程会话状态或快捷按钮，可通过 USB 或配对 Wi‑Fi 连接。",
+      "why_it_matters": "适合把常驻的监控窗口移出主屏；使用自己的设备和本地连接，不必为了小组件开公网访问。",
+      "category": "Desktop / Android",
+      "tags": [
+        "Android",
+        "macOS",
+        "监控",
+        "小组件"
+      ],
+      "source_name": "GitHub",
+      "source_url": "https://github.com/ersinkoc/phonebox",
+      "image_url": null,
+      "published_at": null,
+      "evidence": "moderate",
+      "extra": {
+        "repo": "ersinkoc/phonebox",
+        "github_stars": null,
+        "stars_growth": null,
+        "trend_signal": "12 月 5 日 GitHub 项目榜收录；仓库文档确认支持本地连接。",
+        "trend_source_url": "https://dailylaunch.org/day/2026-12-05",
+        "language": null,
+        "recommendation_type": "新发现"
+      }
+    },
+    {
+      "title": "jundot/omlx",
+      "summary": "面向 Apple Silicon 的本地推理服务，可用 macOS 菜单栏管理，并提供连续批处理和 SSD 缓存。",
+      "why_it_matters": "有多轮本地推理需求时值得与现有运行器比较长上下文内存、缓存命中和首字延迟；别把宣传数字直接套到自己的机型。",
+      "category": "Local AI",
+      "tags": [
+        "Apple Silicon",
+        "MLX",
+        "推理",
+        "KV 缓存"
+      ],
+      "source_name": "GitHub",
+      "source_url": "https://github.com/jundot/omlx",
+      "image_url": null,
+      "published_at": null,
+      "evidence": "moderate",
+      "extra": {
+        "repo": "jundot/omlx",
+        "github_stars": 24460,
+        "stars_growth": null,
+        "trend_signal": "最新可查 GitHub Trending 日榜快照收录，榜面显示 75 stars today。",
+        "trend_source_url": "https://github.com/trending",
+        "language": "Python",
+        "recommendation_type": "新发现"
+      }
+    },
+    {
+      "title": "bobjansen/Ibex",
+      "summary": "给 DataFrame 提供紧凑的表达语言，可在交互环境试跑和编译为 C++，另有实验性的 Polars 执行引擎。",
+      "why_it_matters": "适合对聚合和连接分别做样本对照；作者的基准也列了部分多核连接更慢，不能理解为全面快于 Polars。",
+      "category": "Data Tools",
+      "tags": [
+        "DataFrame",
+        "Polars",
+        "C++"
+      ],
+      "source_name": "GitHub",
+      "source_url": "https://github.com/bobjansen/Ibex",
+      "image_url": null,
+      "published_at": null,
+      "evidence": "moderate",
+      "extra": {
+        "repo": "bobjansen/Ibex",
+        "github_stars": null,
+        "stars_growth": null,
+        "trend_signal": "近期作者在 Show HN 发布，讨论了独立 DSL 及 Polars 引擎。",
+        "trend_source_url": "https://news.ycombinator.com/item?id=50776426",
+        "language": "C++",
+        "recommendation_type": "新发现"
+      }
+    },
+    {
+      "title": "DEEIX-AI/cpui",
+      "summary": "以 CPU 绘制界面的 Rust 原生应用框架，窗口、输入和无障碍等集成使用系统接口；部分平台仍是实验支持。",
+      "why_it_matters": "适合评估轻量桌面工具和无 GPU 环境的基本 UI，不意味着 CPU 渲染天然比 GPU 快。",
+      "category": "Developer Tools",
+      "tags": [
+        "Rust",
+        "桌面 UI",
+        "软件渲染"
+      ],
+      "source_name": "GitHub",
+      "source_url": "https://github.com/DEEIX-AI/cpui",
+      "image_url": null,
+      "published_at": null,
+      "evidence": "moderate",
+      "extra": {
+        "repo": "DEEIX-AI/cpui",
+        "github_stars": null,
+        "stars_growth": null,
+        "trend_signal": "12 月 5 日 GitHub 项目榜收录，0.1 系列已有公开包文档。",
+        "trend_source_url": "https://dailylaunch.org/day/2026-12-05",
+        "language": "Rust",
+        "recommendation_type": "新发现"
+      }
+    },
+    {
+      "title": "contrastdata/lakeserve",
+      "summary": "面向 Apache Iceberg 表的 Rust SQL 引擎，提供 Spark Connect 兼容接口，强调用已有湖表服务实时查询。",
+      "why_it_matters": "有现成 Iceberg 表时，可对照验证查询延迟、更新可见性和资源成本；亚秒级是项目用例，不是普遍保证。",
+      "category": "Data Infrastructure",
+      "tags": [
+        "Iceberg",
+        "Rust",
+        "SQL",
+        "Spark Connect"
+      ],
+      "source_name": "GitHub",
+      "source_url": "https://github.com/contrastdata/lakeserve",
+      "image_url": null,
+      "published_at": null,
+      "evidence": "moderate",
+      "extra": {
+        "repo": "contrastdata/lakeserve",
+        "github_stars": 105,
+        "stars_growth": null,
+        "trend_signal": "近期 Show HN 作者发布并在 GitHub 项目发现站出现，讨论规模仍有限。",
+        "trend_source_url": "https://news.ycombinator.com/item?id=50751206",
+        "language": "Rust",
+        "recommendation_type": "新发现"
+      }
+    },
+    {
+      "title": "ChromeDevTools/chrome-devtools-mcp",
+      "summary": "Chrome DevTools 团队提供的 MCP 和 CLI，供编程助手为自己的页面采集性能跟踪、截图和控制台信息。",
+      "why_it_matters": "最适合对自己开发的页面做性能回归和视觉检查；建议单开测试浏览器，不附带日常登录资料。",
+      "category": "Developer Tools",
+      "tags": [
+        "Chrome",
+        "MCP",
+        "性能分析",
+        "CLI"
+      ],
+      "source_name": "GitHub",
+      "source_url": "https://github.com/ChromeDevTools/chrome-devtools-mcp",
+      "image_url": null,
+      "published_at": null,
+      "evidence": "moderate",
+      "extra": {
+        "repo": "ChromeDevTools/chrome-devtools-mcp",
+        "github_stars": 60961,
+        "stars_growth": null,
+        "trend_signal": "可查 GitHub Trending 日榜快照，榜面显示 346 stars today。",
+        "trend_source_url": "https://github.com/trending",
+        "language": "TypeScript",
+        "recommendation_type": "新发现"
+      }
+    },
+    {
+      "title": "hup terminal",
+      "summary": "适用于 Mac、iPad 和 iPhone 的终端应用，带会话复用，移动端可连接运行会话的主机。",
+      "why_it_matters": "适合已有远程开发主机的人试会话恢复，不能让已关机的 Mac 继续计算；现有移动客户端不是安卓方案。",
+      "category": "Desktop / Mobile",
+      "tags": [
+        "macOS",
+        "iOS",
+        "终端",
+        "会话恢复"
+      ],
+      "source_name": "App Store · 开发者页面",
+      "source_url": "https://apps.apple.com/hk/app/hup-terminal/id6835597950",
+      "image_url": null,
+      "published_at": null,
+      "evidence": "moderate",
+      "extra": {
+        "repo": null,
+        "github_stars": null,
+        "stars_growth": null,
+        "trend_signal": "近期 Show HN 作者展示；App Store 的开发者页面确认移动端与 Mac 的分工。",
+        "trend_source_url": "https://news.ycombinator.com/item?id=50750751",
+        "language": null,
+        "official_url": "https://greaterexpanse.com/hup",
+        "recommendation_type": "新发现"
+      }
+    },
+    {
+      "title": "Plux",
+      "summary": "把旅行路线、活动时间线、预算和多人分账集中到一个网页应用，界面提供 PDF 和日历等导出入口。",
+      "why_it_matters": "可以用一趟旧行程测试计划、实际支出和结算是否需要来回切换；近期发布，先用非敏感示例体验。",
+      "category": "Productivity",
+      "tags": [
+        "旅行",
+        "预算",
+        "分账",
+        "PWA"
+      ],
+      "source_name": "Plux 官网",
+      "source_url": "https://plux.nibecarcofeben.com/",
+      "image_url": null,
+      "published_at": null,
+      "evidence": "weak",
+      "extra": {
+        "repo": null,
+        "github_stars": null,
+        "stars_growth": null,
+        "trend_signal": "12 月 4 日 Show HN 聚合快照收录，属于近期发布信号，非成熟度背书。",
+        "trend_source_url": "https://trendoday.com/hacker-news/show/2026/12/04",
+        "language": null,
+        "official_url": "https://plux.nibecarcofeben.com/",
+        "recommendation_type": "新发现"
+      }
+    },
+    {
+      "title": "erkamyaman/rust-anything",
+      "summary": "提供把已有 CLI 或服务分块迁移到 Rust 的流程，强调每一步与原实现做行为对照。",
+      "why_it_matters": "适合借鉴增量迁移的验收方法，而不是把整个系统迁移交给工具；从确定性的命令或模块开始更容易检验。",
+      "category": "Developer Tools",
+      "tags": [
+        "Rust",
+        "迁移",
+        "差分对照",
+        "CLI"
+      ],
+      "source_name": "GitHub",
+      "source_url": "https://github.com/erkamyaman/rust-anything",
+      "image_url": null,
+      "published_at": null,
+      "evidence": "moderate",
+      "extra": {
+        "repo": "erkamyaman/rust-anything",
+        "github_stars": null,
+        "stars_growth": null,
+        "trend_signal": "12 月 5 日 GitHub 项目榜收录，原仓库文档描述了逐步对照的迁移流程。",
+        "trend_source_url": "https://dailylaunch.org/day/2026-12-05",
+        "language": null,
+        "recommendation_type": "新发现"
+      }
+    },
+    {
+      "title": "figma/mcp-server-guide",
+      "summary": "Figma 的官方 MCP 实践指南仓库，提供帮助编程助手理解和使用设计上下文的资料；它是指南，不是服务端本体。",
+      "why_it_matters": "用小型组件检验设计令牌、布局和组件结构如何落到实现里，比只按整图复刻更容易定位偏差。",
+      "category": "Design / Dev Workflow",
+      "tags": [
+        "Figma",
+        "MCP",
+        "设计系统"
+      ],
+      "source_name": "GitHub",
+      "source_url": "https://github.com/figma/mcp-server-guide",
+      "image_url": null,
+      "published_at": null,
+      "evidence": "moderate",
+      "extra": {
+        "repo": "figma/mcp-server-guide",
+        "github_stars": 2382,
+        "stars_growth": null,
+        "trend_signal": "可查 GitHub Trending 日榜快照，榜面显示 36 stars today。",
+        "trend_source_url": "https://github.com/trending",
+        "language": "Python",
+        "recommendation_type": "新发现"
+      }
+    },
+    {
+      "title": "thesysdev/openui",
+      "summary": "把模型生成的结构化 UI 表达交给组件系统渲染，适合在文本之外展示较复杂的交互界面。",
+      "why_it_matters": "可试一个固定组件白名单，再对比结构化方案与自由生成 HTML 在一致性和错误回退上的差别。",
+      "category": "AI UI",
+      "tags": [
+        "生成式 UI",
+        "组件",
+        "TypeScript"
+      ],
+      "source_name": "GitHub",
+      "source_url": "https://github.com/thesysdev/openui",
+      "image_url": null,
+      "published_at": null,
+      "evidence": "moderate",
+      "extra": {
+        "repo": "thesysdev/openui",
+        "github_stars": 18152,
+        "stars_growth": null,
+        "trend_signal": "持续登上可查 GitHub Trending 日榜，最新榜面显示 969 stars today。",
+        "trend_source_url": "https://github.com/trending",
+        "language": "TypeScript",
+        "recommendation_type": "持续热门",
+        "last_recommended_at": "2026-12-05",
+        "repeat_reason": "在新版 GitHub Trending 日榜仍列出显著传播，保留为生成式前端组件的对照工具；未证实新版本。"
+      }
+    }
+  ]
+}
