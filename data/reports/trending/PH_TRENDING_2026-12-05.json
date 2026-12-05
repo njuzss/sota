@@ -1,0 +1,343 @@
+{
+  "schema_version": 1,
+  "channel": "trending",
+  "date": "2026-12-05",
+  "generated_at": "2026-12-05T00:05:54.748Z",
+  "title": "Daily Trending Projects",
+  "summary": "这期优先挑了能拿现成材料试的小工具：Weavon 做文档转换，ArkType 校验 TypeScript 边界，TapeSplit 整理家庭录像。热度分别来自 GitHub 日榜快照及近期 Show HN 的作者发布，不把榜面 today 数字当成独立核实的滚动 24 小时增长。",
+  "top_picks": [
+    "weavon/weavon",
+    "arktypeio/arktype",
+    "bindeman/tapesplit"
+  ],
+  "items": [
+    {
+      "title": "weavon/weavon",
+      "summary": "Weavon 把多种文档格式转换、引用处理和 PDF 导出集成到 Rust 工具链，目标是兼容 Pandoc。",
+      "why_it_matters": "可拿一份带脚注、图片和表格的 Markdown 实测转换；作者的兼容率和速度不等于自己的模板一定可替换。",
+      "category": "文档 / CLI",
+      "tags": [
+        "Rust",
+        "Markdown",
+        "PDF"
+      ],
+      "source_name": "GitHub",
+      "source_url": "https://github.com/weavon/weavon",
+      "image_url": null,
+      "published_at": null,
+      "evidence": null,
+      "extra": {
+        "repo": "weavon/weavon",
+        "github_stars": null,
+        "stars_growth": null,
+        "trend_signal": "作者的 Show HN 帖子位于近期展示榜前列，讨论集中在 Pandoc 兼容及性能。",
+        "trend_url": "https://news.ycombinator.com/item?id=50762625",
+        "language": "Rust",
+        "recommendation_type": "新发现"
+      }
+    },
+    {
+      "title": "arktypeio/arktype",
+      "summary": "ArkType 3.0 提供 TypeScript 运行时校验，能在构建时预编译部分校验定义，也保留动态定义的运行时用法。",
+      "why_it_matters": "适合在配置文件或 API 边界试用类型推导与校验共用的写法；升级时对照现有错误格式、构建流程和实际输入。",
+      "category": "研发工具 / TypeScript",
+      "tags": [
+        "输入校验",
+        "类型推导",
+        "预编译"
+      ],
+      "source_name": "GitHub",
+      "source_url": "https://github.com/arktypeio/arktype",
+      "image_url": null,
+      "published_at": null,
+      "evidence": null,
+      "extra": {
+        "repo": "arktypeio/arktype",
+        "github_stars": null,
+        "stars_growth": null,
+        "trend_signal": "作者在 Show HN 介绍 3.0，项目官网同步说明预编译的适用范围。",
+        "trend_url": "https://news.ycombinator.com/item?id=50749041",
+        "language": "TypeScript",
+        "recommendation_type": "新发现"
+      }
+    },
+    {
+      "title": "bindeman/tapesplit",
+      "summary": "把已数字化的家庭录像拆成可搜索片段，整理日期、地点和转写，并给不确定标注留下人工复核入口。",
+      "why_it_matters": "适合从一卷旧录像试起，先检查分段和语音转写；源码采用非商业许可证，不按通用商用开源工具推荐。",
+      "category": "家庭影像 / 归档",
+      "tags": [
+        "录像",
+        "转写",
+        "本地优先"
+      ],
+      "source_name": "GitHub",
+      "source_url": "https://github.com/bindeman/tapesplit",
+      "image_url": null,
+      "published_at": null,
+      "evidence": null,
+      "extra": {
+        "repo": "bindeman/tapesplit",
+        "github_stars": null,
+        "stars_growth": null,
+        "trend_signal": "作者在 Show HN 展示了从家庭 VHS 录像到可检索档案的实践。",
+        "trend_url": "https://news.ycombinator.com/item?id=50763534",
+        "language": null,
+        "recommendation_type": "新发现"
+      }
+    },
+    {
+      "title": "parterburn/even-more-gestures",
+      "summary": "把更多触控板手势加入 macOS，包括切换标签、关闭标签和显示侧栏，并提供按应用配置的预设。",
+      "why_it_matters": "可先在常用浏览器或编辑器试一组动作，检查与原生手势的冲突，不必一次套用所有预设。",
+      "category": "macOS / 效率",
+      "tags": [
+        "触控板",
+        "手势",
+        "原生应用"
+      ],
+      "source_name": "GitHub",
+      "source_url": "https://github.com/parterburn/even-more-gestures",
+      "image_url": null,
+      "published_at": null,
+      "evidence": null,
+      "extra": {
+        "repo": "parterburn/even-more-gestures",
+        "github_stars": null,
+        "stars_growth": null,
+        "trend_signal": "作者近期在 Show HN 发布，讨论集中于不同 Mac 应用的手势映射。",
+        "trend_url": "https://news.ycombinator.com/item?id=50747906",
+        "language": null,
+        "recommendation_type": "新发现"
+      }
+    },
+    {
+      "title": "giovantenne/nixorium",
+      "summary": "将 NixOS 实验室的多机配置和网络安装集中到本地控制端，设计上考虑没有外网的环境。",
+      "why_it_matters": "可以借鉴配置版本化和可重复装机的做法；实际使用前要在测试机验证网络、硬件及权限边界。",
+      "category": "基础设施 / 自托管",
+      "tags": [
+        "NixOS",
+        "多机管理",
+        "离线部署"
+      ],
+      "source_name": "GitHub",
+      "source_url": "https://github.com/giovantenne/nixorium",
+      "image_url": null,
+      "published_at": null,
+      "evidence": null,
+      "extra": {
+        "repo": "giovantenne/nixorium",
+        "github_stars": null,
+        "stars_growth": null,
+        "trend_signal": "作者在 Show HN 分享了在学校机房的日常使用经验。",
+        "trend_url": "https://news.ycombinator.com/item?id=50746009",
+        "language": null,
+        "recommendation_type": "新发现"
+      }
+    },
+    {
+      "title": "blissfulrays/pushq",
+      "summary": "自托管 HTTP 任务队列，自带管理界面，默认用 SQLite，也支持用 PostgreSQL 部署多副本。",
+      "why_it_matters": "适合对照已有队列评估延迟任务的接入复杂度；生产选型要单独验证幂等、重试和故障恢复。",
+      "category": "基础设施 / 队列",
+      "tags": [
+        "HTTP",
+        "SQLite",
+        "任务队列"
+      ],
+      "source_name": "GitHub",
+      "source_url": "https://github.com/blissfulrays/pushq",
+      "image_url": null,
+      "published_at": null,
+      "evidence": null,
+      "extra": {
+        "repo": "blissfulrays/pushq",
+        "github_stars": null,
+        "stars_growth": null,
+        "trend_signal": "作者在 Show HN 公布项目和自托管方式，属早期关注。",
+        "trend_url": "https://news.ycombinator.com/item?id=50764740",
+        "language": null,
+        "recommendation_type": "新发现"
+      }
+    },
+    {
+      "title": "welcome-to-the-sunny-side/misa77",
+      "summary": "偏重解压速度的实验性压缩库；项目展示了多种测试数据和机器上的压缩比与解压吞吐。",
+      "why_it_matters": "更适合检验写一次、读多次的场景。作者指出压缩端较慢，不能据榜单标题就替换现有格式。",
+      "category": "系统 / 压缩",
+      "tags": [
+        "压缩",
+        "解压",
+        "性能"
+      ],
+      "source_name": "GitHub",
+      "source_url": "https://github.com/welcome-to-the-sunny-side/misa77",
+      "image_url": null,
+      "published_at": null,
+      "evidence": null,
+      "extra": {
+        "repo": "welcome-to-the-sunny-side/misa77",
+        "github_stars": null,
+        "stars_growth": null,
+        "trend_signal": "Show HN 引发了对解压吞吐和编码耗时取舍的讨论。",
+        "trend_url": "https://news.ycombinator.com/item?id=50742379",
+        "language": "C++",
+        "recommendation_type": "新发现"
+      }
+    },
+    {
+      "title": "OfflaneAI",
+      "summary": "OfflaneAI 提供浏览器端 AI 小工具，站方说明模型可在 WebGPU 上运行，缺少 WebGPU 时可用 WASM。",
+      "why_it_matters": "先用不敏感素材验证效果、模型下载开销和设备兼容性；本地推理设计不等于已经独立审计所有网络行为。",
+      "category": "浏览器 / 本地 AI",
+      "tags": [
+        "WebGPU",
+        "WASM",
+        "浏览器"
+      ],
+      "source_name": "OfflaneAI",
+      "source_url": "https://offlaneai.com/",
+      "image_url": null,
+      "published_at": null,
+      "evidence": null,
+      "extra": {
+        "repo": null,
+        "github_stars": null,
+        "stars_growth": null,
+        "trend_signal": "作者在 Show HN 展示无需上传素材的处理方式，属早期关注。",
+        "trend_url": "https://news.ycombinator.com/item?id=50766754",
+        "language": null,
+        "official_url": "https://offlaneai.com/",
+        "recommendation_type": "新发现"
+      }
+    },
+    {
+      "title": "thesysdev/openui",
+      "summary": "以流式 OpenUI Lang 描述界面，由 React、Vue、Svelte 或 Angular 等运行时把模型输出变成组件。",
+      "why_it_matters": "适合试做能逐步渲染的表单或数据卡片。受限组件能收敛界面行为，但不替代后端授权。",
+      "category": "前端 / 开发工具",
+      "tags": [
+        "生成式 UI",
+        "流式渲染",
+        "组件"
+      ],
+      "source_name": "GitHub",
+      "source_url": "https://github.com/thesysdev/openui",
+      "image_url": null,
+      "published_at": null,
+      "evidence": null,
+      "extra": {
+        "repo": "thesysdev/openui",
+        "github_stars": 17155,
+        "stars_growth": "222（GitHub Trending 的 today 字段）",
+        "trend_signal": "GitHub Trending 日榜快照出现该项目。",
+        "trend_url": "https://github.com/trending",
+        "language": "TypeScript",
+        "recommendation_type": "新发现"
+      }
+    },
+    {
+      "title": "andrewyng/openworker",
+      "summary": "OpenWorker 同时提供 AI 助手桌面应用和 Harness SDK，后者提供运行循环、工具调用、审批与持久会话等构件。",
+      "why_it_matters": "适合区分哪些功能由本机执行、哪些调用仍需外部模型；用非敏感任务试审批和恢复，再考虑接真实工具。",
+      "category": "Agent / 桌面应用",
+      "tags": [
+        "Harness",
+        "审批",
+        "桌面应用"
+      ],
+      "source_name": "GitHub",
+      "source_url": "https://github.com/andrewyng/openworker",
+      "image_url": null,
+      "published_at": null,
+      "evidence": null,
+      "extra": {
+        "repo": "andrewyng/openworker",
+        "github_stars": 20393,
+        "stars_growth": "291（GitHub Trending 的 today 字段）",
+        "trend_signal": "GitHub Trending 日榜快照出现该项目，桌面应用官方标为公开测试。",
+        "trend_url": "https://github.com/trending",
+        "language": "Python",
+        "recommendation_type": "新发现"
+      }
+    },
+    {
+      "title": "ravindu644/Droidspaces-OSS",
+      "summary": "在 Android 和 Linux 上运行完整 Linux 用户态的容器工具。Android 端需要已有 root；项目文档明确提示它不是强安全隔离。",
+      "why_it_matters": "适合已有测试设备的 Linux 工具实验；不建议为了它改变主力手机的安全配置，也不把它当 Android 模拟器。",
+      "category": "Android / Linux",
+      "tags": [
+        "容器",
+        "Android",
+        "Linux"
+      ],
+      "source_name": "GitHub",
+      "source_url": "https://github.com/ravindu644/Droidspaces-OSS",
+      "image_url": null,
+      "published_at": null,
+      "evidence": null,
+      "extra": {
+        "repo": "ravindu644/Droidspaces-OSS",
+        "github_stars": 3061,
+        "stars_growth": "134（GitHub Trending 的 today 字段）",
+        "trend_signal": "GitHub Trending 日榜快照出现该项目。",
+        "trend_url": "https://github.com/trending",
+        "language": "Kotlin",
+        "recommendation_type": "新发现"
+      }
+    },
+    {
+      "title": "mattpocock/skills",
+      "summary": "把资深开发者的编码代理工作习惯整理为可选装的技能，仓库提供具体规则和操作流程。",
+      "why_it_matters": "相较整包导入，更值得挑一两个适合团队的澄清或测试流程，比较实际验收结果。",
+      "category": "Agent Skills",
+      "tags": [
+        "开发流程",
+        "代码质量",
+        "技能"
+      ],
+      "source_name": "GitHub",
+      "source_url": "https://github.com/mattpocock/skills",
+      "image_url": null,
+      "published_at": null,
+      "evidence": null,
+      "extra": {
+        "repo": "mattpocock/skills",
+        "github_stars": 339507,
+        "stars_growth": "946（GitHub Trending 的 today 字段）",
+        "trend_signal": "GitHub Trending 日榜快照位于前列。",
+        "trend_url": "https://github.com/trending",
+        "language": "Shell",
+        "recommendation_type": "新发现"
+      }
+    },
+    {
+      "title": "HKUDS/CLI-Anything",
+      "summary": "提供把现有软件包装成可供智能体或脚本使用的命令行接口的方法，并有 CLI-Hub 供查找。",
+      "why_it_matters": "可在一个低风险、可重复的工具流程里试脚本化；验证真实输入、输出和失败处理，不以生成 CLI 为验收终点。",
+      "category": "Agent / CLI",
+      "tags": [
+        "CLI",
+        "软件集成",
+        "开发工具"
+      ],
+      "source_name": "GitHub",
+      "source_url": "https://github.com/HKUDS/CLI-Anything",
+      "image_url": null,
+      "published_at": null,
+      "evidence": null,
+      "extra": {
+        "repo": "HKUDS/CLI-Anything",
+        "github_stars": null,
+        "stars_growth": null,
+        "trend_signal": "12 月 4 日 GitHub Trending 存档仍可见该项目。",
+        "trend_url": "https://ageshio.dev/archive/2026-12-04/",
+        "language": "Python",
+        "recommendation_type": "持续热门",
+        "last_recommended_at": "2026-12-03",
+        "repeat_reason": "12 月 3 日已入选，12 月 4 日日榜存档仍可核实；保留给需要把现有工具接入可重复研发流程的读者。"
+      }
+    }
+  ]
+}
