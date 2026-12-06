@@ -1,0 +1,295 @@
+{
+  "schema_version": 1,
+  "channel": "trending",
+  "date": "2026-12-07",
+  "title": "SOTA V2 · 热门项目",
+  "summary": "今天两个方向最值得动手：把智能体上下文和任务状态变成可检查的文件与看板；用桌面工具更快地对比视频、音频和模型。GitHub 日榜还出现了面向消费硬件与 Blackwell 的不同本地推理路线。",
+  "top_picks": [
+    "RinDig/icm-architect",
+    "velocityzen/Plays",
+    "PerpetualSoftware/pad"
+  ],
+  "items": [
+    {
+      "title": "ICM Architect",
+      "summary": "把工作流整理成可读的文件夹和 Markdown：目录分层限定上下文，编号表达步骤，文件保存任务状态。",
+      "why_it_matters": "适合把一个固定的报告流程做成可人工检查的模板。建议先拿小项目试，比直接迁移整个资料库更容易衡量收益。",
+      "category": "Agent Skills",
+      "tags": [
+        "Skills",
+        "上下文工程",
+        "Markdown"
+      ],
+      "source_name": "GitHub",
+      "source_url": "https://github.com/RinDig/icm-architect",
+      "image_url": null,
+      "published_at": null,
+      "evidence": "moderate",
+      "extra": {
+        "repo": "RinDig/icm-architect",
+        "github_stars": 7220,
+        "stars_growth": null,
+        "trend_signal": "GitHub Trending 日榜；榜面显示 2,810 stars today。",
+        "language": "Python"
+      }
+    },
+    {
+      "title": "Plays",
+      "summary": "macOS 和 Linux 播放器，可把多个视频和音频并排放在同一个窗口。macOS 可显示 HDR；Linux 目前会映射到 SDR。",
+      "why_it_matters": "适合一次对比几段旅行素材、不同压缩版本或色调，挑完再进剪辑软件。",
+      "category": "影音工具",
+      "tags": [
+        "macOS",
+        "Linux",
+        "视频",
+        "HDR"
+      ],
+      "source_name": "GitHub",
+      "source_url": "https://github.com/velocityzen/Plays",
+      "image_url": null,
+      "published_at": null,
+      "evidence": "moderate",
+      "extra": {
+        "repo": "velocityzen/Plays",
+        "github_stars": null,
+        "stars_growth": null,
+        "trend_signal": "作者发布于 Show HN；属于新品信号，不是下载或用户规模。",
+        "language": null
+      }
+    },
+    {
+      "title": "Pad",
+      "summary": "把项目任务存入 SQLite，提供本地 CLI、Web 界面与智能体集成。",
+      "why_it_matters": "人和智能体能看同一份任务状态。适合先试个人仓库，不必把日常看板搬进新的 SaaS。",
+      "category": "项目管理",
+      "tags": [
+        "CLI",
+        "SQLite",
+        "自托管"
+      ],
+      "source_name": "GitHub",
+      "source_url": "https://github.com/PerpetualSoftware/pad",
+      "image_url": null,
+      "published_at": null,
+      "evidence": "moderate",
+      "extra": {
+        "repo": "PerpetualSoftware/pad",
+        "github_stars": null,
+        "stars_growth": null,
+        "trend_signal": "官方发布 v0.23.1。",
+        "language": "Go"
+      }
+    },
+    {
+      "title": "Cove",
+      "summary": "Apple Silicon 上的本地优先模型聊天与并排比较工具。对话历史留在 Mac，推理由选定的模型或服务商执行。",
+      "why_it_matters": "适合给同一个提示词做横向对照；本地存聊天历史不代表使用远端供应商时请求不会外发。",
+      "category": "桌面客户端",
+      "tags": [
+        "macOS",
+        "模型评测",
+        "本地优先"
+      ],
+      "source_name": "GitHub",
+      "source_url": "https://github.com/tokenfunplus/cove",
+      "image_url": null,
+      "published_at": null,
+      "evidence": "moderate",
+      "extra": {
+        "repo": "tokenfunplus/cove",
+        "github_stars": null,
+        "stars_growth": null,
+        "trend_signal": "官方释出 v0.1.0-beta.21。",
+        "language": null
+      }
+    },
+    {
+      "title": "WaveformQL",
+      "summary": "给 Finder 快速查看加入播放、可跳转的波形与频谱，并提供常见无损格式间的转换。",
+      "why_it_matters": "试听配乐或检查音频素材时不用逐个启动编辑器；频谱的高频截止可当线索，不能单独证明源文件是有损编码。",
+      "category": "macOS 扩展",
+      "tags": [
+        "Quick Look",
+        "音频",
+        "频谱"
+      ],
+      "source_name": "GitHub",
+      "source_url": "https://github.com/thomask/WaveformQL",
+      "image_url": null,
+      "published_at": null,
+      "evidence": "moderate",
+      "extra": {
+        "repo": "thomask/WaveformQL",
+        "github_stars": null,
+        "stars_growth": null,
+        "trend_signal": "作者发布于 Show HN；早期信号。",
+        "language": "Swift"
+      }
+    },
+    {
+      "title": "Strata",
+      "summary": "面向消费硬件的本地推理桌面工具，提供适配不同机器的模型选项，支持 Windows、Linux 和 macOS。",
+      "why_it_matters": "适合把不同机器纳入同一批试验；具体模型仍要按内存、显存和官方支持表选择。",
+      "category": "本地推理",
+      "tags": [
+        "本地模型",
+        "跨平台",
+        "推理"
+      ],
+      "source_name": "GitHub",
+      "source_url": "https://github.com/Niko1221/Strata",
+      "image_url": null,
+      "published_at": null,
+      "evidence": "moderate",
+      "extra": {
+        "repo": "Niko1221/Strata",
+        "github_stars": 53709,
+        "stars_growth": null,
+        "trend_signal": "GitHub Trending 日榜；榜面显示 1,171 stars today。",
+        "language": "C++"
+      }
+    },
+    {
+      "title": "Basalt",
+      "summary": "面向 NVIDIA Blackwell 的本地推理引擎，支持将部分 MoE 专家权重留在系统内存，并提供兼容 OpenAI 和 Anthropic 的接口。",
+      "why_it_matters": "值得有对应显卡的团队拿真实模型做对照；它不是通用 macOS 推理方案，能加载也不等于交互延迟合格。",
+      "category": "本地推理",
+      "tags": [
+        "NVIDIA",
+        "Blackwell",
+        "MoE"
+      ],
+      "source_name": "GitHub",
+      "source_url": "https://github.com/jesdga95/basalt",
+      "image_url": null,
+      "published_at": null,
+      "evidence": "moderate",
+      "extra": {
+        "repo": "jesdga95/basalt",
+        "github_stars": 3382,
+        "stars_growth": null,
+        "trend_signal": "GitHub Trending 日榜；榜面显示 304 stars today。",
+        "language": "C++"
+      }
+    },
+    {
+      "title": "A2A Gateway",
+      "summary": "轻量 Rust 网关，聚合 A2A 智能体卡片，支持 JSON-RPC 请求转发和 SSE 流式响应透传。",
+      "why_it_matters": "适合评估轻量部署；Show HN 标题中的吞吐和内存数据是作者口径，不当作独立基准。",
+      "category": "开发者工具",
+      "tags": [
+        "A2A",
+        "SSE",
+        "网关"
+      ],
+      "source_name": "GitHub",
+      "source_url": "https://github.com/csa7mdm/a2a-gateway",
+      "image_url": null,
+      "published_at": null,
+      "evidence": "moderate",
+      "extra": {
+        "repo": "csa7mdm/a2a-gateway",
+        "github_stars": null,
+        "stars_growth": null,
+        "trend_signal": "作者发布于 Show HN。",
+        "language": "Rust"
+      }
+    },
+    {
+      "title": "Unsloth",
+      "summary": "提供本地模型运行、数据工作流与训练界面，并保留既有的 Python 工具链。",
+      "why_it_matters": "想从小模型运行上手再做微调，可先看桌面端是否覆盖目标平台和模型，而不是直接搭训练环境。",
+      "category": "训练与推理",
+      "tags": [
+        "本地模型",
+        "模型微调",
+        "桌面"
+      ],
+      "source_name": "GitHub",
+      "source_url": "https://github.com/unslothai/unsloth",
+      "image_url": null,
+      "published_at": null,
+      "evidence": "moderate",
+      "extra": {
+        "repo": "unslothai/unsloth",
+        "github_stars": 81641,
+        "stars_growth": null,
+        "trend_signal": "GitHub Trending 日榜；榜面显示 476 stars today。",
+        "language": "Python"
+      }
+    },
+    {
+      "title": "Infisical",
+      "summary": "集中管理应用密钥、证书和访问权限，支持自托管。",
+      "why_it_matters": "做内部工具和智能体接入时，适合评估能否把凭据管理与任务执行分开，而不是让各处脚本各存一份。",
+      "category": "安全与运维",
+      "tags": [
+        "密钥管理",
+        "证书",
+        "自托管"
+      ],
+      "source_name": "GitHub",
+      "source_url": "https://github.com/Infisical/infisical",
+      "image_url": null,
+      "published_at": null,
+      "evidence": "moderate",
+      "extra": {
+        "repo": "Infisical/infisical",
+        "github_stars": 32552,
+        "stars_growth": null,
+        "trend_signal": "GitHub Trending 日榜；榜面显示 702 stars today。",
+        "language": "TypeScript"
+      }
+    },
+    {
+      "title": "microtun-boot",
+      "summary": "面向微控制器的 Rust 安全启动引导程序，在 MCUboot 镜像格式上验证签名，并提供固件更新和防回滚机制。",
+      "why_it_matters": "适合评估资源受限设备的后量子签名开销。项目采用尚未定稿的 FN-DSA 规范，不应据此声称合规或生产就绪。",
+      "category": "嵌入式",
+      "tags": [
+        "嵌入式",
+        "后量子签名",
+        "安全启动"
+      ],
+      "source_name": "GitHub",
+      "source_url": "https://github.com/microtun/microtun-boot",
+      "image_url": null,
+      "published_at": null,
+      "evidence": "moderate",
+      "extra": {
+        "repo": "microtun/microtun-boot",
+        "github_stars": null,
+        "stars_growth": null,
+        "trend_signal": "作者发布于 Show HN，获得较多讨论。",
+        "language": "Rust"
+      }
+    },
+    {
+      "title": "OpenWorker",
+      "summary": "桌面智能体和可复用 Harness SDK，可接云端模型，也可通过 Ollama 运行本地模型。",
+      "why_it_matters": "适合对比个人工具和可嵌入的 SDK 两条用法；本机执行仍需核对工具权限和模型请求流向。",
+      "category": "Agent 桌面应用",
+      "tags": [
+        "Agent",
+        "SDK",
+        "桌面"
+      ],
+      "source_name": "GitHub",
+      "source_url": "https://github.com/andrewyng/openworker",
+      "image_url": null,
+      "published_at": null,
+      "evidence": "moderate",
+      "extra": {
+        "repo": "andrewyng/openworker",
+        "github_stars": 21320,
+        "stars_growth": null,
+        "trend_signal": "再登 GitHub Trending 日榜；榜面显示 498 stars today。",
+        "language": "Python",
+        "recommendation_type": "continued_trending",
+        "last_recommended_at": "2026-12-05",
+        "repeat_reason": "两天前入选后仍在 GitHub 日榜，值得分别看桌面应用和 Harness SDK 两层，而不只把它当聊天前端。"
+      }
+    }
+  ],
+  "generated_at": "2026-12-06T23:56:31.135Z"
+}
