@@ -1,0 +1,230 @@
+{
+  "schema_version": 1,
+  "channel": "frontier",
+  "date": "2026-12-07",
+  "title": "每日前沿简报",
+  "summary": "OpenAI 公布四维拓扑反例稿和可核查的 Lean 证明；微软 Freehand 与 Agent 自我改进研究提醒，框架收益必须随模型和任务分别验证。国内 AI 用数意见稿结束征求意见，宏观上留意本周美联储经济预测和欧元区 GDP 与就业修订。",
+  "items": [
+    {
+      "title": "OpenAI 公布光滑四维庞加莱猜想的反例稿和 Lean 证明",
+      "summary": "OpenAI 公开六篇手稿。其中一篇声称构造出与标准四维球拓扑上相同、但光滑结构不同的空间。仓库另给出否定猜想的 Lean 形式化，官方说明它采用的证明路线与配套手稿并不完全相同。",
+      "why_it_matters": "这是 AI 辅助数学研究的高价值样本。公开形式化可供核查，但这一步不能替代数学界的独立复核。",
+      "category": "AI",
+      "tags": [
+        "数学",
+        "Lean",
+        "形式化验证"
+      ],
+      "source_name": "OpenAI Math",
+      "source_url": "https://github.com/openai/math/blob/main/lean/docs/381.md",
+      "image_url": null,
+      "published_at": null,
+      "evidence": "moderate",
+      "extra": {
+        "notes": "12 月 4 日发布；不将团队公布的结果表述为已获学界独立确认。"
+      }
+    },
+    {
+      "title": "微软 Freehand：更轻的 Agent 框架并不总是更好",
+      "summary": "MSR 的实验让模型用短提示、单一命令工具和自己管理的上下文完成任务。作者报告，在所测前沿模型设置中，它相对对应原厂框架平均高 5.1 个百分点、成本低 49%；换成较低档的模型后，原厂框架重新占优。",
+      "why_it_matters": "对现有企业模型改造很实用：不要只拿最强模型定框架；先用自己的模型和真实任务比较成本、失败类型和完成率。",
+      "category": "AI",
+      "tags": [
+        "Agent",
+        "Codex",
+        "研发效能"
+      ],
+      "source_name": "arXiv / Microsoft Research",
+      "source_url": "https://arxiv.org/abs/2612.02442",
+      "image_url": null,
+      "published_at": null,
+      "evidence": "moderate",
+      "extra": {
+        "notes": "作者基准，不能外推至所有代码库、模型或内网环境。"
+      }
+    },
+    {
+      "title": "五模型对照：Agent 能改进自己，不等于越改越会改",
+      "summary": "研究比较了五种模型、三项基准上的 Agent 自我修改。修改后的框架在验证任务上有提升，但演化出来的编辑器没有稳定优于原始编辑器，尽管每次编辑生成的 token 更少。",
+      "why_it_matters": "自改代码的工作流应该同时测任务产出和下一轮修改能力，而不是把一次分数上涨当成递归自我改进。",
+      "category": "AI",
+      "tags": [
+        "Agent",
+        "评测",
+        "自我改进"
+      ],
+      "source_name": "arXiv / Surina 等",
+      "source_url": "https://arxiv.org/abs/2612.06167",
+      "image_url": null,
+      "published_at": null,
+      "evidence": "moderate",
+      "extra": {
+        "notes": "预印本；结论限于论文的五种模型和三项基准。"
+      }
+    },
+    {
+      "title": "多西他赛相关甲损伤：冷手套、冷袜有收益，也有耐受代价",
+      "summary": "法国多中心、开放标签 BANQUISE 随机试验考察了早期乳腺癌患者在特定多西他赛方案中使用冷手套和冷袜。论文摘要报告甲分离有所减少，但冷疗也带来明显不适，整体生活质量评分未显示组间差异。",
+      "why_it_matters": "这是支持治疗的权衡，不等于所有多西他赛方案都会得到相同收益，也不能只看甲损伤而忽略患者体验。",
+      "category": "MEDICINE",
+      "tags": [
+        "随机试验",
+        "乳腺癌",
+        "支持治疗"
+      ],
+      "source_name": "JAMA Oncology",
+      "source_url": "https://jamanetwork.com/journals/jamaoncology/article-abstract/2857479",
+      "image_url": null,
+      "published_at": null,
+      "evidence": "moderate",
+      "extra": {
+        "notes": "开放标签；只讨论研究证据，不作个人治疗建议。"
+      }
+    },
+    {
+      "title": "住院慢性低钠：女性报告症状更多，不能据此断定因果",
+      "summary": "对一项随机试验的 2,173 名住院参与者做队列分析，女性更常报告症状，且住院期间钠水平略低。论文还观察到女性 30 天死亡风险和再住院累计发生率较低；比较按性别分组，本身并未随机化。",
+      "why_it_matters": "不同组报告症状和接受治疗的差别值得追问，但不能直接推导差别治疗阈值。",
+      "category": "MEDICINE",
+      "tags": [
+        "低钠血症",
+        "队列研究",
+        "住院医学"
+      ],
+      "source_name": "JAMA Network Open",
+      "source_url": "https://jamanetwork.com/journals/jamanetworkopen/fullarticle/2857177",
+      "image_url": null,
+      "published_at": null,
+      "evidence": "moderate",
+      "extra": {}
+    },
+    {
+      "title": "ASH 公布本周重点议程，骨髓瘤与淋巴瘤多项三期研究将披露",
+      "summary": "美国血液学会官方新闻计划列出复发或难治性多发性骨髓瘤的 MonumenTAL-6、MagnetisMM-5，以及弥漫大 B 细胞淋巴瘤的 EPCORE DLBCL-4 等。正式年会为 12 月 12 至 15 日，部分媒体简报早于正式年会。",
+      "why_it_matters": "这是本周读出清单，不把排进议程当成疗效结论。读到结果后优先核对对照组、随访和不良事件。",
+      "category": "MEDICINE",
+      "tags": [
+        "ASH",
+        "血液肿瘤",
+        "临床试验"
+      ],
+      "source_name": "American Society of Hematology",
+      "source_url": "https://www.hematology.org/News-and-Media/Press-Releases/2026/2026-ASH-Annual-Press-Program",
+      "image_url": null,
+      "published_at": null,
+      "evidence": "strong",
+      "extra": {
+        "notes": "证据等级针对官方议程，不针对尚待披露的疗效。"
+      }
+    },
+    {
+      "title": "Posit 开源 MCP Console：让 Agent 在持久会话里跑 R、Python 和 SQL",
+      "summary": "项目为 Agent 提供可持久的交互会话和操作系统级沙箱，默认策略阻断运行时联网、限制写入会话临时空间之外。会话可保存代码、输出、图表和过程记录。",
+      "why_it_matters": "适合对照数据分析任务的可复现性，也能区分工具说明和真正的执行边界。默认允许读取账号可读文件，不等于已经隔离敏感文件。",
+      "category": "OPEN_SOURCE",
+      "tags": [
+        "MCP",
+        "数据分析",
+        "沙箱"
+      ],
+      "source_name": "Posit Open Source",
+      "source_url": "https://opensource.posit.co/blog/2026-12-04_announcing-mcp-console/",
+      "image_url": null,
+      "published_at": null,
+      "evidence": "strong",
+      "extra": {}
+    },
+    {
+      "title": "国家数据局 AI 用数征求意见结束，仍不是正式规则",
+      "summary": "《关于完善数据规则 赋能人工智能创新发展的若干意见》公开征求意见截至 12 月 6 日。草案讨论人工智能训练和推理的用数条件，以及在符合相关法律、合同和权利约束下形成的衍生数据。",
+      "why_it_matters": "企业做内部知识库、模型训练或数据采购时，可以用草案检查权利链和合规流程，但不能把草案当作开放使用许可。",
+      "category": "CHINA",
+      "tags": [
+        "数据要素",
+        "AI 治理",
+        "征求意见"
+      ],
+      "source_name": "国家数据局",
+      "source_url": "https://www.nda.gov.cn/sjj/hdjl/yjzq/yjzqform/list/index_pc.html?code=ff808081-a1d5596e-01a2-17aa8b5d-096b",
+      "image_url": null,
+      "published_at": null,
+      "evidence": "strong",
+      "extra": {}
+    },
+    {
+      "title": "百度 Unlimited-SVG 把位图重绘为可编辑矢量",
+      "summary": "百度发布的模型把栅格图重绘成结构化 SVG，官方模型卡支持 2048×2048 全图推理。输出属于生成式重绘，不是原像素或原始文字的保真证明。",
+      "why_it_matters": "适合拿图标、简单插画和草图测试缩放与编辑；工程图数字、比例和标注不应直接以生成结果为准。",
+      "category": "TECH",
+      "tags": [
+        "SVG",
+        "视觉模型",
+        "百度"
+      ],
+      "source_name": "Baidu / Hugging Face",
+      "source_url": "https://huggingface.co/baidu/Unlimited-SVG",
+      "image_url": null,
+      "published_at": null,
+      "evidence": "moderate",
+      "extra": {
+        "notes": "近期发布并进入 Hugging Face 热门观察范围；实际效果需要按图种验证。"
+      }
+    },
+    {
+      "title": "国家航天局：商业航天论坛讨论卫星批量制造与太空算力",
+      "summary": "12 月 6 日横琴论坛把卫星批量制造、太空算力、卫星应用和国际合作放在同一议程。官方报道还提到正推动成立中国商业航天促进会。",
+      "why_it_matters": "关注点是产业协作与标准化。论坛发言不等于产能投运、订单落地或新监管规则已经生效。",
+      "category": "CHINA",
+      "tags": [
+        "商业航天",
+        "卫星",
+        "太空算力"
+      ],
+      "source_name": "国家航天局",
+      "source_url": "https://www.cnsa.gov.cn/n6758823/n6758838/c10820991/content.html",
+      "image_url": null,
+      "published_at": null,
+      "evidence": "strong",
+      "extra": {}
+    },
+    {
+      "title": "美联储本周议息，12 月 8 至 9 日会议附经济预测",
+      "summary": "美联储日历列出 12 月 8 至 9 日举行 FOMC 会议，12 月会议安排发布经济预测。简报时点没有本次决议。",
+      "why_it_matters": "看点不只是利率决定，还要区分声明、经济预测和主席发布会内容。不把会前预期当作已发生的政策动作。",
+      "category": "MACRO",
+      "tags": [
+        "FOMC",
+        "利率",
+        "经济预测"
+      ],
+      "source_name": "Federal Reserve",
+      "source_url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
+      "image_url": null,
+      "published_at": null,
+      "evidence": "strong",
+      "extra": {
+        "event_status": "scheduled"
+      }
+    },
+    {
+      "title": "欧元区三季度 GDP 与就业常规估计排在 12 月 7 日",
+      "summary": "Eurostat 安排 12 月 7 日发布三季度 GDP 与就业常规估计。作为对照，11 月的初步估计为欧元区 GDP 环比增 0.4%，就业环比持平；这不是本次发布的新值。",
+      "why_it_matters": "可用完整估计核对初步增长和就业口径是否被修订，避免把旧数据误当新数据。",
+      "category": "MACRO",
+      "tags": [
+        "欧元区",
+        "GDP",
+        "就业"
+      ],
+      "source_name": "Eurostat",
+      "source_url": "https://ec.europa.eu/eurostat/en/web/products-euro-indicators/w/2-13112026-ap",
+      "image_url": null,
+      "published_at": null,
+      "evidence": "strong",
+      "extra": {
+        "event_status": "scheduled"
+      }
+    }
+  ],
+  "generated_at": "2026-12-07T00:02:18.368Z"
+}
