@@ -1,0 +1,129 @@
+{
+  "schema_version": 1,
+  "channel": "market",
+  "date": "2026-12-07",
+  "generated_at": "2026-12-07T15:33:51+08:00",
+  "title": "A股收盘点评",
+  "market_open": true,
+  "indices": [
+    {
+      "name": "上证指数",
+      "code": "000001",
+      "close": null,
+      "change_pct": -0.5
+    },
+    {
+      "name": "深证成指",
+      "code": "399001",
+      "close": null,
+      "change_pct": -0.95
+    },
+    {
+      "name": "创业板指",
+      "code": "399006",
+      "close": null,
+      "change_pct": -2.25
+    },
+    {
+      "name": "科创50",
+      "code": "000688",
+      "close": null,
+      "change_pct": -2.4
+    },
+    {
+      "name": "科创综指",
+      "code": "000680",
+      "close": null,
+      "change_pct": null
+    }
+  ],
+  "metrics": {
+    "turnover": "约1.57万亿元（沪深两市）",
+    "up_count": null,
+    "down_count": null,
+    "limit_up": null,
+    "limit_down": null
+  },
+  "leading_sectors": [
+    {
+      "name": "白酒",
+      "reason": "收评确认相对强势；防御性轮动是可能解释，并非已证实资金流向。"
+    },
+    {
+      "name": "黄金",
+      "reason": "收评显示相对活跃，可能与避险需求有关。"
+    }
+  ],
+  "lagging_sectors": [
+    {
+      "name": "AI硬件",
+      "reason": "收评确认调整；海外科技股波动可能压制风险偏好。"
+    },
+    {
+      "name": "军工及电子化学品",
+      "reason": "午盘跌幅居前，收盘排名尚未核实。"
+    }
+  ],
+  "sentiment": {
+    "stage": "风险偏好偏弱（判断）",
+    "summary": "成长指数跌幅大于沪指，消费和黄金相对抗跌，尚不能确认情绪见底。",
+    "evidence": [
+      "收盘创业板跌2.25%，科创50跌2.4%。",
+      "沪深成交约1.57万亿元，较12月4日约2.02万亿元减少约4500亿元。",
+      "收评称两市超过1500只股票上涨，精确家数未核实。"
+    ]
+  },
+  "analysis": "已确认事实：12月7日四个主要指数收跌，成交较上周五明显缩减。午间科创综指跌1.31%，仅为午盘数据，不填入收盘字段。每日经济新闻报道央行当日开展3045亿元隔夜逆回购，利率1.25%，按报道到期量计算净投放815亿元。市场解释：缩量下跌与成长板块相对弱势提示承接不足，消费和黄金相对强势可能反映防御需求；海外科技股调整可能是扰动之一，不能据此确认单一因果。推断：若量能持续收缩，反弹持续性仍待观察。不确定性：精确收盘点位、涨跌家数、涨跌停数量和当日可比资金净流量未可靠核实，不以午盘数据替代；不引用算法估算主力净流入作为真实资金流。",
+  "outlook": {
+    "horizon": "1-5 trading days",
+    "scenarios": [
+      {
+        "name": "修复",
+        "conditions": "若海外科技股企稳且A股上涨家数扩张、成交回升",
+        "implication": "成长板块可能出现修复，观察算力硬件和科创指数相对强弱。 "
+      },
+      {
+        "name": "缩量震荡",
+        "conditions": "若成交维持低位且政策预期未出现新催化",
+        "implication": "板块轮动可能延续，消费与防御方向相对表现值得观察。 "
+      },
+      {
+        "name": "继续承压",
+        "conditions": "若海外科技股再度走弱或国内跌停家数增加并伴随放量",
+        "implication": "高估值成长可能继续承压，需关注流动性和市场宽度。"
+      }
+    ],
+    "risks": [
+      "海外利率及科技股波动",
+      "高估值板块进一步调整",
+      "缩量下承接不足"
+    ],
+    "opportunities": [
+      "若市场宽度改善，观察科创及算力硬件修复",
+      "若内需政策兑现，观察消费基本面改善",
+      "若避险需求持续，观察黄金相关资产相对强弱"
+    ]
+  },
+  "sources": [
+    {
+      "name": "财华社 12月7日15:20收评",
+      "url": "https://www.finet.hk/newscenter/news_content/6b165e86230829e280529f39"
+    },
+    {
+      "name": "每日经济新闻 12月7日午评及央行操作",
+      "url": "https://www.nbd.com.cn/articles/2026-12-07/4671599.html"
+    },
+    {
+      "name": "第一财经 12月7日午盘",
+      "url": "https://cj.sina.com.cn/articles/view/1702925432/6580947801901diyy"
+    },
+    {
+      "name": "PANews转引财联社 12月4日收评",
+      "url": "https://tw.tradingview.com/news/panews%3Accc925480acdf%3A0/"
+    },
+    {
+      "name": "上交所 11月30日至12月4日市场运行情况",
+      "url": "https://www.sse.com.cn/aboutus/mediacenter/conference/c/10839963/files/c39ac233f4ad456389dc48990d0c25fb.pdf"
+    }
+  ]
+}
