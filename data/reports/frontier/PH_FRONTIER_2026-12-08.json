@@ -1,0 +1,232 @@
+{
+  "schema_version": 1,
+  "channel": "frontier",
+  "date": "2026-12-08",
+  "generated_at": "2026-12-07T23:57:20.362Z",
+  "title": "每日前沿简报",
+  "summary": "OpenAI 等四家提出 Agent 上下文互通，Cursor 让同一团队在任务运行中接力。中国多中心随机试验发现，PCSK9 抑制剂降低了特定颅内动脉狭窄患者的 30 天复合复发终点。国内政策重点是 2027 年稳就业、扩内需及全国社保基金境内投资新规；欧元区三季度经济增长，就业持平。",
+  "items": [
+    {
+      "title": "Agent 上下文互通：四家公司倡议让知识库和 Skills 跨工具复用",
+      "summary": "OpenAI、Notion、微软与英伟达承诺扩展开放标准，让客户可在不同 Agent 中使用同一知识库、指令、技能和文档。倡议不要求公开聊天记录、个性化记忆或平台内部状态。",
+      "why_it_matters": "工作资产能否跟着用户走，比多接一个应用更关键；目前是倡议，不是已经推出的迁移工具。",
+      "category": "AI",
+      "tags": [
+        "Agent",
+        "互操作",
+        "Skills"
+      ],
+      "source_name": "Interoperable Context",
+      "source_url": "https://interoperable-context.org/letter",
+      "image_url": null,
+      "published_at": null,
+      "evidence": "strong",
+      "extra": {}
+    },
+    {
+      "title": "Cursor 让团队成员在同一个运行中的 Cloud Agent 上接力",
+      "summary": "成员可以直接在共享线程里补充信息、调整方向，也能看到进度和权限询问。共享入口启动的实例不继承发起人的个人文件、密钥或 Skills，参与者仍需有对应仓库权限。",
+      "why_it_matters": "减少因换人而重开任务的成本；依赖个人配置的工作流应迁到团队环境。",
+      "category": "AI",
+      "tags": [
+        "Cursor",
+        "协作",
+        "权限"
+      ],
+      "source_name": "Cursor 更新日志",
+      "source_url": "https://cursor.com/changelog/multiplayer-slack",
+      "image_url": null,
+      "published_at": null,
+      "evidence": "strong",
+      "extra": {}
+    },
+    {
+      "title": "ARC-AGI 参赛报告：用离线 Codex 框架记录实验与规则",
+      "summary": "两位作者用 Qwen3.8-Flash-Next 和 Codex 运行框架离线完成两条赛道，公开榜最高提交分别为 87.22 和 75.56。ARC-AGI-3 流程将已验证及排除的规则写入文件，跨上下文窗口继续用，未在测试游戏上训练权重。",
+      "why_it_matters": "值得借鉴的是可检查的实验记录；结果来自特定比赛系统，不代表通用编码能力。",
+      "category": "AI",
+      "tags": [
+        "Codex",
+        "ARC-AGI",
+        "离线推理"
+      ],
+      "source_name": "Chen、Frieder／arXiv",
+      "source_url": "https://arxiv.org/abs/2612.07885",
+      "image_url": null,
+      "published_at": "2026-12-04T17:55:23Z",
+      "evidence": "moderate",
+      "extra": {}
+    },
+    {
+      "title": "Claude Code 2.1.339 将后台运行和会话分叉带入 Code Mode",
+      "summary": "新版把 Remote Control、后台运行和分叉加入 Code Mode，并在会话换账号或组织前提示。Bedrock、Vertex 和 Foundry 的模型选择新增 Haiku 5.5。",
+      "why_it_matters": "长任务更容易移到后台；跨组织续接时也更容易识别身份变化。",
+      "category": "AI",
+      "tags": [
+        "Claude-Code",
+        "CLI",
+        "长任务"
+      ],
+      "source_name": "Anthropic GitHub Releases",
+      "source_url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.339",
+      "image_url": null,
+      "published_at": null,
+      "evidence": "strong",
+      "extra": {}
+    },
+    {
+      "title": "中国多中心试验：特定颅内动脉狭窄患者 30 天复发减少",
+      "summary": "PIPERS 在中国 32 个卒中中心纳入 1,460 人。对于症状性颅内动脉粥样硬化性狭窄所致急性卒中或短暂性脑缺血发作，在常规降脂上加用 PCSK9 抑制剂，30 天再发缺血性卒中或短暂性脑缺血发作为 3.2%，对照组为 10.3%。试验为开放标签，采用盲法判定结局。",
+      "why_it_matters": "这是特定高风险人群的短期随机证据，不能外推到所有卒中类型或长期获益。",
+      "category": "MEDICINE",
+      "tags": [
+        "卒中",
+        "PCSK9",
+        "随机试验"
+      ],
+      "source_name": "JAMA Neurology",
+      "source_url": "https://jamanetwork.com/journals/jamaneurology/article-abstract/2857633",
+      "image_url": null,
+      "published_at": null,
+      "evidence": "strong",
+      "extra": {}
+    },
+    {
+      "title": "三季真实世界研究：尼塞韦单抗的 RSV 住院保护延续至 6–12 个月",
+      "summary": "病例对照研究观察三个流行季中不超过 36 个月幼儿的结局。用药后 6–12 个月仍观察到对 RSV 相关住院的保护，研究不意味着完全不感染。",
+      "why_it_matters": "可帮助评估防护时点与流行季的关系；观察性结果不代表拓宽适用年龄。",
+      "category": "MEDICINE",
+      "tags": [
+        "儿科",
+        "RSV",
+        "病例对照"
+      ],
+      "source_name": "JAMA Pediatrics",
+      "source_url": "https://jamanetwork.com/journals/jamapediatrics/fullarticle/2857323",
+      "image_url": null,
+      "published_at": "2026-12-07T16:00:00Z",
+      "evidence": "moderate",
+      "extra": {}
+    },
+    {
+      "title": "儿童日间手术试验：麻醉苏醒期侧卧组低氧较少",
+      "summary": "试验随机分配 1,264 名儿童在麻醉恢复阶段侧卧或仰卧。专业监护下，侧卧组术后低氧和需要气道救援的情况更少。",
+      "why_it_matters": "这是术后护理措施的随机证据，不应外推为婴幼儿日常睡姿建议。",
+      "category": "MEDICINE",
+      "tags": [
+        "儿科",
+        "麻醉",
+        "随机试验"
+      ],
+      "source_name": "JAMA Pediatrics",
+      "source_url": "https://jamanetwork.com/journals/jamapediatrics/article-abstract/2857322",
+      "image_url": null,
+      "published_at": "2026-12-07T16:00:00Z",
+      "evidence": "strong",
+      "extra": {}
+    },
+    {
+      "title": "中央政治局部署 2027 年经济工作，突出内需与就业",
+      "summary": "12 月 7 日会议突出扩大内需和就业优先，提出更加积极有效的财政政策和适度宽松的货币政策。通稿也提到促进投资止跌回稳、稳住房地产市场和完善资本市场稳市机制。",
+      "why_it_matters": "给出了来年政策方向，但通稿没有给出赤字率、降息幅度或各项工具的实施时间。",
+      "category": "CHINA",
+      "tags": [
+        "政策",
+        "内需",
+        "就业",
+        "资本市场"
+      ],
+      "source_name": "新华社通稿／工信部四川通信管理局转载",
+      "source_url": "https://scca.miit.gov.cn/xwdt/szyw/art/2026/art_933a7050fd924d05ac5dc6eff11ed94d.html",
+      "image_url": null,
+      "published_at": "2026-12-07T17:14:00+08:00",
+      "evidence": "strong",
+      "extra": {}
+    },
+    {
+      "title": "全国社保基金境内投资新规 2027 年元旦施行",
+      "summary": "财政部解读称，新办法扩展或明确了基础设施公募 REITs、存托凭证及部分套保衍生品。境内外按全口径管比例：存款和利率类不少于 40%，二级市场股票类不高于 40%，并强化长周期考核。",
+      "why_it_matters": "长期资金的工具更丰富，不应把投资上限当成实际仓位或短期资金流入预告。",
+      "category": "CHINA",
+      "tags": [
+        "社保基金",
+        "REITs",
+        "长期资金"
+      ],
+      "source_name": "财政部条法司",
+      "source_url": "https://tfs.mof.gov.cn/zhengcejiedu/202612/t20261207_4006053.htm",
+      "image_url": null,
+      "published_at": null,
+      "evidence": "strong",
+      "extra": {}
+    },
+    {
+      "title": "中国 11 月末外储降至 33,841 亿美元",
+      "summary": "外汇局公布月末外储较上月少 210 亿美元，降幅 0.62%。当月美元指数上涨，汇率折算和资产价格变化等因素共同影响美元计价规模。",
+      "why_it_matters": "存量变化混有估值影响，不能直接当作净资本流出。",
+      "category": "MACRO",
+      "tags": [
+        "外汇储备",
+        "中国",
+        "美元"
+      ],
+      "source_name": "国家外汇管理局",
+      "source_url": "https://www.safe.gov.cn/safe/2026/1207/28214.html",
+      "image_url": null,
+      "published_at": null,
+      "evidence": "strong",
+      "extra": {}
+    },
+    {
+      "title": "欧元区三季度 GDP 季增 0.4%，就业人数持平",
+      "summary": "Eurostat 常规估计确认欧元区 GDP 季增 0.4%、同比增 1.3%，就业人数环比持平。库存变化贡献 0.4 个百分点，净出口拖累 0.2 个百分点；欧盟整体就业季增由持平修至 0.1%。",
+      "why_it_matters": "上期是日历预告，本次新增实际构成；总量上升不等于就业同步走强。",
+      "category": "MACRO",
+      "tags": [
+        "欧元区",
+        "GDP",
+        "就业"
+      ],
+      "source_name": "Eurostat",
+      "source_url": "https://ec.europa.eu/eurostat/web/products-euro-indicators/w/2-07122026-ap",
+      "image_url": null,
+      "published_at": null,
+      "evidence": "strong",
+      "extra": {}
+    },
+    {
+      "title": "Databricks 测试用湖仓索引加速批量向量连接",
+      "summary": "Vector Optimization 进入 Beta，为湖仓中用 NEAREST BY SQL 跑的批量近邻查询增加索引。公告列出实体匹配、样本去重和标签分类等用例，区别于面向单次低延迟请求的在线向量服务。",
+      "why_it_matters": "可观察批量匹配能否减少专用服务与数据搬运；实际成本和召回率需自行验证。",
+      "category": "TECH",
+      "tags": [
+        "湖仓",
+        "向量检索",
+        "SQL"
+      ],
+      "source_name": "Databricks 工程博客",
+      "source_url": "https://www.databricks.com/blog/accelerating-vector-search-lakehouse-vector-optimization",
+      "image_url": null,
+      "published_at": null,
+      "evidence": "strong",
+      "extra": {}
+    },
+    {
+      "title": "CopilotKit Angular 0.7.0 可让 Agent 渲染应用组件",
+      "summary": "新版把原生生成式界面带入 Angular，使用 A2UI 组件目录，并支持 MCP 小组件全屏。小组件还可选把筛选项等状态送给后续对话，此功能默认关闭。",
+      "why_it_matters": "企业前端可复用应用认可的组件和交互，而不用让模型生成任意页面代码。",
+      "category": "OPEN_SOURCE",
+      "tags": [
+        "Angular",
+        "A2UI",
+        "MCP-Apps"
+      ],
+      "source_name": "CopilotKit GitHub Releases",
+      "source_url": "https://github.com/CopilotKit/CopilotKit/releases/tag/angular%2Fv0.7.0",
+      "image_url": null,
+      "published_at": null,
+      "evidence": "strong",
+      "extra": {}
+    }
+  ]
+}
