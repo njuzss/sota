@@ -1,0 +1,323 @@
+{
+  "schema_version": 1,
+  "channel": "trending",
+  "date": "2026-12-08",
+  "generated_at": "2026-12-07T23:59:08.527Z",
+  "title": "Daily Trending Projects",
+  "summary": "今天最值得动手的是三种完全不同的工具：Scene 用模拟讲镜头，Meta 把多个 Git 仓库拼成工作区，Flectar Mail 是不用 WebView 渲染邮件的本地优先客户端。开发工具侧也出现了跨平台轻容器、构建期无障碍检测和 Apple Silicon 推理的新候选版。",
+  "top_picks": [
+    "p10node/scene",
+    "gitkb/meta",
+    "flectar/mail"
+  ],
+  "items": [
+    {
+      "title": "p10node/scene",
+      "summary": "Scene 把机位、焦距、镜头运动与剪辑手法做成可操作的浏览器模拟，旁边配有用途、常见错误和影片例子。",
+      "why_it_matters": "剪亲子 Vlog 时，先从想表达的感觉找镜头或剪辑手法，再拿自己的素材验证；不必先懂电影术语。",
+      "category": "Creative",
+      "tags": [
+        "镜头",
+        "剪辑",
+        "互动手册"
+      ],
+      "source_name": "GitHub",
+      "source_url": "https://github.com/p10node/scene",
+      "image_url": null,
+      "published_at": null,
+      "evidence": "moderate",
+      "extra": {
+        "repo": "p10node/scene",
+        "official_url": "https://scene.p10node.org/",
+        "github_stars": null,
+        "stars_growth": null,
+        "trend_signal": "Show HN 讨论读数约 185 分，讨论集中在拍摄规划与示例的用途。",
+        "trend_url": "https://news.ycombinator.com/item?id=50734761",
+        "language": null,
+        "recommendation_type": "new_discovery",
+        "last_recommended_at": null,
+        "repeat_reason": null
+      }
+    },
+    {
+      "title": "gitkb/meta",
+      "summary": "Rust CLI 用配置把多个独立 Git 仓库组合成工作区，可统一查状态、执行命令并建成组 worktree。",
+      "why_it_matters": "跨服务修改不用强行迁到单仓；为一个需求同时开多个隔离工作目录，特别适合涉及接口联调的改动。",
+      "category": "Developer Tools",
+      "tags": [
+        "Git",
+        "Worktree",
+        "多仓库"
+      ],
+      "source_name": "GitHub",
+      "source_url": "https://github.com/gitkb/meta",
+      "image_url": null,
+      "published_at": null,
+      "evidence": "moderate",
+      "extra": {
+        "repo": "gitkb/meta",
+        "official_url": "https://github.com/gitkb/meta",
+        "github_stars": null,
+        "stars_growth": null,
+        "trend_signal": "Show HN 出现新的多仓库与并行 worktree 演示，有初步讨论。",
+        "trend_url": "https://news.ycombinator.com/item?id=50746858",
+        "language": "Rust",
+        "recommendation_type": "new_discovery",
+        "last_recommended_at": null,
+        "repeat_reason": null
+      }
+    },
+    {
+      "title": "flectar/mail",
+      "summary": "Rust 原生本地优先邮件客户端，同时包含日历和通讯录，支持 IMAP/JMAP。邮件 HTML 默认不用 WebView，复杂排版仍可能有兼容问题。",
+      "why_it_matters": "先用非关键邮箱对比大邮箱搜索、离线读信和复杂模板。作者的约 20 MiB 是特定 Linux 场景的私有内存，不是全进程常驻总占用。",
+      "category": "Desktop Apps",
+      "tags": [
+        "邮箱",
+        "离线",
+        "Rust"
+      ],
+      "source_name": "GitHub",
+      "source_url": "https://github.com/flectar/mail",
+      "image_url": null,
+      "published_at": null,
+      "evidence": "moderate",
+      "extra": {
+        "repo": "flectar/mail",
+        "official_url": "https://flectar.com/mail/",
+        "github_stars": 2859,
+        "stars_growth": null,
+        "trend_signal": "进入 GitHub Trending 日榜，榜单显示 268 stars today；这是榜单标签，不是独立核算的 24 小时增量。",
+        "trend_url": "https://github.com/trending",
+        "language": "Rust",
+        "recommendation_type": "new_discovery",
+        "last_recommended_at": null,
+        "repeat_reason": null
+      }
+    },
+    {
+      "title": "gfire-sigs/gvx",
+      "summary": "基于 gVisor 的容器运行实验，把 Linux 系统调用交给 Go 实现，可在 Apple Silicon Mac 等系统上用非特权进程运行 Linux 容器，不启动常驻 Linux VM。",
+      "why_it_matters": "值得试的是用一次性本地工作负载比较启动方式和兼容性。不能只凭项目自述就把它用作生产隔离边界。",
+      "category": "Infrastructure",
+      "tags": [
+        "容器",
+        "Go",
+        "本地开发"
+      ],
+      "source_name": "GitHub",
+      "source_url": "https://github.com/gfire-sigs/gvx",
+      "image_url": null,
+      "published_at": null,
+      "evidence": "moderate",
+      "extra": {
+        "repo": "gfire-sigs/gvx",
+        "official_url": "https://github.com/gfire-sigs/gvx",
+        "github_stars": 122,
+        "stars_growth": null,
+        "trend_signal": "Show HN 新帖已有约 46 分及讨论；主仓页面显示 122 stars。",
+        "trend_url": "https://news.ycombinator.com/item?id=50774390",
+        "language": "Go",
+        "recommendation_type": "new_discovery",
+        "last_recommended_at": null,
+        "repeat_reason": null
+      }
+    },
+    {
+      "title": "SourceCodeSpain/kerf",
+      "summary": "CSS 工具在构建期检查设计系统词汇，并能报出对比度、表单缺标签、触摸目标过小等问题。",
+      "why_it_matters": "适合放在 Agent 生成页面之后做第一道检查，不能替代键盘操作、屏幕阅读器和实际用户测试。",
+      "category": "Developer Tools",
+      "tags": [
+        "CSS",
+        "无障碍",
+        "设计系统"
+      ],
+      "source_name": "GitHub",
+      "source_url": "https://github.com/SourceCodeSpain/kerf",
+      "image_url": null,
+      "published_at": null,
+      "evidence": "moderate",
+      "extra": {
+        "repo": "SourceCodeSpain/kerf",
+        "official_url": "https://kerfcss.dev/",
+        "github_stars": null,
+        "stars_growth": null,
+        "trend_signal": "新近在 Show HN 展示；当前属早期信号，官方提供浏览器试用页。",
+        "trend_url": "https://news.ycombinator.com/item?id=50795839",
+        "language": null,
+        "recommendation_type": "new_discovery",
+        "last_recommended_at": null,
+        "repeat_reason": null
+      }
+    },
+    {
+      "title": "samyfodil/musql",
+      "summary": "面向 SQLite 风格工作负载的 JIT 数据库实验，增加可自托管的云服务，CLI 也能访问本地库。",
+      "why_it_matters": "可用同一数据和查询复测速度、SQL 语义及迁移成本；不要把仓库标题中的倍数当成日常业务预期。",
+      "category": "Database",
+      "tags": [
+        "SQLite",
+        "JIT",
+        "自托管"
+      ],
+      "source_name": "GitHub",
+      "source_url": "https://github.com/samyfodil/musql",
+      "image_url": null,
+      "published_at": null,
+      "evidence": "moderate",
+      "extra": {
+        "repo": "samyfodil/musql",
+        "official_url": "https://github.com/samyfodil/musql",
+        "github_stars": 160,
+        "stars_growth": null,
+        "trend_signal": "作者在 Show HN 围绕自托管版本更新发帖，主仓页面显示 160 stars。",
+        "trend_url": "https://news.ycombinator.com/item?id=50791136",
+        "language": null,
+        "recommendation_type": "new_discovery",
+        "last_recommended_at": null,
+        "repeat_reason": null
+      }
+    },
+    {
+      "title": "jundot/omlx",
+      "summary": "Apple Silicon 本地推理服务器；0.8.6rc1 给 Qwen4-35B-A3B 新增 DFlash 推测解码，也加入可选 HTTPS 监听。",
+      "why_it_matters": "适合用自己的提示长度和并发数对照稳定版；官方的加速数字来自具体 Ultra 机型与测试配置，不能照搬到 M1 Pro。",
+      "category": "AI Developer Tools",
+      "tags": [
+        "Apple-Silicon",
+        "本地推理",
+        "MLX"
+      ],
+      "source_name": "GitHub",
+      "source_url": "https://github.com/jundot/omlx",
+      "image_url": null,
+      "published_at": null,
+      "evidence": "moderate",
+      "extra": {
+        "repo": "jundot/omlx",
+        "official_url": "https://github.com/jundot/omlx",
+        "github_stars": 24988,
+        "stars_growth": null,
+        "trend_signal": "12 月 7 日发布 0.8.6rc1，且仍在 GitHub Trending 日榜。候选版和稳定版应分开看。",
+        "trend_url": "https://github.com/jundot/omlx/releases/tag/v0.8.6rc1",
+        "language": "Python",
+        "recommendation_type": "major_update",
+        "last_recommended_at": "2026-12-06",
+        "repeat_reason": "本轮新增 0.8.6rc1 的 Qwen4 DFlash 支持；仍在日榜，候选版数据不外推。"
+      }
+    },
+    {
+      "title": "Gentatsu/exeunt",
+      "summary": "Mac 菜单栏工具，关闭应用最后一个窗口时退出该应用，也可设置包含或排除名单。开发者称无需联网，但需要系统辅助功能权限。",
+      "why_it_matters": "适合想让关闭窗口等于退出的人；先对白名单里的非关键应用使用，以免退出仍在后台工作的应用。",
+      "category": "Desktop Apps",
+      "tags": [
+        "macOS",
+        "菜单栏",
+        "窗口"
+      ],
+      "source_name": "GitHub",
+      "source_url": "https://github.com/Gentatsu/exeunt",
+      "image_url": null,
+      "published_at": null,
+      "evidence": "moderate",
+      "extra": {
+        "repo": "Gentatsu/exeunt",
+        "official_url": "https://github.com/Gentatsu/exeunt",
+        "github_stars": null,
+        "stars_growth": null,
+        "trend_signal": "Show HN 刚发帖，互动仍少；仓库说明已提供签名和公证包。",
+        "trend_url": "https://news.ycombinator.com/item?id=50800500",
+        "language": "Swift",
+        "recommendation_type": "new_discovery",
+        "last_recommended_at": null,
+        "repeat_reason": null
+      }
+    },
+    {
+      "title": "stablyai/orca",
+      "summary": "统一管理多种编码 Agent 的工作台。v1.4.296 支持给 bot 绑定项目与自身 MCP 范围，也改进了压缩 Codex 会话的处理。",
+      "why_it_matters": "若同时用多个编码 CLI，可以比较它对工作区与会话的组织方式；验证项目级授权是否满足自己的工作流程。",
+      "category": "AI Developer Tools",
+      "tags": [
+        "Codex",
+        "MCP",
+        "Agent"
+      ],
+      "source_name": "GitHub",
+      "source_url": "https://github.com/stablyai/orca",
+      "image_url": null,
+      "published_at": null,
+      "evidence": "moderate",
+      "extra": {
+        "repo": "stablyai/orca",
+        "official_url": "https://github.com/stablyai/orca",
+        "github_stars": null,
+        "stars_growth": null,
+        "trend_signal": "12 月 7 日有正式版本 v1.4.296，并被当周 GitHub 趋势观察收录。",
+        "trend_url": "https://github.com/stablyai/orca/releases/tag/v1.4.296",
+        "language": null,
+        "recommendation_type": "major_update",
+        "last_recommended_at": null,
+        "repeat_reason": null
+      }
+    },
+    {
+      "title": "heardlabs/heard",
+      "summary": "macOS 上用语音播报 Codex 和 Claude Code 的完成、错误或待回应状态，可使用本机 Kokoro 语音。",
+      "why_it_matters": "并行跑开发任务时，不用盯终端也能知道哪里需要人。测试时先区分本地播报和另行开启的云端功能。",
+      "category": "Desktop Apps",
+      "tags": [
+        "macOS",
+        "语音",
+        "Codex"
+      ],
+      "source_name": "GitHub",
+      "source_url": "https://github.com/heardlabs/heard",
+      "image_url": null,
+      "published_at": null,
+      "evidence": "moderate",
+      "extra": {
+        "repo": "heardlabs/heard",
+        "official_url": "https://github.com/heardlabs/heard",
+        "github_stars": null,
+        "stars_growth": null,
+        "trend_signal": "12 月 7 日进入 Upstar 的 macOS 新兴仓库观察；不是新发布，也没有可靠的当日增量。",
+        "trend_url": "https://upstar.dev/t/macos?p=emerging",
+        "language": null,
+        "recommendation_type": "new_discovery",
+        "last_recommended_at": null,
+        "repeat_reason": null
+      }
+    },
+    {
+      "title": "Grand Chœur",
+      "summary": "浏览器里的虚拟管风琴与教堂声场，提供可演奏的键盘和不同空间位置的试听。",
+      "why_it_matters": "同一音符移到不同位置就能听出混响差别。可当作声音空间设计的互动参考，不必装音频软件。",
+      "category": "Creative",
+      "tags": [
+        "音频",
+        "声学",
+        "浏览器实验"
+      ],
+      "source_name": "Grand Chœur",
+      "source_url": "https://grandchoeur.com/",
+      "image_url": null,
+      "published_at": null,
+      "evidence": "moderate",
+      "extra": {
+        "repo": null,
+        "official_url": "https://grandchoeur.com/",
+        "github_stars": null,
+        "stars_growth": null,
+        "trend_signal": "作者在 Show HN 首次展示该实现，仍是小规模讨论。",
+        "trend_url": "https://news.ycombinator.com/item?id=50796957",
+        "language": null,
+        "recommendation_type": "new_discovery",
+        "last_recommended_at": null,
+        "repeat_reason": null
+      }
+    }
+  ]
+}
