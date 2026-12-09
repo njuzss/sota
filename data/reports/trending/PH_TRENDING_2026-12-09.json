@@ -1,0 +1,323 @@
+{
+  "schema_version": 1,
+  "channel": "trending",
+  "date": "2026-12-09",
+  "generated_at": "2026-12-09T00:02:34.257Z",
+  "title": "Daily Trending Projects",
+  "summary": "今天最值得尝试的是模型回归测试、可隔离网络部署的任务治理，以及利用消费级硬件的本地推理。另有跨平台数据库客户端、儿童电子书朗读和共享 Agent 会话工具，兼顾实际工作与日常使用。",
+  "top_picks": [
+    "evalshift/evalshift-cli",
+    "bureaucatorg/bureaucat",
+    "magnitudedev/magnitude"
+  ],
+  "items": [
+    {
+      "title": "evalshift/evalshift-cli",
+      "summary": "用同一套黄金样本比较两种模型的输出、工具调用和回归统计，可生成单文件 HTML 报告。",
+      "why_it_matters": "适合模型升级前做可重复验证；用脱敏样本，先关闭可选云端上传。",
+      "category": "AI Developer Tools",
+      "tags": [
+        "LLM",
+        "回归测试",
+        "CLI"
+      ],
+      "source_name": "GitHub",
+      "source_url": "https://github.com/evalshift/evalshift-cli",
+      "image_url": null,
+      "published_at": null,
+      "evidence": "moderate",
+      "extra": {
+        "repo": "evalshift/evalshift-cli",
+        "official_url": "https://github.com/evalshift/evalshift-cli",
+        "github_stars": null,
+        "stars_growth": null,
+        "trend_signal": "Show HN 新发布，早期讨论。",
+        "trend_url": "https://news.ycombinator.com/show",
+        "language": null,
+        "recommendation_type": "new_discovery",
+        "last_recommended_at": null,
+        "repeat_reason": null
+      }
+    },
+    {
+      "title": "bureaucatorg/bureaucat",
+      "summary": "可自托管的项目管理工具，提供看板、审批规则、哈希链审计日志和 MCP；部署仍依赖 PostgreSQL 和对象存储。",
+      "why_it_matters": "特别适合评估隔离网络的研发任务治理；先用测试数据验证权限与日志。",
+      "category": "Productivity",
+      "tags": [
+        "自托管",
+        "MCP",
+        "审计"
+      ],
+      "source_name": "GitHub",
+      "source_url": "https://github.com/bureaucatorg/bureaucat",
+      "image_url": null,
+      "published_at": null,
+      "evidence": "moderate",
+      "extra": {
+        "repo": "bureaucatorg/bureaucat",
+        "official_url": "https://github.com/bureaucatorg/bureaucat",
+        "github_stars": null,
+        "stars_growth": null,
+        "trend_signal": "Show HN 新发布，早期信号。",
+        "trend_url": "https://news.ycombinator.com/show",
+        "language": null,
+        "recommendation_type": "new_discovery",
+        "last_recommended_at": null,
+        "repeat_reason": null
+      }
+    },
+    {
+      "title": "magnitudedev/magnitude",
+      "summary": "本地推理引擎把模型分配到显存、内存与 SSD，面向多种消费级硬件和编码智能体。",
+      "why_it_matters": "先比较相同模型的速度、内存和 SSD 读写，不把能运行等同于实用性能。",
+      "category": "Local AI",
+      "tags": [
+        "推理",
+        "Mac",
+        "MoE"
+      ],
+      "source_name": "GitHub",
+      "source_url": "https://github.com/magnitudedev/magnitude",
+      "image_url": null,
+      "published_at": null,
+      "evidence": "moderate",
+      "extra": {
+        "repo": "magnitudedev/magnitude",
+        "official_url": "https://github.com/magnitudedev/magnitude",
+        "github_stars": 12992,
+        "stars_growth": null,
+        "trend_signal": "GitHub Trending 日榜显示 1,416 stars today（榜单读数）。",
+        "trend_url": "https://github.com/trending",
+        "language": "Rust",
+        "recommendation_type": "new_discovery",
+        "last_recommended_at": null,
+        "repeat_reason": null
+      }
+    },
+    {
+      "title": "Postbird",
+      "summary": "跨平台 PostgreSQL 客户端，支持 JSONB、查询历史、监控、只读连接及本地 AI 工具；0.9.3 恢复 Intel Mac 打包并加入自动更新。",
+      "why_it_matters": "可以试轻量数据库 GUI；它不是 OceanBase 兼容性承诺，内网先关自动更新并检查本地依赖。",
+      "category": "Database",
+      "tags": [
+        "PostgreSQL",
+        "Linux",
+        "GUI"
+      ],
+      "source_name": "Postbird",
+      "source_url": "https://postbirdapp.com/",
+      "image_url": null,
+      "published_at": null,
+      "evidence": "moderate",
+      "extra": {
+        "repo": null,
+        "official_url": "https://postbirdapp.com/",
+        "github_stars": null,
+        "stars_growth": null,
+        "trend_signal": "12 月 8 日官方发布 0.9.3；Show HN 约 75 分。",
+        "trend_url": "https://news.ycombinator.com/show",
+        "language": null,
+        "recommendation_type": "new_discovery",
+        "last_recommended_at": null,
+        "repeat_reason": null
+      }
+    },
+    {
+      "title": "Platen Reader",
+      "summary": "iOS/Mac 免费开源阅读器，支持无 DRM 电子书及逐词跟读，本地英语语音可用于朗读。",
+      "why_it_matters": "适合试听儿童英文绘本，重点检查排版和语音自然度。",
+      "category": "Desktop Apps",
+      "tags": [
+        "EPUB",
+        "阅读",
+        "朗读"
+      ],
+      "source_name": "Platen Reader",
+      "source_url": "https://shahidhussain.com/projects/platen-reader/",
+      "image_url": null,
+      "published_at": null,
+      "evidence": "moderate",
+      "extra": {
+        "repo": null,
+        "official_url": "https://shahidhussain.com/projects/platen-reader/",
+        "github_stars": null,
+        "stars_growth": null,
+        "trend_signal": "Show HN 约 35 分，16 条评论。",
+        "trend_url": "https://news.ycombinator.com/show",
+        "language": null,
+        "recommendation_type": "new_discovery",
+        "last_recommended_at": null,
+        "repeat_reason": null
+      }
+    },
+    {
+      "title": "RyderAsKing/PiChamber",
+      "summary": "针对 Pi Coding Agent 的桌面、浏览器和手机共享会话工作区，1.1 加入扩展 UI。",
+      "why_it_matters": "适合评估跨设备继续本机任务；接入前审查服务监听和可信设备机制。",
+      "category": "AI Developer Tools",
+      "tags": [
+        "Pi",
+        "跨设备",
+        "插件"
+      ],
+      "source_name": "GitHub",
+      "source_url": "https://github.com/RyderAsKing/PiChamber",
+      "image_url": null,
+      "published_at": null,
+      "evidence": "moderate",
+      "extra": {
+        "repo": "RyderAsKing/PiChamber",
+        "official_url": "https://github.com/RyderAsKing/PiChamber",
+        "github_stars": null,
+        "stars_growth": null,
+        "trend_signal": "Show HN 新发帖，官方 README 介绍 1.1。",
+        "trend_url": "https://news.ycombinator.com/show",
+        "language": null,
+        "recommendation_type": "new_discovery",
+        "last_recommended_at": null,
+        "repeat_reason": null
+      }
+    },
+    {
+      "title": "riseandignite/minimail",
+      "summary": "Mac 本地多 Gmail 邮箱统一客户端，提供键盘操作、草稿、提醒及可选 Agent MCP 接口。",
+      "why_it_matters": "先用内置模拟邮件试用；真实邮箱授权和发送权限需谨慎。",
+      "category": "Desktop Apps",
+      "tags": [
+        "邮箱",
+        "MCP",
+        "Mac"
+      ],
+      "source_name": "GitHub",
+      "source_url": "https://github.com/riseandignite/minimail",
+      "image_url": null,
+      "published_at": null,
+      "evidence": "moderate",
+      "extra": {
+        "repo": "riseandignite/minimail",
+        "official_url": "https://github.com/riseandignite/minimail",
+        "github_stars": 16,
+        "stars_growth": null,
+        "trend_signal": "Show HN 约 28 分；仓库显示 16 stars。",
+        "trend_url": "https://news.ycombinator.com/show",
+        "language": null,
+        "recommendation_type": "new_discovery",
+        "last_recommended_at": null,
+        "repeat_reason": null
+      }
+    },
+    {
+      "title": "Frostbyte",
+      "summary": "面向编码 Agent 的项目跟踪器，把任务、缺陷、版本及反馈集中管理。",
+      "why_it_matters": "适合比较 Agent 与人共享任务状态的流程；不应默认将内部代码或工单交给外部服务。",
+      "category": "Productivity",
+      "tags": [
+        "任务管理",
+        "Agent",
+        "MCP"
+      ],
+      "source_name": "Frostbyte",
+      "source_url": "https://getfrostbyte.dev/",
+      "image_url": null,
+      "published_at": null,
+      "evidence": "moderate",
+      "extra": {
+        "repo": null,
+        "official_url": "https://getfrostbyte.dev/",
+        "github_stars": null,
+        "stars_growth": null,
+        "trend_signal": "Show HN 约 53 分、36 条评论。",
+        "trend_url": "https://news.ycombinator.com/show",
+        "language": null,
+        "recommendation_type": "new_discovery",
+        "last_recommended_at": null,
+        "repeat_reason": null
+      }
+    },
+    {
+      "title": "arnaudsm/Relecture",
+      "summary": "Rust 本地多语言校对工具，集成 LibreOffice 与 OnlyOffice，使用 2B 级模型。",
+      "why_it_matters": "可先用公开文本评估语法准确度与资源开销；作者内存数据需自己复测。",
+      "category": "Writing Tools",
+      "tags": [
+        "离线",
+        "Rust",
+        "校对"
+      ],
+      "source_name": "GitHub",
+      "source_url": "https://github.com/arnaudsm/Relecture",
+      "image_url": null,
+      "published_at": null,
+      "evidence": "moderate",
+      "extra": {
+        "repo": "arnaudsm/Relecture",
+        "official_url": "https://github.com/arnaudsm/Relecture",
+        "github_stars": 7,
+        "stars_growth": null,
+        "trend_signal": "Show HN 新发帖，仓库显示 7 stars。",
+        "trend_url": "https://news.ycombinator.com/show",
+        "language": "Rust",
+        "recommendation_type": "new_discovery",
+        "last_recommended_at": null,
+        "repeat_reason": null
+      }
+    },
+    {
+      "title": "RinDig/icm-architect",
+      "summary": "把重复工作组织成可检查的目录、步骤和上下文的 Agent Skill。",
+      "why_it_matters": "适合将重复的代码审查或报告流程建成可追溯模板。",
+      "category": "Agent Skills",
+      "tags": [
+        "Skill",
+        "上下文",
+        "工作流"
+      ],
+      "source_name": "GitHub",
+      "source_url": "https://github.com/RinDig/icm-architect",
+      "image_url": null,
+      "published_at": null,
+      "evidence": "moderate",
+      "extra": {
+        "repo": "RinDig/icm-architect",
+        "official_url": "https://github.com/RinDig/icm-architect",
+        "github_stars": 9982,
+        "stars_growth": null,
+        "trend_signal": "GitHub Trending 日榜显示 1,704 stars today，持续走热。",
+        "trend_url": "https://github.com/trending",
+        "language": "Python",
+        "recommendation_type": "continued_trending",
+        "last_recommended_at": "2026-12-07",
+        "repeat_reason": "两天前入选后仍在日榜，榜单显示持续强关注；适合实际验证模板化工作流。"
+      }
+    },
+    {
+      "title": "zeux/meshoptimizer",
+      "summary": "用于压缩和优化三维网格数据的工具库。",
+      "why_it_matters": "制作交互式 3D 场景时可对照原始资源与优化版本的体积、加载速度及画质。",
+      "category": "Creative Tools",
+      "tags": [
+        "3D",
+        "网格",
+        "性能"
+      ],
+      "source_name": "GitHub",
+      "source_url": "https://github.com/zeux/meshoptimizer",
+      "image_url": null,
+      "published_at": null,
+      "evidence": "moderate",
+      "extra": {
+        "repo": "zeux/meshoptimizer",
+        "official_url": "https://github.com/zeux/meshoptimizer",
+        "github_stars": 9297,
+        "stars_growth": null,
+        "trend_signal": "GitHub Trending 日榜显示 54 stars today。",
+        "trend_url": "https://github.com/trending",
+        "language": "C++",
+        "recommendation_type": "new_discovery",
+        "last_recommended_at": null,
+        "repeat_reason": null
+      }
+    }
+  ]
+}
