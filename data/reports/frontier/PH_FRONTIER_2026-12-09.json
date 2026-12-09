@@ -1,0 +1,214 @@
+{
+  "schema_version": 1,
+  "channel": "frontier",
+  "date": "2026-12-09",
+  "generated_at": "2026-12-09T00:05:57.547Z",
+  "title": "每日前沿简报",
+  "summary": "今天的 AI 重点是多模型编排、Harness 适配和前沿安全治理，而非未经证实的新模型传闻。医学方面，儿童维生素 D、心血管健康与妊娠血糖监测有新的循证结果；宏观方面，中国外贸与美国生产率公布新数据。",
+  "items": [
+    {
+      "title": "微软呼吁美国国会在 2027 年上半年通过 AI 安全法",
+      "summary": "微软总裁 Brad Smith 12 月 8 日提出跨党派立法倡议，强调政府参与前沿能力评估、国际合作和对 AI 系统的可观测与控制。",
+      "why_it_matters": "这不是已经生效的法规；值得观察强制评测、披露及监管责任是否进入正式法案。",
+      "category": "AI",
+      "tags": [
+        "AI 治理",
+        "安全",
+        "法规"
+      ],
+      "source_name": "Microsoft",
+      "source_url": "https://blogs.microsoft.com/blog/2026/12/08/ai-safety-cant-wait/",
+      "image_url": null,
+      "published_at": null,
+      "evidence": "strong",
+      "extra": {}
+    },
+    {
+      "title": "Copilot Fusion 正式开放多模型编排",
+      "summary": "GitHub 宣布 Fusion 向所有 Copilot 套餐开放，按每个工作回合选择模型、工作流与推理强度。官方引述独立评测并报告较低成本。",
+      "why_it_matters": "模型路由成为编码智能体的重要设计变量；榜单成本采用公开 API 价格，不等于各企业真实费用。",
+      "category": "AI",
+      "tags": [
+        "Copilot",
+        "Agent",
+        "模型路由"
+      ],
+      "source_name": "GitHub",
+      "source_url": "https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/",
+      "image_url": null,
+      "published_at": null,
+      "evidence": "moderate",
+      "extra": {}
+    },
+    {
+      "title": "Hugging Face：针对 Harness 的模型适配器可改善跨语言代码修复",
+      "summary": "12 月 7 日研究博客报告适配器测试，合并两个基准平均提升 4.8 个百分点；Patch-Eval 的 Go 和 Python 有提升，另一套基准的变化未达统计显著。",
+      "why_it_matters": "在固定模型下仍可系统评测工具编排与训练适配效果。不要把特定任务集的结果视为所有代码库都能获益。",
+      "category": "AI",
+      "tags": [
+        "Harness",
+        "LoRA",
+        "代码评测"
+      ],
+      "source_name": "Hugging Face",
+      "source_url": "https://huggingface.co/blog/harness-adapters-for-all",
+      "image_url": null,
+      "published_at": null,
+      "evidence": "moderate",
+      "extra": {}
+    },
+    {
+      "title": "Meta Muse 进入欧盟市场",
+      "summary": "Meta 12 月 7 日宣布个人智能体进入欧盟，支持自有应用及 WhatsApp，提供持久任务、定制空间及本地市场连接服务。",
+      "why_it_matters": "个人智能体的竞争开始涉及跨应用执行、权限边界和本地生态，而不只是聊天效果。",
+      "category": "AI",
+      "tags": [
+        "Agent",
+        "Meta",
+        "欧洲"
+      ],
+      "source_name": "Meta",
+      "source_url": "https://about.fb.com/news/2026/12/meet-muse-your-personal-ai-agent-now-in-the-eu/",
+      "image_url": null,
+      "published_at": null,
+      "evidence": "strong",
+      "extra": {}
+    },
+    {
+      "title": "儿童维生素 D 随访：高于标准剂量未显示骨骼发育额外收益",
+      "summary": "12 月 8 日刊出的随机试验长期随访比较婴幼儿维生素 D 剂量。研究未观察到较高剂量对后续骨骼定量 CT 指标的优势，并提示线性生长可能较慢。",
+      "why_it_matters": "不应因追求长高而自行加大补充剂量；结论针对所研究人群，不替代缺乏症个体治疗。",
+      "category": "MEDICINE",
+      "tags": [
+        "儿科",
+        "维生素D",
+        "RCT"
+      ],
+      "source_name": "JAMA Network Open",
+      "source_url": "https://jamanetwork.com/journals/jamanetworkopen/fullarticle/2857570",
+      "image_url": null,
+      "published_at": null,
+      "evidence": "moderate",
+      "extra": {}
+    },
+    {
+      "title": "中国儿童六年队列：持续较好的心血管健康与较少亚临床损伤相关",
+      "summary": "研究追踪 1090 名儿童，发现累计心血管健康分数较高以及持续较好的轨迹，与青少年阶段较低的亚临床心血管损伤概率有关。",
+      "why_it_matters": "提示长期健康习惯及风险因素管理的重要性，但观察性队列不能证明单个干预的因果效果。",
+      "category": "MEDICINE",
+      "tags": [
+        "儿科",
+        "心血管",
+        "队列研究"
+      ],
+      "source_name": "JAMA Network Open",
+      "source_url": "https://jamanetwork.com/journals/jamanetworkopen/fullarticle/2857566",
+      "image_url": null,
+      "published_at": null,
+      "evidence": "moderate",
+      "extra": {}
+    },
+    {
+      "title": "妊娠糖尿病随机试验：间歇扫描 CGM 未显著改善血糖目标区间时间",
+      "summary": "100 名妊娠糖尿病患者的随机试验中，36 周时两组目标区间时间分别为 94.8% 和 94.4%，差异不显著。",
+      "why_it_matters": "基线控制已较好的群体未必能从新增监测设备获得额外血糖收益；其他终点和不同风险人群需要分别评估。",
+      "category": "MEDICINE",
+      "tags": [
+        "CGM",
+        "妊娠糖尿病",
+        "RCT"
+      ],
+      "source_name": "JAMA Network Open",
+      "source_url": "https://jamanetwork.com/journals/jamanetworkopen/fullarticle/2857567",
+      "image_url": null,
+      "published_at": null,
+      "evidence": "moderate",
+      "extra": {}
+    },
+    {
+      "title": "中国前 11 个月货物进出口同比增长 20.8%",
+      "summary": "12 月 8 日公布的海关统计显示，前 11 个月贸易总值 49.8 万亿元，出口增 18.1%、进口增 24.6%；11 月单月总额增 27.8%。",
+      "why_it_matters": "机电进出口较快增长；仍需区分人民币名义金额、价格、汇率和实际数量变化。",
+      "category": "MACRO",
+      "tags": [
+        "外贸",
+        "中国",
+        "海关"
+      ],
+      "source_name": "江西省交通运输物流公共信息平台（转引海关统计）",
+      "source_url": "https://dlys.jt.jiangxi.gov.cn/jtwl/news/info/8919a5360f184eb2b8fcebb70945ecaa",
+      "image_url": null,
+      "published_at": null,
+      "evidence": "strong",
+      "extra": {}
+    },
+    {
+      "title": "美国三季度生产率修订至年化增长 4.9%",
+      "summary": "美国劳工统计局 12 月 8 日公布修订结果，非农商业部门生产率季环比折年增长 4.9%，单位劳动成本季环比折年下降 2.0%。制造业生产率表现不同。",
+      "why_it_matters": "较高生产率与较低单位劳动成本可能缓和成本压力，但单季数据不能直接归因于 AI，也不预示货币政策结果。",
+      "category": "MACRO",
+      "tags": [
+        "美国",
+        "生产率",
+        "通胀"
+      ],
+      "source_name": "BLS",
+      "source_url": "https://www.bls.gov/news.release/archives/prod2_12082026.htm",
+      "image_url": null,
+      "published_at": null,
+      "evidence": "strong",
+      "extra": {}
+    },
+    {
+      "title": "十六部门推进服务业促就业，覆盖 AI+软件及养老托育",
+      "summary": "12 月 8 日人社部门公布政策消息，着重发展科技、软件信息、金融等生产性服务，同时促进普惠托育、养老、医疗等生活性服务岗位。",
+      "why_it_matters": "把服务业升级与就业质量放在同一框架；关注地方细化措施，而不是直接把政策方向当作已实现岗位增长。",
+      "category": "CHINA",
+      "tags": [
+        "就业",
+        "服务业",
+        "人工智能"
+      ],
+      "source_name": "湖北省人社厅（转载人社部）",
+      "source_url": "https://rst.hubei.gov.cn/bmdt/rsyw/202612/t20261208_6143129.shtml",
+      "image_url": null,
+      "published_at": null,
+      "evidence": "strong",
+      "extra": {}
+    },
+    {
+      "title": "WordPress 7.2 正式发布，增强后台与内容管理 API",
+      "summary": "12 月 8 日发布的 7.2 包含新默认主题、协作改进、Entity Fields/Actions API，并优化后台资源缓存与浏览器端媒体处理。",
+      "why_it_matters": "对自托管内容站，重点在扩展接口和性能；升级既有插件前需要兼容测试。",
+      "category": "OPEN_SOURCE",
+      "tags": [
+        "WordPress",
+        "CMS",
+        "Web"
+      ],
+      "source_name": "WordPress",
+      "source_url": "https://wordpress.org/news/2026/12/vince/",
+      "image_url": null,
+      "published_at": null,
+      "evidence": "strong",
+      "extra": {}
+    },
+    {
+      "title": "乳腺癌幸存者生活方式干预二次分析：体重管理获益",
+      "summary": "基于 PREDICOP 随机试验的事后分析纳入 644 名乳腺癌幸存者，干预组体重控制比例 61.5%，常规护理组 41.8%。",
+      "why_it_matters": "可为癌症康复期生活方式支持提供证据，但这是事后分析，不等于证明复发或总生存获益。",
+      "category": "MEDICINE",
+      "tags": [
+        "癌症康复",
+        "生活方式",
+        "体重"
+      ],
+      "source_name": "JAMA Network Open",
+      "source_url": "https://jamanetwork.com/journals/jamanetworkopen/fullarticle/2857571",
+      "image_url": null,
+      "published_at": null,
+      "evidence": "moderate",
+      "extra": {}
+    }
+  ]
+}
