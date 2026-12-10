@@ -1,0 +1,206 @@
+{
+  "schema_version": 1,
+  "channel": "frontier",
+  "date": "2026-12-10",
+  "generated_at": "2026-12-10T00:04:25.187Z",
+  "title": "每日前沿简报",
+  "summary": "美联储加息 25 个基点，中国 11 月居民和工业品价格仍呈不同走势。Google 将跨应用 Agent 推进到 Workspace，Codex 把 Cloud 任务纳入脚本调用。两项 JAMA 研究分别补充了一级预防的长期证据和新生儿脐带处理的短期证据。",
+  "items": [
+    {
+      "title": "美联储加息 25 个基点，联邦基金目标区间升至 4.00%–4.25%",
+      "summary": "FOMC 一致通过加息决定。声明称经济增长强劲、国内支出有韧性，而通胀仍偏高；后续利率调整取决于数据、展望和风险平衡。",
+      "why_it_matters": "议息结果替代此前日程预告；对美元融资成本与全球风险资产定价有直接影响，不能把一次加息视为预定路径。",
+      "category": "MACRO",
+      "tags": [
+        "美联储",
+        "利率"
+      ],
+      "source_name": "Federal Reserve",
+      "source_url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
+      "published_at": "2026-12-09T14:00:00-05:00",
+      "evidence": "strong",
+      "image_url": null,
+      "extra": {}
+    },
+    {
+      "title": "中国 11 月 CPI 同比涨 0.6%，PPI 同比涨 5.3%",
+      "summary": "国家统计局数据显示，11 月居民消费价格同比上涨 0.6%；工业生产者出厂价格同比上涨 5.3%、环比下降 0.3%。工业品同比涨幅低于 10 月的 5.7%。",
+      "why_it_matters": "消费端和工业品价格不能混作一个指标；PPI 同比为正与当月环比下跌可以同时成立。",
+      "category": "MACRO",
+      "tags": [
+        "中国经济",
+        "CPI",
+        "PPI"
+      ],
+      "source_name": "国家统计局",
+      "source_url": "https://www.stats.gov.cn/sj/zxfbhjd/202612/t20261209_1966047.html",
+      "published_at": null,
+      "evidence": "strong",
+      "image_url": null,
+      "extra": {
+        "ppi_release": "https://www.stats.gov.cn/sj/zxfb/202612/t20261209_1966049.html",
+        "cpi_release": "https://www.stats.gov.cn/sj/zxfb/202612/t20261209_1966050.html"
+      }
+    },
+    {
+      "title": "Google 将 Gemini agent 和 minis 带进 Workspace 应用",
+      "summary": "Google 宣布把跨应用执行和专用 minis 接入 Workspace，并推出统一管理控制台，支持组织管理智能体权限、使用和支出。新自助 Business Standard 和 Plus 客户逐步收到应用内及独立体验；Business Starter 的公告范围是独立网页和移动端。",
+      "why_it_matters": "比单独的聊天侧栏更接近跨 Gmail、文档和企业系统的工作流；企业能否实际启用仍受套餐、上线批次与管理员权限影响。",
+      "category": "AI",
+      "tags": [
+        "Gemini",
+        "Workspace",
+        "企业 Agent",
+        "MCP"
+      ],
+      "source_name": "Google Workspace",
+      "source_url": "https://workspace.google.com/blog/product-announcements/introducing-the-gemini-agent-and-minis-in-google-workspace",
+      "published_at": null,
+      "evidence": "strong",
+      "image_url": null,
+      "extra": {}
+    },
+    {
+      "title": "Codex CLI 0.175.0 支持脚本启动和续跑 Cloud 任务",
+      "summary": "发布说明列出 `codex exec --cloud`、恢复既有 Cloud thread、JSON 流式输出，以及 `/diff` 检查整个工作树的暂存、未暂存和未跟踪内容。可从子目录查看该工作树的差异。",
+      "why_it_matters": "便于把获准上云的工作接进脚本、收集结构化结果；这不是内网离线执行方案。",
+      "category": "AI",
+      "tags": [
+        "Codex",
+        "CLI",
+        "Cloud",
+        "JSON"
+      ],
+      "source_name": "OpenAI / GitHub Releases",
+      "source_url": "https://github.com/openai/codex/releases/tag/rust-v0.175.0",
+      "published_at": null,
+      "evidence": "strong",
+      "image_url": null,
+      "extra": {}
+    },
+    {
+      "title": "普伐他汀早期干预的心血管收益在近 30 年随访中仍可见",
+      "summary": "WOSCOPS 原试验将 LDL-C 偏高的男性分配至普伐他汀或安慰剂，干预约 5 年。JAMA 延长随访发现，原普伐他汀组心血管死亡或心血管原因住院较少，未见非心血管住院或死亡风险上升的证据。",
+      "why_it_matters": "这个结果支持早期降脂可能留下长期收益，但长期比较沿用原始分组，不等于证明用药五年后就可以自行停药。",
+      "category": "MEDICINE",
+      "tags": [
+        "他汀",
+        "一级预防",
+        "长期随访"
+      ],
+      "source_name": "JAMA",
+      "source_url": "https://jamanetwork.com/journals/jama/article-abstract/2857753",
+      "published_at": "2026-12-09T16:00:00Z",
+      "evidence": "moderate",
+      "image_url": null,
+      "extra": {}
+    },
+    {
+      "title": "CORDMILK 新生儿试验：脐带挤压未显著改善主要短期结局",
+      "summary": "印度七中心的集群随机交叉试验纳入 3,448 名出生时活力不佳的晚期早产或足月新生儿。住院期间中重度缺氧缺血性脑病或死亡的复合结局，脐带挤压组为 16.3%，早断脐组为 15.7%，差异不显著。",
+      "why_it_matters": "直接检验了此前较小研究提示的潜在收益；未检出差异不等于两种策略等效，也不能外推至其他胎龄或复苏方案。",
+      "category": "MEDICINE",
+      "tags": [
+        "新生儿",
+        "随机试验",
+        "围产医学"
+      ],
+      "source_name": "JAMA",
+      "source_url": "https://jamanetwork.com/journals/jama/fullarticle/2857930",
+      "published_at": null,
+      "evidence": "strong",
+      "image_url": null,
+      "extra": {}
+    },
+    {
+      "title": "Google Anneal 以 Lean 4 检验 Rust 程序的行为契约",
+      "summary": "项目将 Rust 中间表示与形式化规格连接，核验提交的证明，并输出已证明事项与假设的记录。作者明确标注当前为 alpha；规格暂以独立 Lean 模块为主。",
+      "why_it_matters": "可观察形式验证怎样从「内存安全」扩展到具体行为要求，但结论仍依赖规格和信任边界，不适合拿原型替代生产审查。",
+      "category": "OPEN_SOURCE",
+      "tags": [
+        "Rust",
+        "Lean",
+        "形式化验证"
+      ],
+      "source_name": "Google / GitHub",
+      "source_url": "https://github.com/google/anneal",
+      "published_at": null,
+      "evidence": "moderate",
+      "image_url": null,
+      "extra": {
+        "discussion": "https://news.ycombinator.com/item?id=50818064"
+      }
+    },
+    {
+      "title": "Node.js 为 26、24 和 22 分支推送安全维护更新",
+      "summary": "Node.js 项目发布 12 月安全公告，覆盖 HTTP/2、TLS 与加密组件等。26.x 的已发布修订版为 26.15.0 LTS，受影响范围应按项目公告和对应分支核对。",
+      "why_it_matters": "内网打包不宜只看功能版本；服务和 CLI 若捆绑自己的运行时，也要确认实际运行的是哪一份。",
+      "category": "TECH",
+      "tags": [
+        "Node.js",
+        "LTS",
+        "安全更新"
+      ],
+      "source_name": "Node.js Project",
+      "source_url": "https://nodejs.org/en/blog/vulnerability/december-2026-security-releases",
+      "published_at": null,
+      "evidence": "strong",
+      "image_url": null,
+      "extra": {
+        "release": "https://nodejs.org/en/blog/release/v26.15.0/"
+      }
+    },
+    {
+      "title": "Firefox 162 调整企业代理、证书与 DLP 行为",
+      "summary": "Mozilla 修复了 Firefox Enterprise 管理控制台连接绕过已配代理的问题，也修复了使用策略证书登录后的崩溃。企业版本的数据防泄漏代理提高了可分析内容大小的上限；同日 Firefox ESR 153.9 没有策略变更。",
+      "why_it_matters": "隔离网络和使用自有证书的团队应优先回归代理、登录和策略行为，不能把标准版变化套到 ESR。",
+      "category": "TECH",
+      "tags": [
+        "Firefox",
+        "企业部署",
+        "代理",
+        "DLP"
+      ],
+      "source_name": "Mozilla",
+      "source_url": "https://firefox-admin-docs.mozilla.org/release-notes/version/firefox-162/",
+      "published_at": null,
+      "evidence": "strong",
+      "image_url": null,
+      "extra": {}
+    },
+    {
+      "title": "人形机器人电气安全等强标项目征求立项意见结束",
+      "summary": "工信部此前公示《人形机器人 电气安全要求》等九项强制性国家标准制修订计划项目，反馈窗口为 12 月 3 日至 9 日。本次是对立项计划征求意见，不是标准发布或生效。",
+      "why_it_matters": "有助于识别未来可能进入设计和验收流程的安全要求；现阶段不能把征求意见的项目当成已生效义务。",
+      "category": "CHINA",
+      "tags": [
+        "人形机器人",
+        "电气安全",
+        "标准"
+      ],
+      "source_name": "工业和信息化部",
+      "source_url": "https://wap.miit.gov.cn/jgsj/kjs/jscx/bzgf/art/2026/art_e6808e5ec55a46578b6992e7836c4e78.html",
+      "published_at": "2026-12-02T17:01:00+08:00",
+      "evidence": "strong",
+      "image_url": null,
+      "extra": {}
+    },
+    {
+      "title": "水系锌电池界面研究在 10 Ah 软包样品验证 500 次循环",
+      "summary": "Nature Communications 论文报告，研究团队通过界面通道设计降低锌离子携带的水分，目标是减少负极副反应。实验展示了 10 Ah 锌锰软包电池在所设条件下稳定循环 500 次。",
+      "why_it_matters": "比只有小型扣式电池的数据更接近工程验证，但成本、量产一致性和真实储能工况下的寿命仍待验证。",
+      "category": "TECH",
+      "tags": [
+        "储能",
+        "锌电池",
+        "材料"
+      ],
+      "source_name": "Nature Communications",
+      "source_url": "https://www.nature.com/articles/s41467-026-80026-5",
+      "published_at": null,
+      "evidence": "moderate",
+      "image_url": null,
+      "extra": {}
+    }
+  ]
+}
