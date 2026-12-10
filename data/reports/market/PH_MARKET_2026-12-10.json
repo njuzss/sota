@@ -1,0 +1,120 @@
+{
+  "schema_version": 1,
+  "channel": "market",
+  "date": "2026-12-10",
+  "generated_at": "2026-12-10T15:30:53+08:00",
+  "title": "A股收盘点评",
+  "market_open": true,
+  "indices": [
+    {
+      "name": "上证指数",
+      "code": "000001",
+      "close": null,
+      "change_pct": 0.49
+    },
+    {
+      "name": "深证成指",
+      "code": "399001",
+      "close": null,
+      "change_pct": 1.2
+    },
+    {
+      "name": "创业板指",
+      "code": "399006",
+      "close": null,
+      "change_pct": 1.52
+    },
+    {
+      "name": "科创50",
+      "code": "000688",
+      "close": null,
+      "change_pct": 0.44
+    },
+    {
+      "name": "科创综指",
+      "code": "000680",
+      "close": null,
+      "change_pct": null
+    }
+  ],
+  "metrics": {
+    "turnover": "沪深两市约1.67万亿元，较前日增加2455亿元",
+    "up_count": null,
+    "down_count": null,
+    "limit_up": null,
+    "limit_down": null
+  },
+  "leading_sectors": [
+    {
+      "name": "旅游酒店及食品饮料",
+      "reason": "收盘报道显示消费方向活跃，多个细分方向出现涨停；具体催化尚未独立核实。"
+    },
+    {
+      "name": "芯片产业链",
+      "reason": "多只设备及产业链个股表现活跃，但科创50午后明显回吐涨幅。"
+    },
+    {
+      "name": "量子科技",
+      "reason": "部分概念股延续强势，持续性仍需观察。"
+    }
+  ],
+  "lagging_sectors": [],
+  "sentiment": {
+    "stage": "放量修复、午后分歧",
+    "summary": "市场广度较昨日改善，但冲高回落提示追涨承接仍不稳定。",
+    "evidence": [
+      "财联社收评经PANews转载：逾4600股上涨，沪深成交约1.67万亿元。",
+      "同花顺午评：创业板午间涨3.28%，收评显示最终涨1.52%。",
+      "科创50盘中一度涨逾6%，最终涨0.44%。"
+    ]
+  },
+  "analysis": "已确认事实（媒体收盘报道口径）：主要指数收红，成交较昨日扩大，消费与芯片、量子科技活跃。昨日收评显示创业板跌1.35%，逾4400股下跌，今日广度明显修复。市场解释：增量成交与普涨相伴，但午后回吐显示高位承接存在分歧，不能据此确认趋势反转。政策与宏观：金十早报提及交易所研究增量稳市政策及海外利率变化，尚未独立核验原始公告，不将其认定为当日上涨原因。资金方面仅使用成交额，不将成交增加等同净流入，不引用不可比北向资金数据。不确定性：精确收盘点位、涨跌家数、涨跌停数量及收盘领跌行业排名未可靠核实；午间银行等弱势不代表收盘排名，故领跌列表留空。收盘数据主要来自财联社转载，独立交叉核验有限。",
+  "outlook": {
+    "horizon": "1-5 trading days",
+    "scenarios": [
+      {
+        "name": "修复延续",
+        "conditions": "若成交维持较高水平且上涨广度持续、午后承接改善",
+        "implication": "消费与科技可能形成较持续的轮动修复。"
+      },
+      {
+        "name": "震荡轮动",
+        "conditions": "若量能回落且指数与个股继续分化",
+        "implication": "热点可能快速切换，指数方向性有限。"
+      },
+      {
+        "name": "反弹受阻",
+        "conditions": "若放量下跌、上涨广度收缩或外部利率冲击增强",
+        "implication": "高弹性科技及短线热门题材可能面临更大回撤。"
+      }
+    ],
+    "risks": [
+      "午后回吐延续",
+      "海外利率及汇率波动",
+      "热门题材拥挤及政策预期落空"
+    ],
+    "opportunities": [
+      "观察旅游酒店和食品饮料的成交持续性",
+      "观察半导体设备与材料的承接及基本面验证",
+      "观察量子科技是否由少数个股扩散"
+    ]
+  },
+  "sources": [
+    {
+      "name": "财联社收评（PANews转载，12月10日）",
+      "url": "https://tw.tradingview.com/news/panews%3A9b9ab940aacdf%3A0/"
+    },
+    {
+      "name": "同花顺午评（仅用于日内比较）",
+      "url": "https://yuanchuang.10jqka.com.cn/20261210/c682735325.shtml"
+    },
+    {
+      "name": "财联社12月9日收评（PANews转载）",
+      "url": "https://tw.tradingview.com/news/panews%3Aed3f976a2acdf%3A0/"
+    },
+    {
+      "name": "金十财经早餐（待原始公告核实）",
+      "url": "https://www.capitalfutures.com.tw/zh-tw/Financial/GlobalArticle?ContentId=C26121000499"
+    }
+  ]
+}
