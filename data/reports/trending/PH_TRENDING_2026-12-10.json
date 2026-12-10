@@ -1,0 +1,323 @@
+{
+  "schema_version": 1,
+  "channel": "trending",
+  "date": "2026-12-10",
+  "generated_at": "2026-12-10T00:05:01.614Z",
+  "title": "Daily Trending Projects",
+  "summary": "这一轮有两类实用方向：减少重复输入与 Agent 长输出占用，以及把应用记忆、图表或创作组件用在自己的项目里。热度证据来自 GitHub Trending、Show HN 与 Product Hunt 的公开榜单和发布讨论，不等于实际采用量。",
+  "top_picks": [
+    "Stringsaeed/kudzu",
+    "mksglu/context-mode",
+    "Lenz"
+  ],
+  "items": [
+    {
+      "title": "Stringsaeed/kudzu",
+      "summary": "开源 macOS 文本扩展和剪贴板历史，支持按来源应用或内容类型过滤，并把剪贴板条目转成片段。",
+      "why_it_matters": "适合整理高频固定文本；历史存在本机，固定条目不自动过期，试用前先看保留策略。",
+      "category": "macOS",
+      "tags": [
+        "macOS",
+        "剪贴板",
+        "文本扩展"
+      ],
+      "source_name": "GitHub",
+      "source_url": "https://github.com/Stringsaeed/kudzu",
+      "image_url": null,
+      "published_at": null,
+      "evidence": "moderate",
+      "extra": {
+        "repo": "Stringsaeed/kudzu",
+        "official_url": "https://github.com/Stringsaeed/kudzu",
+        "github_stars": null,
+        "stars_growth": null,
+        "trend_signal": "Show HN 新发布；不是大规模采用信号。",
+        "trend_url": "https://news.ycombinator.com/item?id=50829046",
+        "language": "Rust",
+        "recommendation_type": "new_discovery",
+        "last_recommended_at": null,
+        "repeat_reason": null
+      }
+    },
+    {
+      "title": "mksglu/context-mode",
+      "summary": "在本机索引工具长输出，让支持的 Agent 按需检索片段；项目列出了 Codex 等集成。",
+      "why_it_matters": "用真实构建日志对照上下文占用与信息召回，不把宣传的压缩率当成本机结果。",
+      "category": "Agent Developer Tools",
+      "tags": [
+        "Agent",
+        "上下文",
+        "Codex"
+      ],
+      "source_name": "GitHub",
+      "source_url": "https://github.com/mksglu/context-mode",
+      "image_url": null,
+      "published_at": null,
+      "evidence": "moderate",
+      "extra": {
+        "repo": "mksglu/context-mode",
+        "official_url": "https://github.com/mksglu/context-mode",
+        "github_stars": 35338,
+        "stars_growth": null,
+        "trend_signal": "GitHub Trending 日榜快照标示 175 stars today；非独立核算的滚动 24 小时数据。",
+        "trend_url": "https://github.com/trending",
+        "language": "JavaScript",
+        "recommendation_type": "new_discovery",
+        "last_recommended_at": null,
+        "repeat_reason": null
+      }
+    },
+    {
+      "title": "Lenz",
+      "summary": "拆出文档中的事实声明与引用，用公开来源或用户提供的参考材料逐项核对。",
+      "why_it_matters": "适合作为交付前的第二道复核，关键结论仍要人工看证据；不要提交未经授权的内部文档。",
+      "category": "Productivity",
+      "tags": [
+        "写作",
+        "引用",
+        "事实核查"
+      ],
+      "source_name": "项目官网",
+      "source_url": "https://lenz.io/",
+      "image_url": null,
+      "published_at": null,
+      "evidence": "moderate",
+      "extra": {
+        "repo": null,
+        "official_url": "https://lenz.io/",
+        "github_stars": null,
+        "stars_growth": null,
+        "trend_signal": "Product Hunt 12 月 9 日榜第 2。",
+        "trend_url": "https://www.producthunt.com/leaderboard/daily/2026/12/9",
+        "language": null,
+        "recommendation_type": "new_discovery",
+        "last_recommended_at": null,
+        "repeat_reason": null
+      }
+    },
+    {
+      "title": "langbot-app/LangBot",
+      "summary": "多消息平台机器人框架，支持企业微信、飞书、Telegram 等，并提供模型、知识库和插件编排。",
+      "why_it_matters": "可验证同一助手能否跨渠道复用，重点看各平台的权限和维护成本。",
+      "category": "Agent Messaging",
+      "tags": [
+        "企业微信",
+        "飞书",
+        "聊天机器人"
+      ],
+      "source_name": "GitHub",
+      "source_url": "https://github.com/langbot-app/LangBot",
+      "image_url": null,
+      "published_at": null,
+      "evidence": "moderate",
+      "extra": {
+        "repo": "langbot-app/LangBot",
+        "official_url": "https://github.com/langbot-app/LangBot",
+        "github_stars": 20541,
+        "stars_growth": null,
+        "trend_signal": "GitHub Trending 日榜快照标示 387 stars today；非独立核算的滚动 24 小时数据。",
+        "trend_url": "https://github.com/trending",
+        "language": "Python",
+        "recommendation_type": "new_discovery",
+        "last_recommended_at": null,
+        "repeat_reason": null
+      }
+    },
+    {
+      "title": "hindsightai/hindsight",
+      "summary": "将长期记忆的写入、检索和综合推理分开，提供按记忆库隔离。",
+      "why_it_matters": "适合用可回溯样本比较普通向量检索与长期记忆，并观察错误记忆的纠正。",
+      "category": "Agent Memory",
+      "tags": [
+        "记忆",
+        "Agent",
+        "检索"
+      ],
+      "source_name": "GitHub",
+      "source_url": "https://github.com/hindsightai/hindsight",
+      "image_url": null,
+      "published_at": null,
+      "evidence": "moderate",
+      "extra": {
+        "repo": "hindsightai/hindsight",
+        "official_url": "https://github.com/hindsightai/hindsight",
+        "github_stars": 68267,
+        "stars_growth": null,
+        "trend_signal": "GitHub Trending 日榜快照标示 1,563 stars today；非独立核算的滚动 24 小时数据。",
+        "trend_url": "https://github.com/trending",
+        "language": "Python",
+        "recommendation_type": "new_discovery",
+        "last_recommended_at": null,
+        "repeat_reason": null
+      }
+    },
+    {
+      "title": "swiftplot",
+      "summary": "面向大点集的浏览器图表工具，按像素列保留极值，部分图形使用 WebGL2。",
+      "why_it_matters": "适合密集时序图和本地数据可视化；性能取决于点型、设备和交互方式。",
+      "category": "Data Visualization",
+      "tags": [
+        "WebGL",
+        "可视化",
+        "时序图"
+      ],
+      "source_name": "项目官网",
+      "source_url": "https://swiftplot.dev/",
+      "image_url": null,
+      "published_at": null,
+      "evidence": "moderate",
+      "extra": {
+        "repo": null,
+        "official_url": "https://swiftplot.dev/",
+        "github_stars": null,
+        "stars_growth": null,
+        "trend_signal": "Show HN 发布讨论。",
+        "trend_url": "https://news.ycombinator.com/item?id=50821690",
+        "language": "TypeScript",
+        "recommendation_type": "new_discovery",
+        "last_recommended_at": null,
+        "repeat_reason": null
+      }
+    },
+    {
+      "title": "samyeyo/clx",
+      "summary": "将 Lua 提前编译为原生可执行文件、目标文件或静态库。作者报告 0.6.0 通过 Lua 5.5.1 官方测试套件。",
+      "why_it_matters": "可试脚本单文件分发；第三方模块兼容和性能还要针对真实脚本验证。",
+      "category": "Developer Tools",
+      "tags": [
+        "Lua",
+        "编译器",
+        "CLI"
+      ],
+      "source_name": "GitHub",
+      "source_url": "https://github.com/samyeyo/clx",
+      "image_url": null,
+      "published_at": null,
+      "evidence": "moderate",
+      "extra": {
+        "repo": "samyeyo/clx",
+        "official_url": "https://github.com/samyeyo/clx",
+        "github_stars": null,
+        "stars_growth": null,
+        "trend_signal": "新版本引发社区讨论。",
+        "trend_url": "https://news.ycombinator.com/item?id=50782864",
+        "language": null,
+        "recommendation_type": "major_update",
+        "last_recommended_at": null,
+        "repeat_reason": null
+      }
+    },
+    {
+      "title": "commonplace-technologies/kernel",
+      "summary": "面向平面、直纹和可展曲面的几何内核，可将曲面展开成切割模板。",
+      "why_it_matters": "适合做纸模或板材原型，不是通用机械 CAD。",
+      "category": "Creative Tools",
+      "tags": [
+        "几何",
+        "制图",
+        "原型"
+      ],
+      "source_name": "GitHub",
+      "source_url": "https://github.com/commonplace-technologies/kernel",
+      "image_url": null,
+      "published_at": null,
+      "evidence": "moderate",
+      "extra": {
+        "repo": "commonplace-technologies/kernel",
+        "official_url": "https://github.com/commonplace-technologies/kernel",
+        "github_stars": null,
+        "stars_growth": null,
+        "trend_signal": "Show HN 发布与浏览器演示。",
+        "trend_url": "https://news.ycombinator.com/item?id=50822260",
+        "language": null,
+        "recommendation_type": "new_discovery",
+        "last_recommended_at": null,
+        "repeat_reason": null
+      }
+    },
+    {
+      "title": "nik-idc/tabui",
+      "summary": "可嵌入网页的吉他谱渲染与编辑工具，把谱面作为交互组件而不是图片。",
+      "why_it_matters": "做乐器练习页时可以直接在页面编辑谱面。",
+      "category": "Creative Tools",
+      "tags": [
+        "音乐",
+        "前端",
+        "编辑器"
+      ],
+      "source_name": "GitHub",
+      "source_url": "https://github.com/nik-idc/tabui",
+      "image_url": null,
+      "published_at": null,
+      "evidence": "moderate",
+      "extra": {
+        "repo": "nik-idc/tabui",
+        "official_url": "https://github.com/nik-idc/tabui",
+        "github_stars": null,
+        "stars_growth": null,
+        "trend_signal": "Show HN 发布讨论。",
+        "trend_url": "https://news.ycombinator.com/item?id=50823745",
+        "language": null,
+        "recommendation_type": "new_discovery",
+        "last_recommended_at": null,
+        "repeat_reason": null
+      }
+    },
+    {
+      "title": "magnitudedev/magnitude",
+      "summary": "把模型权重分层放在 GPU、内存与 SSD，探索低显存设备上的大模型推理。",
+      "why_it_matters": "同机器和同量化下对照首字延迟、吞吐与内存峰值；能加载不代表流畅。",
+      "category": "Local AI",
+      "tags": [
+        "本地模型",
+        "推理",
+        "低显存"
+      ],
+      "source_name": "GitHub",
+      "source_url": "https://github.com/magnitudedev/magnitude",
+      "image_url": null,
+      "published_at": null,
+      "evidence": "moderate",
+      "extra": {
+        "repo": "magnitudedev/magnitude",
+        "official_url": "https://github.com/magnitudedev/magnitude",
+        "github_stars": 14600,
+        "stars_growth": null,
+        "trend_signal": "GitHub Trending 日榜快照标示 1,585 stars today；非独立核算的滚动 24 小时数据。",
+        "trend_url": "https://github.com/trending",
+        "language": "Rust",
+        "recommendation_type": "continued_trending",
+        "last_recommended_at": "2026-12-09",
+        "repeat_reason": "虽是昨日入选项目，仍在当前日榜前列，对低内存机器有明确对照价值。"
+      }
+    },
+    {
+      "title": "unslothai/unsloth",
+      "summary": "本地模型运行和训练工具，覆盖 GGUF、MLX 等后端；实际支持取决于所选模型和硬件。",
+      "why_it_matters": "先选小开源模型跑通界面再决定是否引入微调；可与纯推理工具做用途区分。",
+      "category": "Local AI",
+      "tags": [
+        "本地模型",
+        "微调",
+        "MLX"
+      ],
+      "source_name": "GitHub",
+      "source_url": "https://github.com/unslothai/unsloth",
+      "image_url": null,
+      "published_at": null,
+      "evidence": "moderate",
+      "extra": {
+        "repo": "unslothai/unsloth",
+        "official_url": "https://github.com/unslothai/unsloth",
+        "github_stars": 82814,
+        "stars_growth": null,
+        "trend_signal": "GitHub Trending 日榜快照标示 344 stars today；非独立核算的滚动 24 小时数据。",
+        "trend_url": "https://github.com/trending",
+        "language": "Python",
+        "recommendation_type": "continued_trending",
+        "last_recommended_at": "2026-12-07",
+        "repeat_reason": "仍上日榜；适合作为本地训练工作流的对照，不重复纯推理工具的定位。"
+      }
+    }
+  ]
+}
