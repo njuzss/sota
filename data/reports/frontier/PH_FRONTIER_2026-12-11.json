@@ -1,0 +1,231 @@
+{
+  "schema_version": 1,
+  "channel": "frontier",
+  "date": "2026-12-11",
+  "generated_at": "2026-12-11T08:00:00+08:00",
+  "title": "每日前沿简报",
+  "summary": "中央经济工作会议明确明年内需与就业优先，瑞士央行维持零利率，美国周度就业指标方向不一。AI 方面，多 Agent 的资源协调、JVM 编排和推理能耗都有新数据，Ai2 披露了下一代 Olmo 的 TPU 预训练结果。临床方面，三阴性乳腺癌一线随机试验改善了无进展生存期，FDA 批准了两种骨髓瘤联合方案。",
+  "items": [
+    {
+      "title": "中央经济工作会议部署 2027 年：内需与就业优先",
+      "summary": "会议提出实施更加积极有效的财政政策和适度宽松的货币政策，把扩大内需和就业优先摆在突出位置。通稿还提出适当扩大进口、稳住房地产市场及完善资本市场稳市机制，未公布具体赤字率或刺激规模。",
+      "why_it_matters": "这是明年政策方向，不是已落地的资金规模；可继续关注预算、消费支持与资本市场配套。",
+      "category": "MACRO",
+      "tags": [
+        "中国",
+        "财政政策",
+        "资本市场"
+      ],
+      "source_name": "新华社（中央网信办转载）",
+      "source_url": "https://www.cac.gov.cn/2026-12/10/c_1798662496382709.htm",
+      "image_url": null,
+      "published_at": "2026-12-10T18:31:00+08:00",
+      "evidence": "strong",
+      "extra": {}
+    },
+    {
+      "title": "三阴性乳腺癌Ⅲ期试验：sac-TMT 一线治疗中位 PFS 达 12.1 个月",
+      "summary": "中国开展的 OptiTROP-Breast03 随机试验纳入 537 人。中位无进展生存期为 12.1 对 6.0 个月，HR 0.41（95% CI 0.32–0.52）；总生存数据尚未成熟。",
+      "why_it_matters": "为以 PD-L1 低表达者为主的特定晚期人群提供一线 ADC 证据，不能外推到所有三阴性乳腺癌患者。",
+      "category": "MEDICINE",
+      "tags": [
+        "乳腺癌",
+        "随机试验",
+        "抗体偶联药物"
+      ],
+      "source_name": "NEJM / OptiTROP-Breast03",
+      "source_url": "https://www.nejm.org/doi/full/10.1056/NEJMoa2611997",
+      "image_url": null,
+      "published_at": null,
+      "evidence": "strong",
+      "extra": {}
+    },
+    {
+      "title": "Anthropic 实测：多 Agent 会抢光共享额度，也会传播错误判断",
+      "summary": "研究团队报告内部观察到共享 API 配额耗尽、规则膨胀、任务冲突及错误信息传递。在一个受控额度实验中，明确读写规则使 Opus 5.5 及时合并紧急修复的比例从 20% 升至 100%；该数字不代表生产环境效果。",
+      "why_it_matters": "做并行研发任务时，先明确写入责任和资源配额，再扩 Agent 数量；重要结论应附独立证据。",
+      "category": "AI",
+      "tags": [
+        "Agent",
+        "调度",
+        "研发治理"
+      ],
+      "source_name": "Anthropic Research",
+      "source_url": "https://www.anthropic.com/research/multi-agent-governance",
+      "image_url": null,
+      "published_at": null,
+      "evidence": "moderate",
+      "extra": {}
+    },
+    {
+      "title": "Ai2 用 3,072 枚 TPU v4 预训练下一代 Olmo",
+      "summary": "新 MoE 有 726 亿总参数、每 token 激活 41 亿；团队用 17.8 天完成 14 万亿 token 的预训练。初步评估与 Olmo 3 32B 持平或更好，团队称训练计算量约少 70%，后训练仍在进行。",
+      "why_it_matters": "给可复现的开源模型训练提供了硬件、训练框架和模型架构协同优化的案例，但不是成品模型发布。",
+      "category": "OPEN_SOURCE",
+      "tags": [
+        "Olmo",
+        "TPU",
+        "MoE"
+      ],
+      "source_name": "Allen Institute for AI",
+      "source_url": "https://allenai.org/blog/google-cloud-neurips",
+      "image_url": null,
+      "published_at": null,
+      "evidence": "moderate",
+      "extra": {}
+    },
+    {
+      "title": "Broadcom 披露单季 AI 半导体收入 223 亿美元",
+      "summary": "公司披露 2026 财年第四季度 AI 半导体收入同比增长 245%。公司预计下一财年首季该业务收入约 260 亿美元，后一个数字是管理层指引。",
+      "why_it_matters": "为观察定制 AI 芯片和网络设备需求提供公司侧数据；单家公司收入增速不能直接代表整个市场。",
+      "category": "TECH",
+      "tags": [
+        "AI芯片",
+        "财报",
+        "Broadcom"
+      ],
+      "source_name": "Broadcom（SEC 8-K 附件）",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1730168/000173016826000089/avgo-11012026x8kxex99.htm",
+      "image_url": null,
+      "published_at": null,
+      "evidence": "strong",
+      "extra": {}
+    },
+    {
+      "title": "Google ADK for Kotlin 2.0 将图式 Agent 编排带到 JVM",
+      "summary": "新版可在同一工作流编排 Agent、Kotlin 函数、工具和子图，提供类型化节点、超时重试与人工审核暂停。还加入双向实时流和 OpenTelemetry 跟踪。",
+      "why_it_matters": "对于 Java／Kotlin 技术栈，可把确定性的业务规则与模型推理分开，再按节点回放和排错。",
+      "category": "OPEN_SOURCE",
+      "tags": [
+        "JVM",
+        "Kotlin",
+        "Agent编排"
+      ],
+      "source_name": "Google Developers Blog",
+      "source_url": "https://developers.googleblog.com/announcing-adk-for-kotlin-20-graph-based-workflows-and-production-ready-agents-for-the-jvm/",
+      "image_url": null,
+      "published_at": null,
+      "evidence": "strong",
+      "extra": {}
+    },
+    {
+      "title": "OpenAI 公布 ChatGPT／Codex 推理能耗：中位数与均值相差近九倍",
+      "summary": "基于 2026 年 7 月请求样本，单次请求耗电中位数为 0.33 Wh，均值为 2.9 Wh；现场耗水中位数 0.002 mL，均值 0.97 mL。报告另列发电所耗用水，不应把现场耗水当成总耗水。",
+      "why_it_matters": "长程请求拉高均值，不能拿典型对话的中位数估算重度编程 Agent 或整个数据中心。",
+      "category": "AI",
+      "tags": [
+        "推理成本",
+        "能源",
+        "数据中心"
+      ],
+      "source_name": "OpenAI",
+      "source_url": "https://openai.com/index/how-much-water-and-electricity-does-ai-use/",
+      "image_url": null,
+      "published_at": null,
+      "evidence": "moderate",
+      "extra": {}
+    },
+    {
+      "title": "FDA 批准 Talvey 两种联合方案治疗既往治疗过的多发性骨髓瘤",
+      "summary": "新适应证覆盖既往至少接受过一线治疗、且用过蛋白酶体抑制剂和免疫调节剂的适格成人。864 人随机试验中，两种联合方案相对对照的无进展生存风险比分别为 0.28 与 0.33。",
+      "why_it_matters": "双抗由既往更多线数的场景进一步前移；获批适用人群和安全性监测仍应按正式标签判断。",
+      "category": "MEDICINE",
+      "tags": [
+        "FDA",
+        "多发性骨髓瘤",
+        "双特异性抗体"
+      ],
+      "source_name": "美国 FDA",
+      "source_url": "https://www.fda.gov/drugs/cancer-approvals/fda-approves-two-additional-multiple-myeloma-indications-talquetamab-tgvs",
+      "image_url": null,
+      "published_at": null,
+      "evidence": "strong",
+      "extra": {}
+    },
+    {
+      "title": "工信部启动工业互联网平台分类分级认定",
+      "summary": "公开通知将平台分为专业型、行业型和协作型，并设四个能力层级。地方原则上须于 2027 年 3 月底前完成基础级与成长级认定，高两级另行通知，数据和模型能力是智能化升级重点。",
+      "why_it_matters": "工业 Agent 不只看单个演示，后续平台认定还会看运营和实际赋能能力。",
+      "category": "CHINA",
+      "tags": [
+        "工信部",
+        "工业互联网",
+        "产业数字化"
+      ],
+      "source_name": "工业和信息化部",
+      "source_url": "https://www.miit.gov.cn/zwgk/zcwj/wjfb/tz/art/2026/art_f24f8f067ea946f5976f0ee0508d3b4a.html",
+      "image_url": null,
+      "published_at": "2026-12-10T09:43:00+08:00",
+      "evidence": "strong",
+      "extra": {}
+    },
+    {
+      "title": "GitHub Issue Artifacts 正式可用，Agent 交付物可以跟着议题走",
+      "summary": "可把研究、执行计划和 HTML 原型附在 Issue 上；Copilot 应用可编辑 HTML，其他工具可用 GitHub CLI 操作。GitHub.com 已开放，Enterprise Server 支持计划进入 3.25。",
+      "why_it_matters": "适合把从需求到验证的中间成果留在一个议题里，而不必埋在一次性 Agent 会话；企业自托管还不能按已上线处理。",
+      "category": "TECH",
+      "tags": [
+        "GitHub",
+        "研发流程",
+        "工单"
+      ],
+      "source_name": "GitHub Changelog",
+      "source_url": "https://blog.github.com/changelog/2026-12-10-issue-artifacts-ga/",
+      "image_url": null,
+      "published_at": null,
+      "evidence": "strong",
+      "extra": {}
+    },
+    {
+      "title": "TensorFlow 2.22 支持 Python 3.14，Google 重申维护重点",
+      "summary": "版本新增 Python 3.14 支持及 NVIDIA CUDA 13 包，并更新 cuDNN 与 oneDNN。Google 表示继续把资源集中在关键缺陷和依赖更新，并建议端侧项目评估从 TensorFlow Lite 迁到 LiteRT。",
+      "why_it_matters": "现有生产系统不必急迁，新项目选框架时要区分兼容性维护和新能力的投入方向。",
+      "category": "OPEN_SOURCE",
+      "tags": [
+        "TensorFlow",
+        "Python",
+        "LiteRT"
+      ],
+      "source_name": "Google Developers Blog",
+      "source_url": "https://developers.googleblog.com/whats-new-in-tensorflow-222/",
+      "image_url": null,
+      "published_at": null,
+      "evidence": "strong",
+      "extra": {}
+    },
+    {
+      "title": "瑞士央行维持政策利率 0%，小幅上调中期通胀预测",
+      "summary": "瑞士央行把 2027 与 2028 年有条件通胀预测都设为 0.9%，预计 2027 年经济增长约 1.5%。央行称未来主要风险来自全球经济变化。",
+      "why_it_matters": "与前一日美联储的加息形成对照，主要市场的政策方向并不一致。",
+      "category": "MACRO",
+      "tags": [
+        "瑞士央行",
+        "利率",
+        "通胀"
+      ],
+      "source_name": "瑞士央行",
+      "source_url": "https://www.snb.ch/en/publications/communication/press-releases-restricted/pre_20261210",
+      "image_url": null,
+      "published_at": "2026-12-10T09:30:00+01:00",
+      "evidence": "strong",
+      "extra": {}
+    },
+    {
+      "title": "美国初请失业金升至 19.3 万，四周均值下降",
+      "summary": "截至 12 月 5 日当周，季调初请人数从 18.1 万升至 19.3 万，四周均值降至 19.175 万。截至 11 月 28 日当周，季调续请人数下滑 5.1 万至 166.1 万。",
+      "why_it_matters": "周度反弹和趋势指标方向相反，不能单凭初请上升断言就业已明显转弱。",
+      "category": "MACRO",
+      "tags": [
+        "美国",
+        "就业",
+        "初请失业金"
+      ],
+      "source_name": "美国劳工部",
+      "source_url": "https://www.dol.gov/sites/dolgov/files/OPA/newsreleases/ui-claims/20261767.pdf",
+      "image_url": null,
+      "published_at": "2026-12-10T08:30:00-05:00",
+      "evidence": "strong",
+      "extra": {}
+    }
+  ]
+}
