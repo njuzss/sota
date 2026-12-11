@@ -1,0 +1,323 @@
+{
+  "schema_version": 1,
+  "channel": "trending",
+  "date": "2026-12-11",
+  "generated_at": "2026-12-11T08:05:36+08:00",
+  "title": "Daily Trending Projects",
+  "summary": "今天值得试的三个项目分别解决：多个编码 Agent 怎么集中看、仓库指令是不是真的生效，以及 AI 粗剪后怎么把工程交回给人。另有 GitLab 流水线模拟、浏览器端人像抠图和双照片浮雕工具，适合从小样例开始验证。",
+  "top_picks": [
+    "KettuAI/Kettu",
+    "moelsaka01/rulecheck",
+    "usehoplite/cine3"
+  ],
+  "items": [
+    {
+      "title": "KettuAI/Kettu",
+      "summary": "把 Codex、Claude Code、OpenCode 和 Pi 放在同一个桌面工作台并排运行。0.1.62 增加额度耗尽提示卡、Codex Enterprise 用量显示，以及工作流全局限制。",
+      "why_it_matters": "适合一台 Mac 同时盯几条任务；它不改变底层模型的额度。先试本机面板，再决定是否需要远程访问。",
+      "category": "Desktop",
+      "tags": [
+        "macOS",
+        "Codex",
+        "多 Agent"
+      ],
+      "source_name": "GitHub",
+      "source_url": "https://github.com/KettuAI/Kettu",
+      "image_url": null,
+      "published_at": null,
+      "evidence": "moderate",
+      "extra": {
+        "repo": "KettuAI/Kettu",
+        "official_url": "https://github.com/KettuAI/Kettu",
+        "github_stars": 691,
+        "stars_growth": null,
+        "trend_signal": "官方 12 月 10 日发布 0.1.62，变更直接涉及会话与额度管理。",
+        "trend_url": "https://github.com/KettuAI/Kettu/releases/tag/v0.1.62",
+        "language": "TypeScript",
+        "recommendation_type": "major_update",
+        "last_recommended_at": null,
+        "repeat_reason": null
+      }
+    },
+    {
+      "title": "moelsaka01/rulecheck",
+      "summary": "把仓库指令转成可明确验证的检查项，在沙箱副本中对比 Claude Code 有无规则文件时的行为。先由人批准测试项，再给出逐条结果。",
+      "why_it_matters": "如果在做团队研发治理，它能回答 AGENTS.md 写了却没生效的问题。当前流程指定 Claude Code CLI 版本，不能直接当作 CodeBuddy 测试器。",
+      "category": "Developer Tools",
+      "tags": [
+        "Claude Code",
+        "AGENTS.md",
+        "研发治理"
+      ],
+      "source_name": "GitHub",
+      "source_url": "https://github.com/moelsaka01/rulecheck",
+      "image_url": null,
+      "published_at": null,
+      "evidence": "moderate",
+      "extra": {
+        "repo": "moelsaka01/rulecheck",
+        "official_url": "https://github.com/moelsaka01/rulecheck",
+        "github_stars": null,
+        "stars_growth": null,
+        "trend_signal": "Show HN 新发布；是早期试用信号，不是成熟采用度。",
+        "trend_url": "https://news.ycombinator.com/item?id=50842441",
+        "language": "Python",
+        "recommendation_type": "new_discovery",
+        "last_recommended_at": null,
+        "repeat_reason": null
+      }
+    },
+    {
+      "title": "usehoplite/cine3",
+      "summary": "面向 Agent 的视频后期工作区，把 Wave、Blender、OpenTimelineIO 和音频处理放进一个项目。最终成片与可编辑工程分别保留。",
+      "why_it_matters": "对想让 Codex 先粗剪短片、之后自己接手的人，比只输出 MP4 的流程更值得试。当前入门说明针对 Apple Silicon Mac，先用非敏感素材测试。",
+      "category": "Creative",
+      "tags": [
+        "视频剪辑",
+        "Blender",
+        "macOS"
+      ],
+      "source_name": "GitHub",
+      "source_url": "https://github.com/usehoplite/cine3",
+      "image_url": null,
+      "published_at": null,
+      "evidence": "moderate",
+      "extra": {
+        "repo": "usehoplite/cine3",
+        "official_url": "https://github.com/usehoplite/cine3",
+        "github_stars": 77,
+        "stars_growth": null,
+        "trend_signal": "Show HN 首发信号；官方仓库提供可重开项目的流程。",
+        "trend_url": "https://news.ycombinator.com/item?id=50846072",
+        "language": null,
+        "recommendation_type": "new_discovery",
+        "last_recommended_at": null,
+        "repeat_reason": null
+      }
+    },
+    {
+      "title": "t2bhuyen/gitlab-ci-sim",
+      "summary": "按 GitLab 17.7.7 语义模拟流水线生成和 job 状态，可传分支、标签、改动路径以及 MR 或定时事件。它不执行 job 脚本。",
+      "why_it_matters": "改复杂 rules 前先看哪些 job 会消失，适合本地验证夜间任务的触发条件；不能取代真实 runner 验证。",
+      "category": "Developer Tools",
+      "tags": [
+        "GitLab",
+        "CI",
+        "离线测试"
+      ],
+      "source_name": "GitHub",
+      "source_url": "https://github.com/t2bhuyen/gitlab-ci-sim",
+      "image_url": null,
+      "published_at": null,
+      "evidence": "moderate",
+      "extra": {
+        "repo": "t2bhuyen/gitlab-ci-sim",
+        "official_url": "https://github.com/t2bhuyen/gitlab-ci-sim",
+        "github_stars": 0,
+        "stars_growth": null,
+        "trend_signal": "Show HN 新发布，文档已有多种触发场景示例。",
+        "trend_url": "https://news.ycombinator.com/item?id=50843203",
+        "language": null,
+        "recommendation_type": "new_discovery",
+        "last_recommended_at": null,
+        "repeat_reason": null
+      }
+    },
+    {
+      "title": "discipulab/LiteMatte",
+      "summary": "用于视频通话人像分割和背景替换的浏览器端库。TensorFlow.js 通过 WASM 推理，WebGL 合成，同时提供 Python API。",
+      "why_it_matters": "想给内部 Web 工具做本地背景替换，可以先跑官方 demo 看边缘抖动和性能；可自托管不等于所有机器的摄像头帧率都够。",
+      "category": "Web Development",
+      "tags": [
+        "视频",
+        "WASM",
+        "WebGL"
+      ],
+      "source_name": "GitHub",
+      "source_url": "https://github.com/discipulab/LiteMatte",
+      "image_url": null,
+      "published_at": null,
+      "evidence": "moderate",
+      "extra": {
+        "repo": "discipulab/LiteMatte",
+        "official_url": "https://github.com/discipulab/LiteMatte",
+        "github_stars": 13,
+        "stars_growth": null,
+        "trend_signal": "Show HN 新展示，已有浏览器样例和 npm 包。",
+        "trend_url": "https://news.ycombinator.com/item?id=50835777",
+        "language": null,
+        "recommendation_type": "new_discovery",
+        "last_recommended_at": null,
+        "repeat_reason": null
+      }
+    },
+    {
+      "title": "Pistograph",
+      "summary": "把两张照片合成为随观察角度切换的浮雕模型，网页提供倾斜预览，可导出多材料 3MF 或分离的 STL。",
+      "why_it_matters": "不只是做数字效果，能把两张家庭照片变成实体摆件。先看两个角度的预览，判断明暗丰富的照片能否辨清。",
+      "category": "Creative",
+      "tags": [
+        "3D 打印",
+        "照片",
+        "网页工具"
+      ],
+      "source_name": "项目官网",
+      "source_url": "https://pistograph.com/",
+      "image_url": null,
+      "published_at": null,
+      "evidence": "moderate",
+      "extra": {
+        "repo": null,
+        "official_url": "https://pistograph.com/",
+        "github_stars": null,
+        "stars_growth": null,
+        "trend_signal": "进入 Show HN，有已开始的社区讨论。",
+        "trend_url": "https://news.ycombinator.com/item?id=50843268",
+        "language": null,
+        "recommendation_type": "new_discovery",
+        "last_recommended_at": null,
+        "repeat_reason": null
+      }
+    },
+    {
+      "title": "lklynet/aurral",
+      "summary": "可自托管的音乐库和播放器，支持多种播放列表导入、歌词同步与 Subsonic 客户端。提供 Docker 入口以及桌面 nightly。",
+      "why_it_matters": "本地音乐库、网页和移动端播放可用同一套服务。桌面构建还不是稳定版，已有 Navidrome 的人可先评估播放列表互通。",
+      "category": "Media",
+      "tags": [
+        "音乐",
+        "自托管",
+        "桌面"
+      ],
+      "source_name": "GitHub",
+      "source_url": "https://github.com/lklynet/aurral",
+      "image_url": null,
+      "published_at": null,
+      "evidence": "moderate",
+      "extra": {
+        "repo": "lklynet/aurral",
+        "official_url": "https://github.com/lklynet/aurral",
+        "github_stars": null,
+        "stars_growth": null,
+        "trend_signal": "新一轮 Show HN 展示，重点是桌面和家庭服务器两种形态。",
+        "trend_url": "https://news.ycombinator.com/item?id=50844873",
+        "language": null,
+        "recommendation_type": "new_discovery",
+        "last_recommended_at": null,
+        "repeat_reason": null
+      }
+    },
+    {
+      "title": "VHS Effect",
+      "summary": "用模拟磁带和录像机链路的方式生成复古视频效果，颜色串扰、画面横向波动与声音抖动会随同一套参数变化。iPhone 版已可用，macOS 版仍待发布。",
+      "why_it_matters": "做家庭片的复古插段时，可以对照同一段素材的不同磁带设定；不是现在就能用的 Mac 剪辑工具。",
+      "category": "Creative",
+      "tags": [
+        "iPhone",
+        "VHS",
+        "视频"
+      ],
+      "source_name": "项目官网",
+      "source_url": "https://www.apposite.ai/vhs/",
+      "image_url": null,
+      "published_at": null,
+      "evidence": "moderate",
+      "extra": {
+        "repo": null,
+        "official_url": "https://www.apposite.ai/vhs/",
+        "github_stars": null,
+        "stars_growth": null,
+        "trend_signal": "Show HN 亮相，开发者页面提供原片与结果对比。",
+        "trend_url": "https://news.ycombinator.com/item?id=50842679",
+        "language": null,
+        "recommendation_type": "new_discovery",
+        "last_recommended_at": null,
+        "repeat_reason": null
+      }
+    },
+    {
+      "title": "zed-industries/gpui",
+      "summary": "Zed 团队的 Rust GPU 加速界面框架，支持 macOS、Windows、Linux 以及 WebAssembly；项目仍在 1.0 前，API 可能有破坏性改动。",
+      "why_it_matters": "若想自己做一个克制的双栏 diff 客户端，可拿它和 SwiftUI／Tauri 对照，但它是框架，不是可以直接装的 diff 工具。",
+      "category": "Developer Tools",
+      "tags": [
+        "Rust",
+        "GPU",
+        "跨平台 UI"
+      ],
+      "source_name": "GitHub",
+      "source_url": "https://github.com/zed-industries/gpui",
+      "image_url": null,
+      "published_at": null,
+      "evidence": "moderate",
+      "extra": {
+        "repo": "zed-industries/gpui",
+        "official_url": "https://github.com/zed-industries/gpui",
+        "github_stars": 4509,
+        "stars_growth": null,
+        "trend_signal": "进入 GitHub Trending 日榜，有明显上榜信号；未独立统计滚动 24 小时增长。",
+        "trend_url": "https://github.com/trending",
+        "language": "Rust",
+        "recommendation_type": "new_discovery",
+        "last_recommended_at": null,
+        "repeat_reason": null
+      }
+    },
+    {
+      "title": "MiniMax-AI/minimax-code",
+      "summary": "开源编码执行框架，提供 TUI、无头 CLI、结构化输出与 ACP；文档列出可接自托管的 OpenAI 或 Anthropic 兼容端点。Bunny 多工作流协调还是预览。",
+      "why_it_matters": "已有内网模型接口的话，可用它对照现行夜间批任务的 JSON 输出、失败重试与网络依赖；客户端安装成功不能当成断网验证。",
+      "category": "AI Agent",
+      "tags": [
+        "CLI",
+        "内网模型",
+        "批处理"
+      ],
+      "source_name": "GitHub",
+      "source_url": "https://github.com/MiniMax-AI/minimax-code",
+      "image_url": null,
+      "published_at": null,
+      "evidence": "moderate",
+      "extra": {
+        "repo": "MiniMax-AI/minimax-code",
+        "official_url": "https://github.com/MiniMax-AI/minimax-code",
+        "github_stars": 2981,
+        "stars_growth": null,
+        "trend_signal": "进入 GitHub Trending 日榜，官方仓库同时给出实现和执行框架评测报告。",
+        "trend_url": "https://github.com/trending",
+        "language": "TypeScript",
+        "recommendation_type": "new_discovery",
+        "last_recommended_at": null,
+        "repeat_reason": null
+      }
+    },
+    {
+      "title": "NousResearch/hermes-agent",
+      "summary": "1.0 更新继续把桌面与 Web 界面移到统一网关上，增加跨机器群组协作和网关连接管理；所需网络权限取决于启用的服务。",
+      "why_it_matters": "适合长期运行的个人 Agent；如果只想替代一个无头编码命令，它比 CLI 更重。新版本改动多，迁移老配置前先在单独实例试。",
+      "category": "AI Agent",
+      "tags": [
+        "Agent 网关",
+        "自托管",
+        "自动化"
+      ],
+      "source_name": "GitHub",
+      "source_url": "https://github.com/NousResearch/hermes-agent",
+      "image_url": null,
+      "published_at": null,
+      "evidence": "moderate",
+      "extra": {
+        "repo": "NousResearch/hermes-agent",
+        "official_url": "https://github.com/NousResearch/hermes-agent",
+        "github_stars": 270205,
+        "stars_growth": null,
+        "trend_signal": "12 月 8 日发布 1.0，在当前 GitHub Trending 快照仍上榜。",
+        "trend_url": "https://github.com/NousResearch/hermes-agent/releases/tag/v1.0.0",
+        "language": "Python",
+        "recommendation_type": "major_update",
+        "last_recommended_at": null,
+        "repeat_reason": null
+      }
+    }
+  ]
+}
