@@ -1,0 +1,246 @@
+{
+  "schema_version": 1,
+  "channel": "frontier",
+  "date": "2026-12-12",
+  "generated_at": "2026-12-12T00:01:20.763Z",
+  "title": "每日前沿简报",
+  "summary": "GPT‑6.3 Astra 把长程任务和音视频理解推到前台，Anthropic 则选择延后一次大型训练以加强防护。临床方面，取栓辅助冷盐水在一项随机试验中改善了 90 天功能结局；经济上，美国总体 CPI 环比回落但核心仍涨，中国全年粮食增产主要由单产和玉米带动。",
+  "items": [
+    {
+      "title": "OpenAI 发布 GPT‑6.3 Astra，强化长程任务和音视频理解",
+      "summary": "OpenAI 在 ChatGPT Work 和 Codex 推出 GPT‑6.3 Astra，模型能联合理解画面运动和声音，并为长任务提供 Persistent 模式。官方表中最高档 Terminal-Bench 4.1 为 67.3%，代码迁移基准为 89.6%；这些是带运行环境与预算的评测，不等于真实仓库的成功率。",
+      "why_it_matters": "对长代码任务和视频分析值得做一轮实测；原生理解音视频不等于生成视频。",
+      "category": "AI",
+      "tags": [
+        "OpenAI",
+        "Codex",
+        "长程 Agent",
+        "音视频"
+      ],
+      "source_name": "OpenAI",
+      "source_url": "https://openai.com/index/introducing-gpt-6-3-astra/",
+      "image_url": null,
+      "published_at": null,
+      "evidence": "moderate",
+      "extra": {
+        "date": "2026-12-11",
+        "related": [
+          "https://developers.openai.com/api/docs/guides/persistent-reasoning"
+        ]
+      }
+    },
+    {
+      "title": "Anthropic 将下一次大型预训练至少推迟六周",
+      "summary": "Anthropic 自评称，内部模型跨过其自主 AI 研发进展门槛，但不代表能完全自动化研发。报告把相关灾难性风险由此前的低调整为不确定，为加强模型权重保护和对齐推迟下一轮大型预训练，并试行新前沿模型在完成训练后的 14 天内不用于能力提升研究。",
+      "why_it_matters": "这是把内部能力评估与真实发布、训练决策挂钩的具体案例；不是行业风险已经得到独立定量验证。",
+      "category": "AI",
+      "tags": [
+        "Anthropic",
+        "安全治理",
+        "模型权重",
+        "AI 研发"
+      ],
+      "source_name": "Anthropic 风险报告",
+      "source_url": "https://assets.claude.com/5138206ba4bff1f425c849a6198b806a4d962ad5.pdf#page=3",
+      "image_url": null,
+      "published_at": null,
+      "evidence": "moderate",
+      "extra": {
+        "notes": "政策行动由公司披露；能力与风险判断是内部评估。"
+      }
+    },
+    {
+      "title": "脑卒中取栓加用局部冷盐水，随机试验见功能独立率上升",
+      "summary": "JAMA 发表的 CHILL-ART 纳入 262 名急性大血管闭塞患者。取栓期间用动脉内冷盐水组的 90 天功能独立率为 54.7%，室温盐水组为 39.8%；死亡和症状性颅内出血的估计区间较宽，不能据此断言安全性等同。",
+      "why_it_matters": "结果以患者能否独立生活为终点，比只看影像更有意义；需要跨地区复现后才能判断临床适用范围。",
+      "category": "MEDICINE",
+      "tags": [
+        "缺血性卒中",
+        "血管内取栓",
+        "随机试验"
+      ],
+      "source_name": "JAMA · CHILL-ART",
+      "source_url": "https://jamanetwork.com/journals/jama/fullarticle/2858158",
+      "image_url": null,
+      "published_at": null,
+      "evidence": "moderate",
+      "extra": {
+        "date": "2026-12-11"
+      }
+    },
+    {
+      "title": "Google 分拆实时与长音频转写，批处理最长八小时",
+      "summary": "Gemini Transcribe Live 1 面向实时语音流、噪声电话及语音代理；Gemini Transcribe 1 面向录音批处理，提供字级时间戳，短于 15 分钟的录音可区分最多 8 位说话人。两款均支持最多 1,000 个定制术语，已通过 Gemini API 和 AI Studio 开放。",
+      "why_it_matters": "评估会议、电话和专业名词时，可以把错字率、说话人错配和首段延迟分开测，而非只看一个准确率。",
+      "category": "AI",
+      "tags": [
+        "Gemini",
+        "语音识别",
+        "转写",
+        "音频"
+      ],
+      "source_name": "Google",
+      "source_url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/",
+      "image_url": null,
+      "published_at": null,
+      "evidence": "moderate",
+      "extra": {
+        "date": "2026-12-10"
+      }
+    },
+    {
+      "title": "美国 11 月 CPI 环比降 0.1%，核心 CPI 仍升 0.2%",
+      "summary": "美国劳工统计局公布，11 月总体 CPI 同比上涨 3.7%，核心同比上涨 2.9%。能源指数月度回落是总体环比下降的重要原因，核心价格继续上行。",
+      "why_it_matters": "总体环比回落不能直接读作广泛通胀缓和，判断利率路径仍应关注核心和服务价格。",
+      "category": "MACRO",
+      "tags": [
+        "美国",
+        "CPI",
+        "通胀",
+        "利率"
+      ],
+      "source_name": "美国劳工统计局",
+      "source_url": "https://www.bls.gov/news.release/archives/cpi_12102026.htm",
+      "image_url": null,
+      "published_at": "2026-12-10T08:30:00-05:00",
+      "evidence": "strong",
+      "extra": {}
+    },
+    {
+      "title": "中国 2026 年粮食总产量约 7.22 亿吨，同比增长 1.0%",
+      "summary": "国家统计局公告显示，粮食播种面积增长 0.2%，单位面积产量增长 0.9%。配套解读指出，玉米产量增 2.9%，是全年增产的主要因素。",
+      "why_it_matters": "单产和品种结构解释了总量变化，比单独看播种面积更有用。",
+      "category": "CHINA",
+      "tags": [
+        "国家统计局",
+        "粮食",
+        "玉米",
+        "农业"
+      ],
+      "source_name": "国家统计局",
+      "source_url": "https://www.stats.gov.cn/sj/zxfb/202612/t20261211_1966059.html",
+      "image_url": null,
+      "published_at": null,
+      "evidence": "strong",
+      "extra": {
+        "date": "2026-12-11",
+        "related": [
+          "https://www.stats.gov.cn/sj/zxfbhjd/202612/t20261211_1966058.html"
+        ]
+      }
+    },
+    {
+      "title": "高分七号 02 星成功入轨，计划与在轨卫星组网",
+      "summary": "国家航天局称，高分七号 02 星于 12 月 11 日顺利进入预定轨道，后续计划与在轨高分七号卫星组成双星观测系统。官方预期提高 1:10,000 立体测图生产和更大比例尺基础地理信息更新能力。",
+      "why_it_matters": "双星提高更新能力的实际幅度要看在轨校验及运行结果；后续重点可看自然资源、城建和应急等民用产品交付。",
+      "category": "CHINA",
+      "tags": [
+        "遥感",
+        "测绘",
+        "地理信息"
+      ],
+      "source_name": "国家航天局",
+      "source_url": "https://www.cnsa.gov.cn/n6758823/n6758838/c10822660/content.html",
+      "image_url": null,
+      "published_at": null,
+      "evidence": "strong",
+      "extra": {
+        "date": "2026-12-11"
+      }
+    },
+    {
+      "title": "选择性移除水，膜反应器提高 CO₂ 制甲醇的时空产率",
+      "summary": "Nature Communications 论文报告，聚合物膜反应器在反应过程中移除水，在其设置下甲醇时空产率最高达 219 克／千克催化剂／小时，传统固定床对照为 126。结果来自论文装置和工况，不能外推为工业能耗或成本结论。",
+      "why_it_matters": "把反应和分离放在同一装置内值得跟踪，下一步看膜长期稳定性、氢源以及系统能耗。",
+      "category": "TECH",
+      "tags": [
+        "甲醇",
+        "膜反应器",
+        "二氧化碳利用"
+      ],
+      "source_name": "Nature Communications",
+      "source_url": "https://www.nature.com/articles/s41467-026-80449-0",
+      "image_url": null,
+      "published_at": null,
+      "evidence": "moderate",
+      "extra": {
+        "date": "2026-12-11"
+      }
+    },
+    {
+      "title": "OpenHands 1.53.0 支持编辑和删除自定义触发源",
+      "summary": "OpenHands 正式版本将自定义事件源的编辑、删除加进 Automate。统一 Agent 界面仍受分批开关控制，更新客户端不代表所有账户自动开启。",
+      "why_it_matters": "让基于事件的开发自动化更好维护；对自建部署，升级时应确认触发源与任务的绑定没有被误改。",
+      "category": "OPEN_SOURCE",
+      "tags": [
+        "OpenHands",
+        "开发 Agent",
+        "自动化"
+      ],
+      "source_name": "OpenHands GitHub Releases",
+      "source_url": "https://github.com/OpenHands/OpenHands/releases/tag/v1.53.0",
+      "image_url": null,
+      "published_at": null,
+      "evidence": "strong",
+      "extra": {
+        "date": "2026-12-11"
+      }
+    },
+    {
+      "title": "预印本：把科学工作流知识打包，交给通用编码 Agent",
+      "summary": "研究者从四个已有科学多 Agent 系统提取可移植任务知识包，涵盖原子模拟和同步辐射实验平台操作。论文称，将这些包直接交给单一编码 Agent 后，不用原编排也可复现对应实验；从零提取知识的人工投入另在一个案例中比较。",
+      "why_it_matters": "适合借鉴到团队 Skill 设计：把领域规则、工具和可核验结果分开留档，再验证换 Agent 后能否复现。",
+      "category": "AI",
+      "tags": [
+        "Agent Skills",
+        "科研工作流",
+        "复现",
+        "预印本"
+      ],
+      "source_name": "arXiv · 研究作者",
+      "source_url": "https://arxiv.org/abs/2612.15769",
+      "image_url": null,
+      "published_at": null,
+      "evidence": "weak",
+      "extra": {
+        "notes": "预印本，小样本任务，非通用替代结论。"
+      }
+    },
+    {
+      "title": "OpenSauce 用可读技能迁移机器人任务，而非为每个平台重训",
+      "summary": "预印本将任务技能和平台接口拆开，在八个模拟平台和两种真实机器人上评估迁移。作者报告，与从头实现相比，技能可减少适配时间，并在其真机到真机案例中提高平均成功率；真实机器与任务范围仍有限。",
+      "why_it_matters": "这是比重训更容易审查和迭代的跨设备方案，但不是任意硬件或任务都能即插即用。",
+      "category": "OPEN_SOURCE",
+      "tags": [
+        "机器人",
+        "可迁移技能",
+        "OpenSauce",
+        "预印本"
+      ],
+      "source_name": "arXiv · 研究作者",
+      "source_url": "https://arxiv.org/abs/2612.17072",
+      "image_url": null,
+      "published_at": null,
+      "evidence": "weak",
+      "extra": {}
+    },
+    {
+      "title": "预印本：循环 Transformer 可直接交换内部状态",
+      "summary": "作者利用循环 Transformer 的重复计算接口，在同类模型实例间传递内部表示，不必先把信息写成自然语言。作者报告其在部分实验中接近全文本通信准确率，并在一些推理设置下减少生成的 token。",
+      "why_it_matters": "这为同构多 Agent 的通信带宽提供新思路，尚不能外推到现有异构模型或托管 API。",
+      "category": "AI",
+      "tags": [
+        "Transformer",
+        "多 Agent",
+        "隐状态",
+        "预印本"
+      ],
+      "source_name": "arXiv · 研究作者",
+      "source_url": "https://arxiv.org/abs/2612.16395",
+      "image_url": null,
+      "published_at": null,
+      "evidence": "weak",
+      "extra": {}
+    }
+  ]
+}
