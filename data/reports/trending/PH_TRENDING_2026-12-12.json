@@ -1,0 +1,308 @@
+{
+  "schema_version": 1,
+  "channel": "trending",
+  "date": "2026-12-12",
+  "generated_at": "2026-12-12T00:04:28.147Z",
+  "title": "Daily Trending Projects",
+  "summary": "今天优先看能在小样本上直接验证的工具：QwenLM/Qwen-SVG、seg6/underlay、texthyper/texthyper。榜单热度与产品成熟度分开判断，实验性项目注明局限。",
+  "top_picks": [
+    "QwenLM/Qwen-SVG",
+    "seg6/underlay",
+    "texthyper/texthyper"
+  ],
+  "items": [
+    {
+      "title": "QwenLM/Qwen-SVG",
+      "summary": "生成可编辑的 SVG 源码，把矢量画面、关键帧、字幕和合成音频放进同一文件，由浏览器渲染。仓库提供源文件与对应 MP4，可以逐项比对。",
+      "why_it_matters": "和生图后剪片不同，它允许直接改台词时点或对象动作，不用整段重生成；适合先试片头和 UI 动效，不是写实电影视频模型。",
+      "category": "AI / Creative",
+      "tags": [
+        "SVG",
+        "多模态",
+        "动画"
+      ],
+      "source_name": "GitHub",
+      "source_url": "https://github.com/QwenLM/Qwen-SVG",
+      "image_url": null,
+      "published_at": null,
+      "evidence": null,
+      "extra": {
+        "repo": "QwenLM/Qwen-SVG",
+        "github_stars": null,
+        "stars_growth": null,
+        "trend_signal": "12 月 11 日 Product Hunt 日榜展示，官方仓库公开带声音的可编辑示例。",
+        "trend_url": "https://www.producthunt.com/leaderboard/daily/2026/12/11",
+        "language": null,
+        "official_url": "https://github.com/QwenLM/Qwen-SVG",
+        "recommendation_type": "new_discovery"
+      }
+    },
+    {
+      "title": "seg6/underlay",
+      "summary": "在 macOS 26 的 Apple Silicon 机器上运行全屏 Arch Linux ARM，初次启动下载并配置系统。项目提供 GPU 加速和与宿主之间的剪贴板、文件夹及快捷切换。",
+      "why_it_matters": "可以先在 Mac 上试 Linux 工具和桌面流程，不用双系统；它不能替代 UOS 或 x86_64 的兼容性实测。",
+      "category": "Desktop / Developer Tools",
+      "tags": [
+        "macOS",
+        "Arch Linux",
+        "虚拟化",
+        "Apple Silicon"
+      ],
+      "source_name": "GitHub",
+      "source_url": "https://github.com/seg6/underlay",
+      "image_url": null,
+      "published_at": null,
+      "evidence": null,
+      "extra": {
+        "repo": "seg6/underlay",
+        "github_stars": null,
+        "stars_growth": null,
+        "trend_signal": "活跃 Show HN 讨论，作者同步公布 v0.1 和图形栈实现细节。",
+        "trend_url": "https://news.ycombinator.com/item?id=50848651",
+        "language": "Rust",
+        "official_url": "https://github.com/seg6/underlay",
+        "recommendation_type": "new_discovery"
+      }
+    },
+    {
+      "title": "texthyper/texthyper",
+      "summary": "把网页保存到稍后读库，以高亮为主组织内容。开源仓库含 Rails 服务、iOS 和 Android 应用及浏览器扩展；官方另提供 MCP 接入文档。",
+      "why_it_matters": "可先用普通博客测试正文截取、高亮和 AI 检索是否连贯。这不代表微信公众号可读，也不必先迁移现有 Obsidian 笔记。",
+      "category": "Productivity",
+      "tags": [
+        "稍后读",
+        "网页剪藏",
+        "高亮",
+        "MCP"
+      ],
+      "source_name": "GitHub",
+      "source_url": "https://github.com/texthyper/texthyper",
+      "image_url": null,
+      "published_at": null,
+      "evidence": null,
+      "extra": {
+        "repo": "texthyper/texthyper",
+        "github_stars": 20,
+        "stars_growth": null,
+        "trend_signal": "12 月 11 日 Product Hunt 日榜展示，源码已公开。",
+        "trend_url": "https://www.producthunt.com/leaderboard/daily/2026/12/11",
+        "language": null,
+        "official_url": "https://github.com/texthyper/texthyper",
+        "recommendation_type": "new_discovery"
+      }
+    },
+    {
+      "title": "Haraka v4",
+      "summary": "作者把原来的可编程 SMTP 服务器扩成完整邮件套件，加入 IMAP、JMAP、日历、联系人和网页邮箱，同时称兼容旧版 Haraka 插件。也保留只作为邮件传输层的部署方式。",
+      "why_it_matters": "适合比较邮件系统组件化和自托管的成本；生产部署仍须单独验证投递信誉、备份与升级。",
+      "category": "Infrastructure",
+      "tags": [
+        "邮件服务器",
+        "SMTP",
+        "JMAP",
+        "自托管"
+      ],
+      "source_name": "Haraka",
+      "source_url": "https://harakamail.com/",
+      "image_url": null,
+      "published_at": null,
+      "evidence": null,
+      "extra": {
+        "repo": null,
+        "github_stars": null,
+        "stars_growth": null,
+        "trend_signal": "维护者在 Show HN 发布 v4 套件，属于既有 SMTP 项目的实质性扩展。",
+        "trend_url": "https://news.ycombinator.com/show",
+        "language": "TypeScript",
+        "official_url": "https://harakamail.com/",
+        "recommendation_type": "new_discovery"
+      }
+    },
+    {
+      "title": "ProtonLumo/lumo-code",
+      "summary": "Proton 发布开源终端编码客户端，支持从终端或编辑器工作。若把会话保存到 Lumo 账户，Proton 对该类会话声明使用零访问加密；客户端开源和会话加密不等于模型离线。",
+      "why_it_matters": "给重视数据处理边界的人一个实际候选；内网不要仅凭隐私宣传采用，先核对服务依赖和企业政策。",
+      "category": "AI / CLI",
+      "tags": [
+        "编码 Agent",
+        "终端",
+        "隐私"
+      ],
+      "source_name": "GitHub",
+      "source_url": "https://github.com/ProtonLumo/lumo-code",
+      "image_url": null,
+      "published_at": null,
+      "evidence": null,
+      "extra": {
+        "repo": "ProtonLumo/lumo-code",
+        "github_stars": 143,
+        "stars_growth": null,
+        "trend_signal": "12 月 10 日官方首发，次日进入 Product Hunt 榜单。",
+        "trend_url": "https://www.producthunt.com/leaderboard/daily/2026/12/11",
+        "language": null,
+        "official_url": "https://github.com/ProtonLumo/lumo-code",
+        "recommendation_type": "new_discovery"
+      }
+    },
+    {
+      "title": "Arnob1998/Kavero-Studio",
+      "summary": "可自托管的开源设计画布，提供图像生成、分割和局部修改等 AI 辅助能力，同时允许接自己的模型供应商。当前处于测试阶段。",
+      "why_it_matters": "适合用同一张海报试素材分层和返工成本；暂不当生产级 Canva 替代。",
+      "category": "Creative Tools",
+      "tags": [
+        "画布",
+        "设计",
+        "自托管",
+        "BYOK"
+      ],
+      "source_name": "GitHub",
+      "source_url": "https://github.com/Arnob1998/Kavero-Studio",
+      "image_url": null,
+      "published_at": null,
+      "evidence": null,
+      "extra": {
+        "repo": "Arnob1998/Kavero-Studio",
+        "github_stars": 3,
+        "stars_growth": null,
+        "trend_signal": "作者在 Show HN 展示，早期产品发现，热度信号较弱。",
+        "trend_url": "https://news.ycombinator.com/show",
+        "language": null,
+        "official_url": "https://github.com/Arnob1998/Kavero-Studio",
+        "recommendation_type": "new_discovery"
+      }
+    },
+    {
+      "title": "franzenzenhofer/fardesk-open-source",
+      "summary": "把自己电脑上的 Claude Code 会话集中到 iPhone、iPad 或 Mac，支持查看和回复。作者明确说它读 Claude Code 的本地会话文件，而这些文件不是有兼容承诺的接口。",
+      "why_it_matters": "适合评估移动端接力本地任务；不等同于支持 Codex，也应先验证新版日志兼容性与接入边界。",
+      "category": "AI / Mobile",
+      "tags": [
+        "Claude Code",
+        "iPhone",
+        "会话管理"
+      ],
+      "source_name": "GitHub",
+      "source_url": "https://github.com/franzenzenhofer/fardesk-open-source",
+      "image_url": null,
+      "published_at": null,
+      "evidence": null,
+      "extra": {
+        "repo": "franzenzenhofer/fardesk-open-source",
+        "github_stars": 1,
+        "stars_growth": null,
+        "trend_signal": "作者在 Show HN 演示类聊天界面的会话接力，讨论规模小。",
+        "trend_url": "https://news.ycombinator.com/item?id=50852137",
+        "language": null,
+        "official_url": "https://github.com/franzenzenhofer/fardesk-open-source",
+        "recommendation_type": "new_discovery"
+      }
+    },
+    {
+      "title": "Skiva",
+      "summary": "创作者用 Raspberry Pi 5、Rust 和 libretro 做了台复古游戏机：把游戏做成内嵌 NFC 标签的 3D 打印迷你唱片，孩子有独立角色令牌、时长和存档。",
+      "why_it_matters": "实体唱片是很好的亲子互动灵感：让孩子亲手选择和启动内容，和屏幕上的菜单相比更直观。",
+      "category": "DIY / Creative",
+      "tags": [
+        "树莓派",
+        "NFC",
+        "3D 打印",
+        "亲子"
+      ],
+      "source_name": "Simon Edwardsson",
+      "source_url": "https://simedw.com/2026/12/10/skiva-retro-console/",
+      "image_url": null,
+      "published_at": null,
+      "evidence": null,
+      "extra": {
+        "repo": null,
+        "github_stars": null,
+        "stars_growth": null,
+        "trend_signal": "作者的制作记录近日登上 Show HN；这是 DIY 原型，不是待购成品。",
+        "trend_url": "https://news.ycombinator.com/show",
+        "language": "Rust",
+        "official_url": "https://simedw.com/2026/12/10/skiva-retro-console/",
+        "recommendation_type": "new_discovery"
+      }
+    },
+    {
+      "title": "Dithering · An interactive walkthrough",
+      "summary": "浏览器里的抖动算法演示，用互动视觉解释低色深下怎样模拟渐变，而非只放算法结果截图。",
+      "why_it_matters": "做像素材或旧游戏质感时，可以先看细节与颗粒感的取舍，再决定滤镜。",
+      "category": "Creative / Learning",
+      "tags": [
+        "像素艺术",
+        "图像处理",
+        "互动教程"
+      ],
+      "source_name": "Devon Peroutky",
+      "source_url": "https://devonperoutky.com/dithering/",
+      "image_url": null,
+      "published_at": null,
+      "evidence": null,
+      "extra": {
+        "repo": null,
+        "github_stars": null,
+        "stars_growth": null,
+        "trend_signal": "Show HN 新展示，讨论量有限，价值在可立即操作的演示。",
+        "trend_url": "https://news.ycombinator.com/show",
+        "language": null,
+        "official_url": "https://devonperoutky.com/dithering/",
+        "recommendation_type": "new_discovery"
+      }
+    },
+    {
+      "title": "isochrone.dk",
+      "summary": "项目将丹麦公共交通的可达范围画成等时圈，并把计算放在浏览器端。范围随出发位置和时间而变化，数据只覆盖其面向的地区。",
+      "why_it_matters": "是用时间而不是直线距离选住处或研究公共服务覆盖的好示范，不是中国城市的可用路线工具。",
+      "category": "Data Visualization",
+      "tags": [
+        "公共交通",
+        "等时圈",
+        "浏览器",
+        "丹麦"
+      ],
+      "source_name": "isochrone.dk",
+      "source_url": "https://www.isochrone.dk/",
+      "image_url": null,
+      "published_at": null,
+      "evidence": null,
+      "extra": {
+        "repo": null,
+        "github_stars": null,
+        "stars_growth": null,
+        "trend_signal": "作者在 Show HN 展示了浏览器端交通等时圈，引起开发者讨论。",
+        "trend_url": "https://news.ycombinator.com/show",
+        "language": null,
+        "official_url": "https://www.isochrone.dk/",
+        "recommendation_type": "new_discovery"
+      }
+    },
+    {
+      "title": "nightly-labs/openbot",
+      "summary": "在桌面端把 Codex、Claude Code 等后端分配到独立工作区，提供任务队列与文件交接。项目说明其默认代理可进行广泛操作，且本地工作区不意味着外部模型调用离线。",
+      "why_it_matters": "多代理工作台值得观察，但不推荐直接接真实仓库或内网数据。若评估，只用空白测试工作区，先看权限和外部调用边界。",
+      "category": "AI / Desktop",
+      "tags": [
+        "Codex",
+        "Claude Code",
+        "本地工作区",
+        "Agent 队列"
+      ],
+      "source_name": "GitHub",
+      "source_url": "https://github.com/nightly-labs/openbot",
+      "image_url": null,
+      "published_at": null,
+      "evidence": null,
+      "extra": {
+        "repo": "nightly-labs/openbot",
+        "github_stars": null,
+        "stars_growth": null,
+        "trend_signal": "出现在 12 月 11 日第三方 GitHub 趋势快照；功能和权限边界以仓库为准。",
+        "trend_url": "https://gitdiscover.org/trending/2026-12-11?type=repositories",
+        "language": "TypeScript",
+        "official_url": "https://github.com/nightly-labs/openbot",
+        "recommendation_type": "new_discovery"
+      }
+    }
+  ]
+}
