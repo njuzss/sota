@@ -1,0 +1,218 @@
+{
+  "schema_version": 1,
+  "channel": "frontier",
+  "date": "2026-12-13",
+  "generated_at": "2026-12-13T00:03:19.183Z",
+  "title": "每日前沿简报",
+  "summary": "今天最值得关注的是，新一项取栓降温试验未重现阳性主要终点，需要下调对常规应用的把握。AI 侧，Claude 托管智能体进入 Bedrock 预览，Codex 更新了默认模型目录；数论手稿与研发 Agent 基准则提醒我们区分可检查的主张和已经验证的结论。",
+  "items": [
+    {
+      "title": "第二项卒中局部降温试验未证实改善 90 天功能",
+      "summary": "JAMA 同期发表的 FOCUS 随机试验包含 258 人，未显示取栓联合局部冷盐水比未加生理盐水冲洗更能改善 90 天残障等级分布（调整后共同 OR 1.16，95% CI 0.75–1.79）。这与上一期 CHILL-ART 的阳性功能独立结果不同；对照设计、纳入人群和主要终点均有差别。",
+      "why_it_matters": "同刊的相反结果改变了对单项阳性试验的解读：该做法还不能视为常规标准，后续需独立验证。",
+      "category": "MEDICINE",
+      "tags": [
+        "卒中",
+        "随机对照试验",
+        "循证医学"
+      ],
+      "source_name": "JAMA：原研究及同期述评",
+      "source_url": "https://jamanetwork.com/journals/jama/fullarticle/2858160",
+      "image_url": null,
+      "published_at": null,
+      "evidence": "strong",
+      "extra": {}
+    },
+    {
+      "title": "AWS 开放 Claude 托管智能体预览",
+      "summary": "Amazon Bedrock 开始提供 Anthropic 的托管智能体运行框架：服务代管循环、会话和内存，模型调用走 AWS 账户与 IAM 角色，工具执行可接入客户控制的运行环境。预览版的区域、模型和 API 范围受限。",
+      "why_it_matters": "企业现在可以分别比较模型、Agent 执行框架和工具网络边界，不必把它们视为同一项采购。",
+      "category": "AI",
+      "tags": [
+        "AWS",
+        "Claude",
+        "应用架构"
+      ],
+      "source_name": "AWS Machine Learning Blog",
+      "source_url": "https://aws.amazon.com/blogs/machine-learning/introducing-claude-managed-agents-for-amazon-bedrock-preview/",
+      "image_url": null,
+      "published_at": null,
+      "evidence": "strong",
+      "extra": {}
+    },
+    {
+      "title": "OpenAI 数学仓库新增 12 篇手稿，涉及广义黎曼假设等",
+      "summary": "OpenAI 于 12 月 12 日发布 12 篇新数学手稿，涵盖超越数论、丢番图问题，以及关于 Dedekind ζ 函数扩展黎曼假设的主张。发布说明还记录了其他研究者的相关尝试。这是可检查的公开手稿，不等于结论已获数学界独立验证。",
+      "why_it_matters": "值得跟踪的是专家核查与可复现形式化的结果，而不是把发布当成难题已经解决。",
+      "category": "AI",
+      "tags": [
+        "数学",
+        "AI 科研",
+        "待独立验证"
+      ],
+      "source_name": "OpenAI Math 发布历史",
+      "source_url": "https://github.com/openai/math/blob/main/history.md#december-12-2026",
+      "image_url": null,
+      "published_at": null,
+      "evidence": "weak",
+      "extra": {}
+    },
+    {
+      "title": "Codex CLI 0.177.3 把 Astra 写入默认模型目录",
+      "summary": "0.177.3 发布记录显示，捆绑模型目录的默认项切换为 GPT‑6.3 Astra，并在 Bedrock 和 Vertex AI 提供相应模型选项。两者均隐藏不支持的 Persistent 推理选项，Vertex AI 也隐藏不支持的 Fast 模式；这是 CLI 与提供方的明确区别，不等同于所有界面、账户都自动切换。",
+      "why_it_matters": "同一个模型名称不保证各部署端可用的推理模式一致，更新自动化前应检查提供方配置。",
+      "category": "OPEN_SOURCE",
+      "tags": [
+        "Codex CLI",
+        "模型目录",
+        "Bedrock",
+        "Vertex AI"
+      ],
+      "source_name": "OpenAI Codex 官方 GitHub",
+      "source_url": "https://github.com/openai/codex/releases/tag/rust-v0.177.3",
+      "image_url": null,
+      "published_at": null,
+      "evidence": "strong",
+      "extra": {}
+    },
+    {
+      "title": "昇腾开源大会披露 CANN 的社区贡献结构",
+      "summary": "12 月 12 日在北京举行的昇腾开源软件大会上，发言方称 CANN 月活开发者中外部占比超过 70%，外部代码贡献超过一半，并列举 PyTorch、vLLM、SGLang 等社区的原生后端合作。这是大会口径，并非独立审计或新发布的性能基准。",
+      "why_it_matters": "国产算力选型可以把后端主线合并、驱动版本兼容和升级再验证，与单次模型跑分分开考察。",
+      "category": "CHINA",
+      "tags": [
+        "昇腾",
+        "CANN",
+        "开源生态"
+      ],
+      "source_name": "昇腾大会发言转载",
+      "source_url": "https://jinguxun.com/article/news/11233798",
+      "image_url": null,
+      "published_at": null,
+      "evidence": "moderate",
+      "extra": {}
+    },
+    {
+      "title": "央行披露数字货币硬件钱包 ISO 安全参考标准",
+      "summary": "中国人民银行 12 月 11 日披露我国牵头制定的 ISO 13133:2026。ISO 目录显示标准实际于 9 月 22 日发布；内容界定硬件钱包分类、安全问题和目标，并提供参考模型，而不是统一钱包实现或强制落地的合规清单。",
+      "why_it_matters": "金融机构做钱包安全要求映射时有了可引用的共同术语，后续仍需区分参考模型、测试标准和监管要求。",
+      "category": "CHINA",
+      "tags": [
+        "数字货币",
+        "金融标准",
+        "硬件钱包"
+      ],
+      "source_name": "ISO 标准目录",
+      "source_url": "https://www.iso.org/standard/84287.html",
+      "image_url": null,
+      "published_at": null,
+      "evidence": "strong",
+      "extra": {
+        "announcement_url": "https://www.pcac.org.cn/pcac/xyjj/jgdt/2026121117071986793/index.html",
+        "iso_publication_date": "2026-09-22"
+      }
+    },
+    {
+      "title": "英国 10 月 GDP 环比持平，但三个月仍增 0.6%",
+      "summary": "英国国家统计局估计，10 月实际 GDP 环比无增长：生产增 0.3%，建筑增 0.7%，被服务业降 0.1% 抵消。截至 10 月的三个月实际 GDP 较此前三个月增长 0.6%。",
+      "why_it_matters": "短期服务业降温与三个月扩张可同时成立，不宜把单月零增长解读为经济已进入衰退。",
+      "category": "MACRO",
+      "tags": [
+        "英国",
+        "GDP",
+        "服务业"
+      ],
+      "source_name": "英国国家统计局 ONS",
+      "source_url": "https://www.ons.gov.uk/economy/grossdomesticproductgdp/bulletins/gdpmonthlyestimateuk/october2026",
+      "image_url": null,
+      "published_at": null,
+      "evidence": "strong",
+      "extra": {}
+    },
+    {
+      "title": "Winnow 为 AI 从质谱识别肽段提供错误率估计",
+      "summary": "《Nature Communications》论文提出一个不依赖特定模型的开源框架，对从质谱推断的肽段匹配重新评分、校准置信度并估算假发现率。论文报告了多个模型上的评估；结果不能直接视为任意数据集或实验室都已校准。",
+      "why_it_matters": "比起只报告模型能匹配多少肽段，给出可解释的错误率更利于判断下游蛋白质组分析是否可靠。",
+      "category": "TECH",
+      "tags": [
+        "质谱",
+        "蛋白质组",
+        "不确定性"
+      ],
+      "source_name": "Nature Communications 原文 PDF",
+      "source_url": "https://www.nature.com/articles/s41467-026-80056-z_reference.pdf",
+      "image_url": null,
+      "published_at": null,
+      "evidence": "moderate",
+      "extra": {}
+    },
+    {
+      "title": "Mini-Frontier-Lab：长程 AI 研发任务的最佳达标率仅 3.4%",
+      "summary": "这份预印本以 29 个开放式任务模拟模型研发，其中 5 个环节可串成从预训练到对齐的流程，并使用实际训练软件栈和 8 GPU 节点。作者报告，在其设定的专家门槛下，评测的 8 个模型中最佳 pass@1 为 3.4%。",
+      "why_it_matters": "它把会写一次训练脚本和能承接前序产物持续推进研发分开测；结果仅代表该评测，不是普遍的自动化研发成功率。",
+      "category": "AI",
+      "tags": [
+        "Agent 评测",
+        "模型训练",
+        "预印本"
+      ],
+      "source_name": "arXiv 原始预印本",
+      "source_url": "https://arxiv.org/abs/2612.17333",
+      "image_url": null,
+      "published_at": null,
+      "evidence": "weak",
+      "extra": {}
+    },
+    {
+      "title": "AgentOpt 预印本：同时比较多角色 Agent 的质量与成本",
+      "summary": "AgentOpt v0.2 为多角色流程搜索质量与部署成本之间的折中。作者在 8 个基准上离线回放，搜索成本达到穷举的 30% 时，对经验帕累托前沿的平均精确率为 82%–100%，平均召回率为 65%–100%，范围因基准而异。",
+      "why_it_matters": "给企业做模型选型一个更接近实际的评估办法：比较整个流程配置，而不是按单一榜单挑每个角色；生产节省还须实测。",
+      "category": "AI",
+      "tags": [
+        "多模型编排",
+        "质量成本",
+        "预印本"
+      ],
+      "source_name": "arXiv 原始预印本",
+      "source_url": "https://arxiv.org/abs/2612.17228",
+      "image_url": null,
+      "published_at": null,
+      "evidence": "weak",
+      "extra": {}
+    },
+    {
+      "title": "欧盟理事会就电网收费改革形成谈判立场",
+      "summary": "欧盟理事会同意关于电网收费的谈判立场，重点是鼓励更高效使用和扩建电网。文本支持智能电表覆盖阶段目标：2030 年底 50%、2033 年底 75%。这仍是理事会立场，不是已经生效的法定义务。",
+      "why_it_matters": "对欧洲用电基础设施而言，用电时段、调节能力和计量现代化也是扩容经济性的一部分。",
+      "category": "MACRO",
+      "tags": [
+        "欧盟",
+        "电网",
+        "智能电表"
+      ],
+      "source_name": "欧盟理事会",
+      "source_url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/10/affordable-electricity-council-agrees-position-on-network-charges/",
+      "image_url": null,
+      "published_at": null,
+      "evidence": "strong",
+      "extra": {}
+    },
+    {
+      "title": "细胞外蛋白降解平台获动物模型验证，仍属临床前",
+      "summary": "《Nature Nanotechnology》报道了一种以细胞自身溶酶体途径清除特定细胞外蛋白的实验平台。论文在细胞和小鼠肿瘤模型观察到目标蛋白调节及相关抗肿瘤效应；人体有效性、全身安全性和长期效应尚未建立。",
+      "why_it_matters": "它扩展了可探索的药物作用范围，不意味着已经有可用于患者的治疗产品。",
+      "category": "MEDICINE",
+      "tags": [
+        "临床前",
+        "靶向蛋白降解",
+        "肿瘤"
+      ],
+      "source_name": "Nature Nanotechnology 原始论文",
+      "source_url": "https://www.nature.com/articles/s41565-026-02355-2",
+      "image_url": null,
+      "published_at": null,
+      "evidence": "moderate",
+      "extra": {}
+    }
+  ]
+}
