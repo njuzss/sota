@@ -1,0 +1,318 @@
+{
+  "schema_version": 1,
+  "channel": "trending",
+  "date": "2026-12-13",
+  "generated_at": "2026-12-13T00:03:27.960Z",
+  "title": "Daily Trending Projects",
+  "summary": "今天值得试的项目集中在本地工作流：一套 Mac 日历、一个找回编码会话的 CLI，以及能离线使用的单文件笔记和旧平板仪表盘。另有界面复核、模型路由和创作工具；热度来自 GitHub Trending 日榜快照、Show HN 和 Product Hunt，不等同滚动 24 小时星标增长或长期采用量。",
+  "top_picks": [
+    "pwittchen/horin",
+    "LeoStehlik/no-slop-ui",
+    "adammiribyan/superfind"
+  ],
+  "items": [
+    {
+      "title": "pwittchen/horin",
+      "summary": "通过 EventKit 读取系统已有日历，提供菜单栏倒计时、会议快捷加入和命令行，另有默认关闭的本地 MCP。",
+      "why_it_matters": "适合想保留 iCloud/Google 日历账户配置，又希望键盘操作快一些的人。试 MCP 时先限制可见日历并设为只读。",
+      "category": "macOS / 日历",
+      "tags": [
+        "macOS",
+        "日历"
+      ],
+      "source_name": "GitHub",
+      "source_url": "https://github.com/pwittchen/horin",
+      "image_url": null,
+      "published_at": null,
+      "evidence": null,
+      "extra": {
+        "repo": "pwittchen/horin",
+        "official_url": "https://horin.app/",
+        "language": "Rust",
+        "github_stars": null,
+        "stars_growth": null,
+        "trend_signal": "12 月 12 日 Product Hunt 发布，列入当天前列；这是发布信号，不代表长期活跃度。",
+        "trend_source_url": "https://www.producthunt.com/products/horin",
+        "recommendation_type": "new_discovery"
+      }
+    },
+    {
+      "title": "LeoStehlik/no-slop-ui",
+      "summary": "对生成页面做第二遍可用性检查，重点是主操作是否明显、表格是否便于扫描、空状态是否说清下一步。",
+      "why_it_matters": "可拿原有界面让它先审后改，比较方案前后的阅读与操作成本，不必先重做视觉风格。",
+      "category": "Agent Skills / 前端",
+      "tags": [
+        "Agent Skills",
+        "前端"
+      ],
+      "source_name": "GitHub",
+      "source_url": "https://github.com/LeoStehlik/no-slop-ui",
+      "image_url": null,
+      "published_at": null,
+      "evidence": null,
+      "extra": {
+        "repo": "LeoStehlik/no-slop-ui",
+        "official_url": "https://no-slop-ui.dev/",
+        "language": null,
+        "github_stars": null,
+        "stars_growth": null,
+        "trend_signal": "Show HN 有公开案例讨论，官网可切换多个页面的改前改后。",
+        "trend_source_url": "https://news.ycombinator.com/item?id=50865101",
+        "recommendation_type": "new_discovery"
+      }
+    },
+    {
+      "title": "adammiribyan/superfind",
+      "summary": "在本机检索 Claude Code、Codex 和 Grok 的历史会话，不改原始会话文件。",
+      "why_it_matters": "记得需求或报错、却不记得在哪个会话里解决时，比逐个翻历史更直接。先确认本地日志位置和各 Agent 的兼容范围。",
+      "category": "CLI / 开发者工具",
+      "tags": [
+        "CLI",
+        "开发者工具"
+      ],
+      "source_name": "GitHub",
+      "source_url": "https://github.com/adammiribyan/superfind",
+      "image_url": null,
+      "published_at": null,
+      "evidence": null,
+      "extra": {
+        "repo": "adammiribyan/superfind",
+        "official_url": "https://github.com/adammiribyan/superfind",
+        "language": "Go",
+        "github_stars": null,
+        "stars_growth": null,
+        "trend_signal": "在 Show HN 展示了按记忆线索找回编码会话的工作流，仍是早期社区信号。",
+        "trend_source_url": "https://news.ycombinator.com/show",
+        "recommendation_type": "new_discovery"
+      }
+    },
+    {
+      "title": "cr545l/offidia",
+      "summary": "把一套笔记编辑器和文档数据放进单个 HTML 文件，支持页面链接、版本历史及导入导出。",
+      "why_it_matters": "适合可离线、能直接拷贝和备份的记录。用副本测试浏览器保存行为，启用可选云同步前先看权限。",
+      "category": "本地优先 / 笔记",
+      "tags": [
+        "本地优先",
+        "笔记"
+      ],
+      "source_name": "GitHub",
+      "source_url": "https://github.com/cr545l/offidia",
+      "image_url": null,
+      "published_at": null,
+      "evidence": null,
+      "extra": {
+        "repo": "cr545l/offidia",
+        "official_url": "https://github.com/cr545l/offidia",
+        "language": "HTML",
+        "github_stars": null,
+        "stars_growth": null,
+        "trend_signal": "Show HN 讨论集中在单文件数据可携带性和浏览器保存方式。",
+        "trend_source_url": "https://news.ycombinator.com/item?id=50865776",
+        "recommendation_type": "new_discovery"
+      }
+    },
+    {
+      "title": "hzqtc/glance",
+      "summary": "为老 iPad 做的全屏网页仪表盘，支持天气、世界时钟及可选日历、照片等模块。",
+      "why_it_matters": "闲置平板可先用浏览器试成桌面信息屏，不需要装新版原生系统；旧设备常亮前应留意充电和散热。",
+      "category": "PWA / 家庭仪表盘",
+      "tags": [
+        "PWA",
+        "家庭仪表盘"
+      ],
+      "source_name": "GitHub",
+      "source_url": "https://github.com/hzqtc/glance",
+      "image_url": null,
+      "published_at": null,
+      "evidence": null,
+      "extra": {
+        "repo": "hzqtc/glance",
+        "official_url": "https://github.com/hzqtc/glance",
+        "language": null,
+        "github_stars": null,
+        "stars_growth": null,
+        "trend_signal": "作者展示了 iOS 12 老设备上的实际应用，Show HN 讨论再利用方案。",
+        "trend_source_url": "https://news.ycombinator.com/item?id=50863119",
+        "recommendation_type": "new_discovery"
+      }
+    },
+    {
+      "title": "victorcarrico/oiapeda",
+      "summary": "让同个 Wi‑Fi 上的来宾用手机给播放队列点歌和投票，主机负责播放。",
+      "why_it_matters": "适合家庭小聚做共享歌单。按作者说明，这不是公共网络的访问控制方案，只在信任的网络内使用。",
+      "category": "本地 Web / 音乐",
+      "tags": [
+        "本地 Web",
+        "音乐"
+      ],
+      "source_name": "GitHub",
+      "source_url": "https://github.com/victorcarrico/oiapeda",
+      "image_url": null,
+      "published_at": null,
+      "evidence": null,
+      "extra": {
+        "repo": "victorcarrico/oiapeda",
+        "official_url": "https://github.com/victorcarrico/oiapeda",
+        "language": "Python",
+        "github_stars": null,
+        "stars_growth": null,
+        "trend_signal": "Show HN 发布了可运行的家庭点歌项目及队列玩法，属于小体量发布信号。",
+        "trend_source_url": "https://news.ycombinator.com/item?id=50868442",
+        "recommendation_type": "new_discovery"
+      }
+    },
+    {
+      "title": "weave-os/router",
+      "summary": "给多模型 Agent 接入一个路由接口，可查看路由决定并转发给适当的模型。",
+      "why_it_matters": "适合拿同一批任务对比固定模型和路由方案的成本、答对率和失败回退。仓库明确区分自托管版本与托管功能。",
+      "category": "模型路由 / 基础设施",
+      "tags": [
+        "模型路由",
+        "基础设施"
+      ],
+      "source_name": "GitHub",
+      "source_url": "https://github.com/weave-os/router",
+      "image_url": null,
+      "published_at": null,
+      "evidence": null,
+      "extra": {
+        "repo": "weave-os/router",
+        "official_url": "https://github.com/weave-os/router",
+        "language": "Go",
+        "github_stars": 6281,
+        "stars_growth": "+293（GitHub Trending 日榜快照）",
+        "trend_signal": "GitHub Trending 日榜可见；只记录榜单快照，厂商节省幅度不当实测。",
+        "trend_source_url": "https://github.com/trending",
+        "recommendation_type": "new_discovery"
+      }
+    },
+    {
+      "title": "DietrichGebert/ponytail",
+      "summary": "为编码助手提供偏向最小改动的工作规则，鼓励删掉不必要的抽象和过度实现。",
+      "why_it_matters": "适合给局部修复做对照实验，观察改动范围和测试覆盖是否更合适；对长期维护边界不能机械追求改得少。",
+      "category": "Agent Skills",
+      "tags": [
+        "Agent Skills"
+      ],
+      "source_name": "GitHub",
+      "source_url": "https://github.com/DietrichGebert/ponytail",
+      "image_url": null,
+      "published_at": null,
+      "evidence": null,
+      "extra": {
+        "repo": "DietrichGebert/ponytail",
+        "official_url": "https://github.com/DietrichGebert/ponytail",
+        "language": "JavaScript",
+        "github_stars": 210552,
+        "stars_growth": "+1110（GitHub Trending 日榜快照）",
+        "trend_signal": "GitHub Trending 日榜出现较强关注；星标不是编码质量评估。",
+        "trend_source_url": "https://github.com/trending",
+        "recommendation_type": "new_discovery"
+      }
+    },
+    {
+      "title": "Modeloop",
+      "summary": "在浏览器里搭建并仿真基于模型的系统，不要求安装桌面软件。",
+      "why_it_matters": "适合用小规模控制例子试验模型编辑和共享。成熟工具的现成算法库和验证体系是另一回事，不能据此视作替代。",
+      "category": "浏览器 / 仿真建模",
+      "tags": [
+        "浏览器",
+        "仿真建模"
+      ],
+      "source_name": "官网",
+      "source_url": "https://modeloop.app/",
+      "image_url": null,
+      "published_at": null,
+      "evidence": null,
+      "extra": {
+        "repo": null,
+        "official_url": "https://modeloop.app/",
+        "language": null,
+        "github_stars": null,
+        "stars_growth": null,
+        "trend_signal": "作者在 Show HN 展示浏览器端建模，社区在讨论与既有仿真工具的差异。",
+        "trend_source_url": "https://news.ycombinator.com/item?id=50805363",
+        "recommendation_type": "new_discovery"
+      }
+    },
+    {
+      "title": "sblantipodi/firefly_luciferin",
+      "summary": "捕获屏幕图像并为配套的 Glow Worm Luciferin 固件生成实时氛围灯效果。",
+      "why_it_matters": "适合已有灯带或想弄家庭影音环境的人先查设备与输入兼容；真机延迟和安装复杂度需要分别实测。",
+      "category": "桌面 / 创意硬件",
+      "tags": [
+        "桌面",
+        "创意硬件"
+      ],
+      "source_name": "GitHub",
+      "source_url": "https://github.com/sblantipodi/firefly_luciferin",
+      "image_url": null,
+      "published_at": null,
+      "evidence": null,
+      "extra": {
+        "repo": "sblantipodi/firefly_luciferin",
+        "official_url": "https://github.com/sblantipodi/firefly_luciferin",
+        "language": null,
+        "github_stars": null,
+        "stars_growth": null,
+        "trend_signal": "近期在 Show HN 展示开源软硬件组合，属于项目展示而非独立性能验证。",
+        "trend_source_url": "https://news.ycombinator.com/item?id=50869744",
+        "recommendation_type": "new_discovery"
+      }
+    },
+    {
+      "title": "langbot-app/LangBot",
+      "summary": "面向多个即时通信渠道的机器人框架，可复用模型、知识库和插件编排。",
+      "why_it_matters": "可先选两个权限可控的渠道接入同一套工作流，对照平台权限和消息格式差异。",
+      "category": "即时通信 / Agent",
+      "tags": [
+        "即时通信",
+        "Agent"
+      ],
+      "source_name": "GitHub",
+      "source_url": "https://github.com/langbot-app/LangBot",
+      "image_url": null,
+      "published_at": null,
+      "evidence": null,
+      "extra": {
+        "repo": "langbot-app/LangBot",
+        "official_url": "https://github.com/langbot-app/LangBot",
+        "language": "Python",
+        "github_stars": 23880,
+        "stars_growth": "+926（GitHub Trending 日榜快照）",
+        "trend_signal": "GitHub Trending 日榜继续出现较显著关注。",
+        "trend_source_url": "https://github.com/trending",
+        "recommendation_type": "continued_trending",
+        "last_recommended_at": "2026-12-10",
+        "repeat_reason": "三天前入选，本次仍上日榜，跨国内外消息渠道的复用价值明确。"
+      }
+    },
+    {
+      "title": "zed-industries/gpui",
+      "summary": "面向 Rust 桌面应用的 GPU 加速 UI 框架，混合即时与保留式界面编程模型。",
+      "why_it_matters": "可做一个列表或小编辑器，先确认平台、打包和文档成熟度，再决定是否用于完整应用。",
+      "category": "桌面 UI / Rust",
+      "tags": [
+        "桌面 UI",
+        "Rust"
+      ],
+      "source_name": "GitHub",
+      "source_url": "https://github.com/zed-industries/gpui",
+      "image_url": null,
+      "published_at": null,
+      "evidence": null,
+      "extra": {
+        "repo": "zed-industries/gpui",
+        "official_url": "https://github.com/zed-industries/gpui",
+        "language": "Rust",
+        "github_stars": 5975,
+        "stars_growth": "+648（GitHub Trending 日榜快照）",
+        "trend_signal": "GitHub Trending 日榜仍居前，开源框架获得持续关注。",
+        "trend_source_url": "https://github.com/trending",
+        "recommendation_type": "continued_trending",
+        "last_recommended_at": "2026-12-11",
+        "repeat_reason": "虽近期入选，仍在日榜前列；有明确的桌面 UI 原型验证场景。"
+      }
+    }
+  ]
+}
