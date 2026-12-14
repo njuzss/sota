@@ -1,0 +1,260 @@
+{
+  "schema_version": 1,
+  "channel": "frontier",
+  "date": "2026-12-14",
+  "generated_at": "2026-12-14T00:04:35.487Z",
+  "title": "每日前沿简报",
+  "summary": "MANGROVE 试验为套细胞淋巴瘤的非化疗一线方案提供了随机证据，但总生存尚未证实改善。内地与澳门的跨境支付通按公告今天推出。开发侧有两个可以动手验证的变化：Copilot 把分类与分流拆成独立调用，vLLM Metal 扩大 Mac 可部署的模型范围。",
+  "items": [
+    {
+      "title": "套细胞淋巴瘤Ⅲ期试验：泽布替尼联合方案延长无进展生存",
+      "summary": "MANGROVE 随机Ⅲ期试验纳入 510 名未治疗、且不适合干细胞移植的成人。泽布替尼加利妥昔单抗相比苯达莫司汀加利妥昔单抗，48 个月无进展生存率为 62.4% 对 46.2%，进展或死亡 HR 0.57（95% CI 0.43–0.76）；总生存尚未达到预设显著性标准。",
+      "why_it_matters": "这是非化疗一线方案与既有方案的正面比较。无进展生存改善不能解读为已证实延长总生存，也不等于这个适应证已获批。",
+      "category": "MEDICINE",
+      "tags": [
+        "血液肿瘤",
+        "随机试验",
+        "ASH"
+      ],
+      "source_name": "New England Journal of Medicine",
+      "source_url": "https://www.nejm.org/doi/full/10.1056/NEJMoa2610754",
+      "image_url": null,
+      "published_at": null,
+      "evidence": "strong",
+      "extra": {
+        "source_date": "2026-12-12",
+        "data_source_url": "https://ir.beonemedicines.com/news/beone-brukinsa-phase-3-mangrove-data-at-ash-show-unprecedented-progression-free-survival-in-treatment-naive-mantle/5717ef6b-6208-40d9-9287-0434a9f119b2"
+      }
+    },
+    {
+      "title": "内地与澳门的跨境支付通按公告于今天推出",
+      "summary": "澳门金管局宣布，12 月 14 日起将提供人民币与澳门元的双向即时跨境转账，首阶段涵盖 12 家澳门银行和 10 家内地银行。个人对个人转账免手续费；南北向服务时段、限额和登记要求并不相同。",
+      "why_it_matters": "看点是两地快速支付基础设施直接互联，而非新增一张银行卡。具体银行是否已开放、当笔汇率和适用场景以参与机构为准。",
+      "category": "CHINA",
+      "tags": [
+        "跨境支付",
+        "澳门",
+        "金融基础设施"
+      ],
+      "source_name": "澳门金融管理局",
+      "source_url": "https://www.gov.mo/zh-hans/news/957159/",
+      "image_url": null,
+      "published_at": null,
+      "evidence": "strong",
+      "extra": {
+        "source_date": "2026-12-11",
+        "effective_date": "2026-12-14"
+      }
+    },
+    {
+      "title": "Copilot 把结构化判断做成独立的 SDK 和 CLI 调用",
+      "summary": "GitHub 公测供程序调用的 decision models，可回答是非、多选和评分问题。SDK 的 decisions.ask 一次可对同一上下文问最多 32 个结构化问题；CLI 支持无交互调用，不会出现在聊天模型选择器里。",
+      "why_it_matters": "把分流和初筛从完整对话里拆出来，便于单独评估准确率、成本和失败回退；模型置信度不等于人工复核。",
+      "category": "AI",
+      "tags": [
+        "Copilot",
+        "SDK",
+        "结构化输出"
+      ],
+      "source_name": "GitHub Changelog",
+      "source_url": "https://github.blog/changelog/2026-12-12-decision-models-in-github-copilot-cli-and-sdk/",
+      "image_url": null,
+      "published_at": null,
+      "evidence": "strong",
+      "extra": {
+        "source_date": "2026-12-12"
+      }
+    },
+    {
+      "title": "vLLM Metal 0.35 支持更多 Mac 本地模型与低比特 GGUF",
+      "summary": "Apple Silicon 插件跟进 vLLM 0.35 并切换到新的 KV cache 接口，不能继续搭配 0.34。发布说明列出 Inkling 2 Mini 的文本服务、更广的低比特 GGUF 兼容性，以及按需加载 MoE 专家的能力。",
+      "why_it_matters": "对 Mac 本地部署最实用的是模型范围和低内存能力。项目给出的 M2 Pro、M5 Max 吞吐不能直接外推到其他机型、模型或上下文。",
+      "category": "OPEN_SOURCE",
+      "tags": [
+        "Apple Silicon",
+        "MLX",
+        "本地推理"
+      ],
+      "source_name": "vLLM Metal releases",
+      "source_url": "https://github.com/vllm-project/vllm-metal/releases",
+      "image_url": null,
+      "published_at": null,
+      "evidence": "strong",
+      "extra": {
+        "source_date": "2026-12-12"
+      }
+    },
+    {
+      "title": "FDA 批准原发性丙酮酸脱氢酶复合物缺陷首款疗法",
+      "summary": "FDA 批准二氯乙酸钠 Kindosys。审评综合随机安慰剂对照试验、自然病程数据和扩大使用数据；FDA 披露的死亡风险下降来自匹配对照分析，不是随机试验直接证实的生存获益。",
+      "why_it_matters": "既是罕见病首个获批治疗，也是区分获批事实与不同证据设计的案例。FDA 同时提示周围神经病和酮症酸中毒等严重风险。",
+      "category": "MEDICINE",
+      "tags": [
+        "罕见病",
+        "FDA",
+        "真实世界证据"
+      ],
+      "source_name": "FDA",
+      "source_url": "https://www.fda.gov/news-events/press-announcements/fda-approves-first-treatment-primary-pyruvate-dehydrogenase-complex-deficiency",
+      "image_url": null,
+      "published_at": null,
+      "evidence": "strong",
+      "extra": {
+        "source_date": "2026-12-11"
+      }
+    },
+    {
+      "title": "Thinking Machines 公开 Inkling 2 Mini 的预训练底座",
+      "summary": "开放的是后训练之前的多模态权重，支持文本和图像输入、文本输出。模型通过重复使用一组中间层做更多计算，不是把每次计算都变成单独一套权重。",
+      "why_it_matters": "底座与助手版本适合做受控对照，看指令遵循和行为哪些来自后训练。未经助手后训练的底座不能当成熟对话产品使用。",
+      "category": "AI",
+      "tags": [
+        "开放权重",
+        "多模态",
+        "后训练"
+      ],
+      "source_name": "Thinking Machines Lab",
+      "source_url": "https://thinkingmachines.ai/model-card/inkling-2-mini-base/",
+      "image_url": null,
+      "published_at": null,
+      "evidence": "strong",
+      "extra": {
+        "source_date": "2026-12-11"
+      }
+    },
+    {
+      "title": "医保局部署 2027 年重点工作：扩即时结算、推季度清算",
+      "summary": "全国医疗保障工作会议要求推进按病种付费 3.0、加快制定首批医疗服务项目医保目录，并扩大基金即时结算覆盖范围、推进季度清算。会议称 2026 年已实现职工医保个人账户全国跨省共济，医保钱包 2.0 已上线。",
+      "why_it_matters": "结算节奏会影响医疗机构回款，也涉及医保数据与系统改造。这是全国工作部署，不代表各地门诊待遇或商业保险规则已经同步改变。",
+      "category": "CHINA",
+      "tags": [
+        "医保",
+        "支付改革",
+        "跨省共济"
+      ],
+      "source_name": "国家医保局",
+      "source_url": "https://www.nhsa.gov.cn/art/2026/12/12/art_14_23635.html",
+      "image_url": null,
+      "published_at": null,
+      "evidence": "strong",
+      "extra": {
+        "source_date": "2026-12-12"
+      }
+    },
+    {
+      "title": "IEA 月报：预测 2027 年全球油需回升但仍低于 2025 年",
+      "summary": "IEA 估计 2026 年全球石油需求同比减少约 270 万桶/日，预测 2027 年回升约 220 万桶/日，主要由石化原料拉动。月报同时估计 11 月全球供应环比下降 230 万桶/日至 1.031 亿桶/日。",
+      "why_it_matters": "需求和供应都在变，不能把需求回升直接等同于油价上涨。观察重点是供应恢复速度、石化需求和库存变化。",
+      "category": "MACRO",
+      "tags": [
+        "能源",
+        "原油",
+        "IEA"
+      ],
+      "source_name": "国际能源署",
+      "source_url": "https://www.iea.org/reports/oil-market-report-december-2026",
+      "image_url": null,
+      "published_at": null,
+      "evidence": "strong",
+      "extra": {
+        "source_date": "2026-12-11"
+      }
+    },
+    {
+      "title": "沿用旧模型名的 Copilot 流程今天面临迁移",
+      "summary": "GitHub 公告把 Claude Fable 5、Gemini 3.8 Flash、Gemini 4 Argon、Grok 4.6、Kimi K3 等列入 12 月 14 日弃用窗口。其中 Haiku 4.5 的部分个人年付用户有例外，企业替代模型仍受管理员策略影响。",
+      "why_it_matters": "手动选模型比较容易发现变化，真正值得提前查的是脚本、自动化任务和仓库配置里写死的模型名。公告日期是生效计划，不代表已逐账号核验。",
+      "category": "AI",
+      "tags": [
+        "Copilot",
+        "模型迁移",
+        "自动化"
+      ],
+      "source_name": "GitHub Changelog",
+      "source_url": "https://github.blog/changelog/2026-11-13-upcoming-deprecation-of-selected-github-copilot-models-in-december/",
+      "image_url": null,
+      "published_at": null,
+      "evidence": "strong",
+      "extra": {
+        "source_date": "2026-11-13",
+        "effective_date": "2026-12-14"
+      }
+    },
+    {
+      "title": "Google AX 用同一份声明把 Agent 从本地移到集群",
+      "summary": "Google 以 AX 0.4 开发预览展示如何用 YAML 分别声明工作空间、网络访问规则和任务，再将同一示例从本地 Kubernetes 迁到 GKE。凭据和执行环境仍须配置，声明可迁移不等于权限会自动照搬。",
+      "why_it_matters": "有助于把长期任务能访问什么、跑在哪儿、如何重现写明白。预览版 API 还会变化，不宜直接纳入关键生产流程。",
+      "category": "OPEN_SOURCE",
+      "tags": [
+        "Agent",
+        "Kubernetes",
+        "沙箱"
+      ],
+      "source_name": "Google Developers Blog",
+      "source_url": "https://developers.googleblog.com/en/run-ai-agents-on-kubernetes-with-ax/",
+      "image_url": null,
+      "published_at": null,
+      "evidence": "strong",
+      "extra": {
+        "source_date": "2026-12-10"
+      }
+    },
+    {
+      "title": "无铅多层陶瓷电容样品降低了储能过程的损耗",
+      "summary": "研究团队用受限均匀化策略抑制长程偶极相互作用。在 1220 kV/cm 的电场下，优化样品达到约 20.38 J/cm³ 可回收能量密度和 84.74% 效率。",
+      "why_it_matters": "在同一实验条件下同时看能量密度和效率，比单看一个峰值更有意义。它是高电场下的器件样品结果，不等于量产规格。",
+      "category": "TECH",
+      "tags": [
+        "无铅陶瓷",
+        "电容",
+        "材料"
+      ],
+      "source_name": "Nature Communications",
+      "source_url": "https://www.nature.com/articles/s41467-026-80776-2",
+      "image_url": null,
+      "published_at": null,
+      "evidence": "moderate",
+      "extra": {
+        "source_date": "2026-12-12"
+      }
+    },
+    {
+      "title": "忆阻器存内计算论文尝试在探测器前端压缩数据",
+      "summary": "研究者训练自编码器，再将编码部分转成模拟存内硬件可执行的表格形式。在模拟量能器数据上实现 12 倍压缩；24 纳秒延迟来自系统模拟，尚不是实际探测器在线实测。",
+      "why_it_matters": "与把原始数据全送到后端再处理相比，这是一种减少数据搬运的路线。下一步应验证真实数据中少见物理信号是否保留。",
+      "category": "TECH",
+      "tags": [
+        "存内计算",
+        "边缘 AI",
+        "高能物理"
+      ],
+      "source_name": "npj Unconventional Computing",
+      "source_url": "https://www.nature.com/articles/s44335-026-00112-1",
+      "image_url": null,
+      "published_at": null,
+      "evidence": "moderate",
+      "extra": {
+        "source_date": "2026-12-12"
+      }
+    },
+    {
+      "title": "一组双星为‘伴星原本就是褐矮星’提供候选证据",
+      "summary": "团队利用哈勃紫外观测与双星演化模型分析 V3101 Cyg。作者发现，现有观测较符合从一开始就有褐矮星伴星的模型，而不是一颗普通恒星长期失去质量后才降到该范围。",
+      "why_it_matters": "价值在于给预测已久的演化路径一个可继续检验的具体目标。它是模型支持的候选个例，不代表这条路径的发生率已经确定。",
+      "category": "OTHER",
+      "tags": [
+        "天文学",
+        "褐矮星",
+        "哈勃"
+      ],
+      "source_name": "Nature Astronomy",
+      "source_url": "https://www.nature.com/articles/s41550-026-03028-9",
+      "image_url": null,
+      "published_at": null,
+      "evidence": "moderate",
+      "extra": {
+        "source_date": "2026-12-11"
+      }
+    }
+  ]
+}
