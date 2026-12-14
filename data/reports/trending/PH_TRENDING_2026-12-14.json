@@ -1,0 +1,339 @@
+{
+  "schema_version": 1,
+  "channel": "trending",
+  "date": "2026-12-14",
+  "generated_at": "2026-12-14T00:00:00.646Z",
+  "title": "Daily Trending Projects",
+  "summary": "今天最值得试的是三个解决具体问题的桌面工具：Filee 离线转换文件，GitVolt 2.0 用 GPUI 重做 Git 界面，Egron 帮你看清 Mac 应用的出站连接。开发工具方面另有按 worktree 拆分 Compose 环境、模型硬件适配，以及精简代理执行层的方案。",
+  "top_picks": [
+    "KnifeLemon/Filee",
+    "GitVoltApp/gitvolt",
+    "Azzurriii/egron"
+  ],
+  "items": [
+    {
+      "title": "KnifeLemon/Filee",
+      "summary": "离线文件转换器，支持拖拽、批量转换和命令行，覆盖常见文档、图片、音视频等。",
+      "why_it_matters": "内网离线场景的首选候选：支持预先下载部分转换引擎，再导入离线电脑。先用脱敏 DOCX、PDF 和 HEIC 样本试水；Linux 构建不代表已在 UOS 验证。",
+      "category": "桌面工具",
+      "tags": [
+        "离线",
+        "文档转换",
+        "Linux"
+      ],
+      "source_name": "GitHub",
+      "source_url": "https://github.com/KnifeLemon/Filee",
+      "image_url": null,
+      "published_at": null,
+      "evidence": "strong",
+      "extra": {
+        "repo": "KnifeLemon/Filee",
+        "github_stars": null,
+        "stars_growth": null,
+        "language": "C#",
+        "trend_signal": "近期版本说明明确支持可下载引擎的离线安装，并有 Linux ARM64 构建资产。",
+        "trend_source_url": "https://github.com/KnifeLemon/Filee/releases",
+        "recommendation_type": "重大更新",
+        "last_recommended_at": null,
+        "repeat_reason": null
+      }
+    },
+    {
+      "title": "GitVoltApp/gitvolt",
+      "summary": "用 GPUI 重写界面的桌面 Git 客户端，有提交图、差异视图，以及 GitHub、GitLab、Forgejo 等审查入口。",
+      "why_it_matters": "适合先比较两个真实提交的差异和大仓库的滚动感；它是 Git 客户端，不是用来粘贴两段任意文字的 Diffly 替代品。",
+      "category": "开发工具",
+      "tags": [
+        "Git",
+        "GPUI",
+        "Diff"
+      ],
+      "source_name": "GitHub",
+      "source_url": "https://github.com/GitVoltApp/gitvolt",
+      "image_url": null,
+      "published_at": null,
+      "evidence": "strong",
+      "extra": {
+        "repo": "GitVoltApp/gitvolt",
+        "github_stars": null,
+        "stars_growth": null,
+        "language": "Rust",
+        "trend_signal": "2.0 改用 GPUI 原生界面，近期 Show HN 有讨论；速度提升数据来自作者测量。",
+        "trend_source_url": "https://news.ycombinator.com/item?id=50771404",
+        "recommendation_type": "重大更新",
+        "last_recommended_at": null,
+        "repeat_reason": null
+      }
+    },
+    {
+      "title": "Azzurriii/egron",
+      "summary": "开源 macOS 出站防火墙，按应用显示网络连接，支持阻止新连接和设置规则。",
+      "why_it_matters": "想弄懂某个桌面应用到底连了哪儿，可以先在非关键机器看连接日志；不必为试用先换掉已有防火墙。",
+      "category": "桌面工具",
+      "tags": [
+        "macOS",
+        "应用防火墙",
+        "隐私"
+      ],
+      "source_name": "GitHub",
+      "source_url": "https://github.com/Azzurriii/egron",
+      "image_url": null,
+      "published_at": null,
+      "evidence": "moderate",
+      "extra": {
+        "repo": "Azzurriii/egron",
+        "github_stars": 237,
+        "stars_growth": null,
+        "language": "Swift",
+        "trend_signal": "12 月 12 日亮相 Show HN，原帖已有实质讨论，包括规则噪声和新项目可信度。",
+        "trend_source_url": "https://news.ycombinator.com/item?id=50865651",
+        "recommendation_type": "新发现",
+        "last_recommended_at": null,
+        "repeat_reason": null
+      }
+    },
+    {
+      "title": "AlexsJones/llmfit",
+      "summary": "探测 CPU、RAM、显存和 Apple Silicon 统一内存，用 TUI 估算不同模型、量化及上下文的可运行性。",
+      "why_it_matters": "给 M 系列 Mac 或实验机选本地模型时可先做初筛，再跑实测吞吐；不能当成国产专用加速卡或内网推理服务的选型结论。",
+      "category": "本地模型",
+      "tags": [
+        "TUI",
+        "量化",
+        "本地推理"
+      ],
+      "source_name": "GitHub",
+      "source_url": "https://github.com/AlexsJones/llmfit",
+      "image_url": null,
+      "published_at": null,
+      "evidence": "strong",
+      "extra": {
+        "repo": "AlexsJones/llmfit",
+        "github_stars": 40159,
+        "stars_growth": "+193（GitHub Trending 日榜快照）",
+        "language": "Rust",
+        "trend_signal": "进入 GitHub Trending 日榜；项目还提供本机基准功能，可用实测覆盖估算。",
+        "trend_source_url": "https://github.com/trending",
+        "recommendation_type": "新发现",
+        "last_recommended_at": null,
+        "repeat_reason": null
+      }
+    },
+    {
+      "title": "mostafasudo/worktree-compose",
+      "summary": "为每个 Git worktree 分配自己的 Docker Compose 项目、端口和容器，方便并行跑开发环境。",
+      "why_it_matters": "能解决几个代理同时启动同一套数据库和服务时的端口冲突；这是开发环境隔离，不是运行不受信任代码的安全边界。",
+      "category": "开发工具",
+      "tags": [
+        "Git worktree",
+        "Docker Compose",
+        "并行开发"
+      ],
+      "source_name": "GitHub",
+      "source_url": "https://github.com/mostafasudo/worktree-compose",
+      "image_url": null,
+      "published_at": null,
+      "evidence": "moderate",
+      "extra": {
+        "repo": "mostafasudo/worktree-compose",
+        "github_stars": 54,
+        "stars_growth": null,
+        "language": "TypeScript",
+        "trend_signal": "近期 Show HN 亮相，讨论规模仍小；具体痛点明确。",
+        "trend_source_url": "https://news.ycombinator.com/shownew?n=31&next=50851910",
+        "recommendation_type": "新发现",
+        "last_recommended_at": null,
+        "repeat_reason": null
+      }
+    },
+    {
+      "title": "juansebsol/re-pixel",
+      "summary": "用 Rust 开发的照片放大与修复桌面应用，需另备兼容模型。",
+      "why_it_matters": "可以对比旧照片或剪辑封面的修复效果；生成式细节并不是找回原片，不建议把处理版当原始记录。",
+      "category": "创意工具",
+      "tags": [
+        "照片修复",
+        "超分",
+        "桌面"
+      ],
+      "source_name": "GitHub",
+      "source_url": "https://github.com/juansebsol/re-pixel",
+      "image_url": null,
+      "published_at": null,
+      "evidence": "moderate",
+      "extra": {
+        "repo": "juansebsol/re-pixel",
+        "github_stars": 970,
+        "stars_growth": null,
+        "language": "Rust",
+        "trend_signal": "12 月 13 日 Daily Launch 的 GitHub 采样出现明显上升；功能与模型限制以仓库说明为准。",
+        "trend_source_url": "https://dailylaunch.org/p/re-pixel",
+        "recommendation_type": "新发现",
+        "last_recommended_at": null,
+        "repeat_reason": null
+      }
+    },
+    {
+      "title": "microsoft/FreeHand",
+      "summary": "把代理执行层缩成短提示、一个 shell 工具、上下文自管与预算计量；支持 ACP 客户端。",
+      "why_it_matters": "可拿来对照同一模型在复杂框架与精简框架下的差异；作者的基准结果不代表所有模型或内部任务都更好，实验应限定工作区和权限。",
+      "category": "AI Agent",
+      "tags": [
+        "ACP",
+        "代理框架",
+        "上下文"
+      ],
+      "source_name": "GitHub",
+      "source_url": "https://github.com/microsoft/FreeHand",
+      "image_url": null,
+      "published_at": null,
+      "evidence": "strong",
+      "extra": {
+        "repo": "microsoft/FreeHand",
+        "github_stars": null,
+        "stars_growth": null,
+        "language": "Python",
+        "trend_signal": "12 月版本公开论文和 PyPI 包，近期发布说明加入 ACP；12 月 13 日有新增关注。",
+        "trend_source_url": "https://github.com/microsoft/FreeHand/blob/main/CHANGELOG.md",
+        "recommendation_type": "新发现",
+        "last_recommended_at": null,
+        "repeat_reason": null
+      }
+    },
+    {
+      "title": "mrnote-ai/MRNote",
+      "summary": "把笔记、画布、数据库与 Word、Excel、PowerPoint 等实际文件的编辑放进同一工作空间。",
+      "why_it_matters": "若想少在知识库、画布和表格工具之间切换，可以拿一份复杂表格或演示文档试往返保真；不建议只凭格式支持列表迁移。",
+      "category": "效率工具",
+      "tags": [
+        "协作",
+        "开放文档",
+        "画布"
+      ],
+      "source_name": "GitHub",
+      "source_url": "https://github.com/mrnote-ai/MRNote",
+      "image_url": null,
+      "published_at": null,
+      "evidence": "moderate",
+      "extra": {
+        "repo": "mrnote-ai/MRNote",
+        "github_stars": null,
+        "stars_growth": null,
+        "language": "TypeScript",
+        "trend_signal": "12 月 12–13 日在 Daily Launch 的 GitHub 采样连续获得新增关注。",
+        "trend_source_url": "https://dailylaunch.org/p/mrnote",
+        "recommendation_type": "新发现",
+        "last_recommended_at": null,
+        "repeat_reason": null
+      }
+    },
+    {
+      "title": "Jaksenc/icon-design",
+      "summary": "给 Claude Code、Codex、Cursor 的图标设计 Skill：优先匹配项目已有图标风格，也能画自定义 SVG。",
+      "why_it_matters": "适合已有 UI 的小步扩展，比如只加三个按钮图标，再对齐线宽、视觉重量和对齐方式，避免整站换风格。",
+      "category": "Skills",
+      "tags": [
+        "SVG",
+        "UI",
+        "Codex"
+      ],
+      "source_name": "GitHub",
+      "source_url": "https://github.com/Jaksenc/icon-design",
+      "image_url": null,
+      "published_at": null,
+      "evidence": "moderate",
+      "extra": {
+        "repo": "Jaksenc/icon-design",
+        "github_stars": 734,
+        "stars_growth": null,
+        "language": null,
+        "trend_signal": "12 月上旬发布，12 月 13 日仍在第三方 GitHub 新项目榜单。",
+        "trend_source_url": "https://dailylaunch.org/p/icon-design",
+        "recommendation_type": "新发现",
+        "last_recommended_at": null,
+        "repeat_reason": null
+      }
+    },
+    {
+      "title": "xtool-org/xtool",
+      "summary": "用 SwiftPM 从 Linux、Windows 或 macOS 构建和部署 iOS App 的跨平台工具链。",
+      "why_it_matters": "适合验证部分构建工作能否挪到 Linux CI；先跑项目示例，不能假设签名、模拟器和所有 Xcode 功能都能迁走。",
+      "category": "开发工具",
+      "tags": [
+        "SwiftPM",
+        "iOS",
+        "CI"
+      ],
+      "source_name": "GitHub",
+      "source_url": "https://github.com/xtool-org/xtool",
+      "image_url": null,
+      "published_at": null,
+      "evidence": "moderate",
+      "extra": {
+        "repo": "xtool-org/xtool",
+        "github_stars": null,
+        "stars_growth": null,
+        "language": "Swift",
+        "trend_signal": "出现在 12 月 13 日留存的 GitHub Trending 榜单快照。",
+        "trend_source_url": "https://luongnv.com/news/trending/reports/2026-12-13.html",
+        "recommendation_type": "新发现",
+        "last_recommended_at": null,
+        "repeat_reason": null
+      }
+    },
+    {
+      "title": "mksglu/context-mode",
+      "summary": "把编码代理的长工具输出存入本地索引，通过搜索按需返回片段，减少原始日志占据上下文。",
+      "why_it_matters": "在长日志和批处理输出场景有价值。选一条重要报错与一段长日志，对照核验检索是否漏掉关键上下文，再决定是否常开。",
+      "category": "AI Agent",
+      "tags": [
+        "Codex",
+        "MCP",
+        "SQLite"
+      ],
+      "source_name": "GitHub",
+      "source_url": "https://github.com/mksglu/context-mode",
+      "image_url": null,
+      "published_at": null,
+      "evidence": "strong",
+      "extra": {
+        "repo": "mksglu/context-mode",
+        "github_stars": 38978,
+        "stars_growth": "+1067（GitHub Trending 日榜快照）",
+        "language": "JavaScript",
+        "trend_signal": "本次在 GitHub Trending 日榜居首，仍有显著新增关注。",
+        "trend_source_url": "https://github.com/trending",
+        "recommendation_type": "持续热门",
+        "last_recommended_at": "2026-12-10",
+        "repeat_reason": "继 12 月 10 日推荐后，再次出现在 GitHub Trending 日榜首位；对常被长日志挤占上下文的 Codex 工作流仍有直接价值。"
+      }
+    },
+    {
+      "title": "dominik-meszaros/tuck",
+      "summary": "用一条分隔线折叠不常用的 macOS 菜单栏图标，不需要屏幕录制权限。",
+      "why_it_matters": "适合只想藏几个图标、不想装复杂菜单栏管理器的人；macOS 27 据作者说明仍需要辅助功能权限。",
+      "category": "桌面工具",
+      "tags": [
+        "macOS",
+        "菜单栏",
+        "Swift"
+      ],
+      "source_name": "GitHub",
+      "source_url": "https://github.com/dominik-meszaros/tuck",
+      "image_url": null,
+      "published_at": null,
+      "evidence": "weak",
+      "extra": {
+        "repo": "dominik-meszaros/tuck",
+        "github_stars": 2,
+        "stars_growth": null,
+        "language": "Swift",
+        "trend_signal": "12 月 13 日出现于 Show HN，尚是小众发现，并非热榜头部。",
+        "trend_source_url": "https://devtrends.site/en/projects/dominik-meszaros/tuck/",
+        "recommendation_type": "新发现",
+        "last_recommended_at": null,
+        "repeat_reason": null
+      }
+    }
+  ]
+}
