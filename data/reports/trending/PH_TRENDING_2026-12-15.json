@@ -1,0 +1,281 @@
+{
+  "schema_version": 1,
+  "channel": "trending",
+  "date": "2026-12-15",
+  "generated_at": "2026-12-15T00:00:39.430Z",
+  "title": "Daily Trending Projects",
+  "summary": "今天最值得试的是可以反复修改的演示工作流：HyperFrames 把视频变成可编辑工程，TabRetake 把录屏变成可重跑步骤，skill-validator 则给技能库加一道有官方出处的检查。另收录后训练、局域网控制、数据库和浏览器小游戏。",
+  "top_picks": [
+    "heygen-com/hyperframes",
+    "gnawbit/tabretake",
+    "skillland-io/skill-validator"
+  ],
+  "items": [
+    {
+      "title": "heygen-com/hyperframes",
+      "summary": "用 HTML/CSS/JS 编写时间轴与动效，渲染成 MP4；可在 Studio 预览，也可让 Codex 协作编辑。",
+      "why_it_matters": "最适合把已经跑通的「关键帧＋代码合成」做成可重复改字、节奏和特效的工程；它不替代生成式视频模型。",
+      "category": "创意工具",
+      "tags": [
+        "视频",
+        "Codex",
+        "HTML"
+      ],
+      "source_name": "GitHub",
+      "source_url": "https://github.com/heygen-com/hyperframes",
+      "image_url": null,
+      "published_at": null,
+      "evidence": "strong",
+      "extra": {
+        "repo": "heygen-com/hyperframes",
+        "github_stars": 104017,
+        "stars_growth": "+1923（GitHub 今日栏）",
+        "trend_signal": "GitHub Trending 日榜首位",
+        "signal_url": "https://github.com/trending",
+        "language": "TypeScript"
+      }
+    },
+    {
+      "title": "gnawbit/tabretake",
+      "summary": "用可编辑 JSON 保存网页操作，借助 Playwright 和 FFmpeg 导出可重复录制的演示、GIF 或竖屏视频。",
+      "why_it_matters": "网页界面改版后可以重跑录制，不用从头手工走一遍；适合项目 README 和定期展示。",
+      "category": "创意工具",
+      "tags": [
+        "录屏",
+        "Playwright",
+        "Skill"
+      ],
+      "source_name": "GitHub",
+      "source_url": "https://github.com/gnawbit/tabretake",
+      "image_url": null,
+      "published_at": null,
+      "evidence": "moderate",
+      "extra": {
+        "repo": "gnawbit/tabretake",
+        "github_stars": 125,
+        "stars_growth": null,
+        "trend_signal": "Show HN 首页，39 分（采样）",
+        "signal_url": "https://news.ycombinator.com/item?id=50890206",
+        "language": null
+      }
+    },
+    {
+      "title": "skillland-io/skill-validator",
+      "summary": "检查 Claude Code、Codex、Cursor 的 SKILL.md；每条规则附对应官方来源。",
+      "why_it_matters": "适合给自建技能库加提交前检查。它验证结构和规则，不证明迁移比对的结论正确；CodeBuddy 未列为支持目标。",
+      "category": "Agent Skill",
+      "tags": [
+        "静态检查",
+        "Codex",
+        "技能库"
+      ],
+      "source_name": "GitHub",
+      "source_url": "https://github.com/skillland-io/skill-validator",
+      "image_url": null,
+      "published_at": null,
+      "evidence": "moderate",
+      "extra": {
+        "repo": "skillland-io/skill-validator",
+        "github_stars": 30,
+        "stars_growth": null,
+        "trend_signal": "Show HN 首页，25 分（采样）",
+        "signal_url": "https://news.ycombinator.com/item?id=50889337",
+        "language": null
+      }
+    },
+    {
+      "title": "Gradiated/grad",
+      "summary": "把小模型后训练、评估和部署接到同一套 CLI/SDK，部分训练可导出 LoRA。",
+      "why_it_matters": "可拿公开样例试任务专用模型。项目说明默认训练权重更新在云 GPU，并非离线内网训练方案。",
+      "category": "模型工具",
+      "tags": [
+        "后训练",
+        "LoRA",
+        "SDK"
+      ],
+      "source_name": "GitHub",
+      "source_url": "https://github.com/Gradiated/grad",
+      "image_url": null,
+      "published_at": null,
+      "evidence": "strong",
+      "extra": {
+        "repo": "Gradiated/grad",
+        "github_stars": 491,
+        "stars_growth": null,
+        "trend_signal": "Show HN 首页首位，140 分（采样）",
+        "signal_url": "https://news.ycombinator.com/item?id=50893397",
+        "language": null
+      }
+    },
+    {
+      "title": "banmu123/BrewPing",
+      "summary": "在同一局域网从手机查看和控制 Mac/Windows 上的 Codex CLI 等编码代理。",
+      "why_it_matters": "和手机看 Mac 上任务的需求贴近；Android 目前有源码但无正式安装包，不等于能接续 Codex 桌面原会话，先在可信局域网验证。",
+      "category": "开发工具",
+      "tags": [
+        "macOS",
+        "Android",
+        "Codex CLI"
+      ],
+      "source_name": "GitHub",
+      "source_url": "https://github.com/banmu123/BrewPing",
+      "image_url": null,
+      "published_at": null,
+      "evidence": "moderate",
+      "extra": {
+        "repo": "banmu123/BrewPing",
+        "github_stars": 93,
+        "stars_growth": null,
+        "trend_signal": "DevHunt 当日开发工具简报收录；不是新版本证据",
+        "signal_url": "https://devhunt.org/news/2026-12-14",
+        "language": null
+      }
+    },
+    {
+      "title": "abhinavxd/libredesk",
+      "summary": "将自托管客服收件箱、工单等功能打包成单一可执行程序。",
+      "why_it_matters": "适合想自己管理客服数据的小团队；单可执行文件不等于无需数据库或邮件服务。",
+      "category": "自托管",
+      "tags": [
+        "工单",
+        "Go",
+        "客服"
+      ],
+      "source_name": "GitHub",
+      "source_url": "https://github.com/abhinavxd/libredesk",
+      "image_url": null,
+      "published_at": null,
+      "evidence": "strong",
+      "extra": {
+        "repo": "abhinavxd/libredesk",
+        "github_stars": 4920,
+        "stars_growth": "+773（GitHub 今日栏）",
+        "trend_signal": "GitHub Trending 日榜第三位",
+        "signal_url": "https://github.com/trending",
+        "language": "Go"
+      }
+    },
+    {
+      "title": "bbodi/pomarlang",
+      "summary": "小型系统编程语言，尝试用线性所有权、显式 arena 和调用处的可变标记让内存行为更直观。",
+      "why_it_matters": "值得对比 Rust 的生命周期和 C 的手动内存管理；先把它当语言设计实验。",
+      "category": "编程语言",
+      "tags": [
+        "系统编程",
+        "内存管理",
+        "编译器"
+      ],
+      "source_name": "GitHub",
+      "source_url": "https://github.com/bbodi/pomarlang",
+      "image_url": null,
+      "published_at": null,
+      "evidence": "moderate",
+      "extra": {
+        "repo": "bbodi/pomarlang",
+        "github_stars": null,
+        "stars_growth": null,
+        "trend_signal": "Show HN 首页，52 分、61 条评论（采样）",
+        "signal_url": "https://news.ycombinator.com/item?id=50891170",
+        "language": null
+      }
+    },
+    {
+      "title": "JustDashboard/Just-Dashboard",
+      "summary": "给单台 Linux 机器提供自托管面板，用一个界面管理 Docker、代理、证书、备份等。",
+      "why_it_matters": "比拼装多个管理入口省事；管理面权限集中，先用隔离环境试，不直接放到公网或生产机。",
+      "category": "自托管",
+      "tags": [
+        "Linux",
+        "Docker",
+        "运维"
+      ],
+      "source_name": "GitHub",
+      "source_url": "https://github.com/JustDashboard/Just-Dashboard",
+      "image_url": null,
+      "published_at": null,
+      "evidence": "moderate",
+      "extra": {
+        "repo": "JustDashboard/Just-Dashboard",
+        "github_stars": 130,
+        "stars_growth": null,
+        "trend_signal": "Show HN 首页，35 分（采样）",
+        "signal_url": "https://news.ycombinator.com/item?id=50885345",
+        "language": null
+      }
+    },
+    {
+      "title": "MaroShim/LionSQL",
+      "summary": "v0.97.0 提供单文件数据库服务器，可走 PostgreSQL PGWire 和 SQL Server TDS 两种连接协议。",
+      "why_it_matters": "值得做客户端连接和方言测试；双协议不代表存储过程、驱动行为或事务语义能无缝替换。",
+      "category": "数据库",
+      "tags": [
+        "SQL",
+        "Go",
+        "单机"
+      ],
+      "source_name": "GitHub",
+      "source_url": "https://github.com/MaroShim/LionSQL",
+      "image_url": null,
+      "published_at": null,
+      "evidence": "moderate",
+      "extra": {
+        "repo": "MaroShim/LionSQL",
+        "github_stars": null,
+        "stars_growth": null,
+        "trend_signal": "官网列出 12 月 14 日 v0.97.0，亦登 Show HN",
+        "signal_url": "https://news.ycombinator.com/item?id=50889315",
+        "language": "Go"
+      }
+    },
+    {
+      "title": "Clackety",
+      "summary": "给网页输入加机械键盘音效，可先在官方交互页面试听。",
+      "why_it_matters": "适合给打字练习、小游戏做可选反馈；默认不播放更适合办公网页。",
+      "category": "创意工具",
+      "tags": [
+        "Web Audio",
+        "前端",
+        "交互"
+      ],
+      "source_name": "项目官网",
+      "source_url": "https://clackety.hunvreus.workers.dev/",
+      "image_url": null,
+      "published_at": null,
+      "evidence": "moderate",
+      "extra": {
+        "repo": null,
+        "github_stars": null,
+        "stars_growth": null,
+        "trend_signal": "Show HN 首页，46 分（采样）",
+        "signal_url": "https://news.ycombinator.com/item?id=50888820",
+        "language": null,
+        "official_url": "https://clackety.hunvreus.workers.dev/"
+      }
+    },
+    {
+      "title": "Laser Grid",
+      "summary": "用镜子和传送门引导光束解谜，可直接在浏览器玩。",
+      "why_it_matters": "规则容易上手，又能练路径规划；比只看技术演示更能直观看出机制是否有趣。",
+      "category": "浏览器游戏",
+      "tags": [
+        "逻辑谜题",
+        "浏览器",
+        "独立开发"
+      ],
+      "source_name": "项目官网",
+      "source_url": "https://lasergrid.app/",
+      "image_url": null,
+      "published_at": null,
+      "evidence": "strong",
+      "extra": {
+        "repo": null,
+        "github_stars": null,
+        "stars_growth": null,
+        "trend_signal": "Show HN 首页，173 分、107 条评论（采样）",
+        "signal_url": "https://news.ycombinator.com/item?id=50854572",
+        "language": null,
+        "official_url": "https://lasergrid.app/"
+      }
+    }
+  ]
+}
