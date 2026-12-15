@@ -1,0 +1,214 @@
+{
+  "schema_version": 1,
+  "channel": "frontier",
+  "date": "2026-12-16",
+  "generated_at": "2026-12-15T23:57:59.492Z",
+  "title": "每日前沿简报",
+  "summary": "Apple 智能在中国推出首批功能，OpenAI 继续向 Plus 推出合并的 Chat 与 Work 体验。GitHub 开始把代码评审所需的可验证证据放进 PR。美国批准多癌种血检，但过半癌症未被检出，临床价值还得区分检测表现与死亡率获益。",
+  "items": [
+    {
+      "title": "Apple 智能在中国大陆推出首批功能，部分入口接入千问",
+      "summary": "苹果随 iOS 27.3、iPadOS 27.3 和 macOS 27.3 推出写作、翻译和照片等功能。Siri、写作工具和视觉智能的部分体验可接入千问，和苹果自己的模型并存。",
+      "why_it_matters": "M1 及后续芯片的 Mac 在支持范围内，但要核对系统及 Siri、设备语言；这不是此前演示的下一代 Siri 全部上线。",
+      "category": "CHINA",
+      "tags": [
+        "Apple",
+        "千问",
+        "端侧AI"
+      ],
+      "source_name": "Apple 中国",
+      "source_url": "https://www.apple.com.cn/newsroom/2026/12/apple-intelligence-features-are-available-to-users-in-china/",
+      "image_url": null,
+      "published_at": null,
+      "evidence": "strong",
+      "extra": {}
+    },
+    {
+      "title": "FDA 批准首款多癌种血液筛查：检出率仍是关键限制",
+      "summary": "美国 FDA 批准处方检测 Galleri，用于尚未因疑似癌症接受评估的 50 岁及以上成人。PATHFINDER 2 和 NHS-Galleri 所报检出率分别为 35% 和 31.6%，特异度分别为 99.85% 和 99.74%；不同癌种和分期差异明显。",
+      "why_it_matters": "获批和检出不等于证明降低癌症死亡率。阴性不能排除癌症，也不能把它当作常规筛查的替代品。",
+      "category": "MEDICINE",
+      "tags": [
+        "癌症筛查",
+        "液体活检",
+        "FDA"
+      ],
+      "source_name": "FDA",
+      "source_url": "https://www.fda.gov/news-events/press-announcements/first-fda-approval-multi-cancer-detection-blood-test-adults-aged-50-and-older",
+      "image_url": null,
+      "published_at": null,
+      "evidence": "strong",
+      "extra": {}
+    },
+    {
+      "title": "ChatGPT 的 Chat 与 Work 合并体验向 Plus 逐步开放",
+      "summary": "OpenAI 更新帮助文档，说明合并体验正分批推给 Plus 网页、手机与桌面；各账号看到的界面可能不同。文档将已合并的界面、独立 Work 及 Codex 的选模规则分开说明。",
+      "why_it_matters": "这次变化是入口和使用体验，不意味着所有 Plus 同时开通，也不能照搬文档中专门针对 Pro 的额度规则。",
+      "category": "AI",
+      "tags": [
+        "ChatGPT",
+        "Work",
+        "Codex"
+      ],
+      "source_name": "OpenAI 帮助中心",
+      "source_url": "https://help-lb.openai.com/en/articles/20001275-chatgpt-work-and-codex",
+      "image_url": null,
+      "published_at": null,
+      "evidence": "strong",
+      "extra": {}
+    },
+    {
+      "title": "GitHub PR 可直接附上界面演示、验证证据和变更图",
+      "summary": "Pull Request Artifacts 在 github.com 公开预览。PR 的专用页签可集中展示截图、视频和交互说明，GitHub Actions 或其他受支持的自动化可以发布。",
+      "why_it_matters": "对迁移和一致性评审，最有价值的是把脱敏前后对照、测试结果和断言放在同一个 PR 里，而非散落在聊天里；未确认内网产品同样支持。",
+      "category": "TECH",
+      "tags": [
+        "GitHub",
+        "PR",
+        "评审"
+      ],
+      "source_name": "GitHub Changelog",
+      "source_url": "https://blog.github.com/changelog/2026-12-15-pull-request-artifacts-public-preview/",
+      "image_url": null,
+      "published_at": null,
+      "evidence": "strong",
+      "extra": {}
+    },
+    {
+      "title": "中国 11 月工业增加值同比增长 4.6%，社零增长 0.5%",
+      "summary": "国家统计局公布 11 月规模以上工业增加值增长 4.6%、服务业生产指数增长 4.3%、社会消费品零售总额增长 0.5%，均为同比。1–11 月固定资产投资同比下降 8.9%。",
+      "why_it_matters": "生产和消费的修复力度不一。单月同比和累计同比不可直接比较变化斜率；社零也不等于整体服务消费。",
+      "category": "MACRO",
+      "tags": [
+        "中国",
+        "工业",
+        "消费"
+      ],
+      "source_name": "国家统计局",
+      "source_url": "https://www.stats.gov.cn/sj/zxfb/202612/t20261215_1966084.html",
+      "image_url": null,
+      "published_at": null,
+      "evidence": "strong",
+      "extra": {}
+    },
+    {
+      "title": "美国 11 月 PPI 环比下跌 0.1%，服务端价格反升",
+      "summary": "美国劳工统计局公布，最终需求 PPI 经季调环比下降 0.1%、同比上涨 5.7%。货物价格环比下降 1.4%，服务上涨 0.5%；剔除食品、能源和贸易服务的指标仍上涨 0.4%。",
+      "why_it_matters": "能源拖低总指标，不代表上游价格压力普遍消退。应和服务及剔除波动项指标一起看，不直接推导下一次利率决定。",
+      "category": "MACRO",
+      "tags": [
+        "美国",
+        "PPI",
+        "通胀"
+      ],
+      "source_name": "美国劳工统计局",
+      "source_url": "https://www.bls.gov/news.release/ppi.htm",
+      "image_url": null,
+      "published_at": null,
+      "evidence": "strong",
+      "extra": {}
+    },
+    {
+      "title": "美国 FDA 批准重度干燥综合征的靶向治疗",
+      "summary": "FDA 批准 ianalumab-bdux（Khondaya）用于重度干燥综合征成人。两项试验在 48 周评估疾病活动度，FDA 描述重度患者多个器官系统的活动度下降。",
+      "why_it_matters": "给重度系统性患者增加一种选择，但不是普通眼干口干的用药依据。公告列出注射反应、白细胞减少和感染风险。",
+      "category": "MEDICINE",
+      "tags": [
+        "干燥综合征",
+        "免疫",
+        "FDA"
+      ],
+      "source_name": "FDA",
+      "source_url": "https://www.fda.gov/news-events/press-announcements/fda-approves-first-treatment-severe-sjogrens-disease-chronic-autoimmune-condition",
+      "image_url": null,
+      "published_at": null,
+      "evidence": "strong",
+      "extra": {}
+    },
+    {
+      "title": "Copilot 云任务能直接打开运行中的应用供验收",
+      "summary": "GitHub 为 Copilot 云沙箱加入文件浏览、终端和端口转发等能力；用户可在外部浏览器访问任务正在运行的网页或 API，端口转发分阶段开放。另有面向私有网络的接入能力。",
+      "why_it_matters": "与只看代理生成的截图相比，交互预览更容易发现回归；涉及企业网络时要单独审查资源权限，不能当成离线或本地方案。",
+      "category": "AI",
+      "tags": [
+        "Copilot",
+        "云沙箱",
+        "验收"
+      ],
+      "source_name": "GitHub Changelog",
+      "source_url": "https://blog.github.com/changelog/2026-12-15-new-ways-to-build-and-test-with-copilot-in-the-cloud/",
+      "image_url": null,
+      "published_at": null,
+      "evidence": "strong",
+      "extra": {}
+    },
+    {
+      "title": "研究尝试用废锂电池自身的残余电能简化回收",
+      "summary": "论文提出用原位焦耳热促进电极材料回收。在其试验条件下，特定电压下锂、钴浸出效率接近 99%。",
+      "why_it_matters": "材料浸出率不是整条工艺回收率或经济收益；混合电池批次的热安全、连续生产和能耗仍需验证。",
+      "category": "TECH",
+      "tags": [
+        "锂电回收",
+        "材料",
+        "工艺"
+      ],
+      "source_name": "Nature Chemical Engineering",
+      "source_url": "https://www.nature.com/articles/s44286-026-00480-2",
+      "image_url": null,
+      "published_at": null,
+      "evidence": "moderate",
+      "extra": {}
+    },
+    {
+      "title": "GitHub Noodles 把需求、原型和 Issue 放在一个协作空间",
+      "summary": "技术预览提供共享 Markdown、可点击原型、白板和清单，清单可转为 Issues。项目还公布本地代理的 MCP 和技能接入口；当前需候补，部分 AI 功能消耗 GitHub AI Credits。",
+      "why_it_matters": "对需要从需求说明追到变更和验收的团队有参考价值，暂不适合押注为现有内部协作流程的替代品。",
+      "category": "AI",
+      "tags": [
+        "GitHub",
+        "协作",
+        "MCP"
+      ],
+      "source_name": "GitHub Changelog",
+      "source_url": "https://blog.github.com/changelog/2026-12-15-github-noodles-in-technical-preview/",
+      "image_url": null,
+      "published_at": null,
+      "evidence": "strong",
+      "extra": {}
+    },
+    {
+      "title": "英国劳动力统计：工资单就业近月基本持平，常规工资增速放慢",
+      "summary": "ONS 12 月公报显示，8–10 月工资单就业人数同比少 7.9 万；调查估计的就业率较上一季度回升，失业率回落。统计机构提示部分工资处理变动可能使近期工资增速略低估。",
+      "why_it_matters": "工资单和抽样调查的信号并不完全一致，这是读英国需求和薪资压力时的重要限制。",
+      "category": "MACRO",
+      "tags": [
+        "英国",
+        "就业",
+        "工资"
+      ],
+      "source_name": "英国国家统计局",
+      "source_url": "https://www.ons.gov.uk/employmentandlabourmarket/peopleinwork/employmentandemployeetypes/bulletins/uklabourmarket/december2026",
+      "image_url": null,
+      "published_at": null,
+      "evidence": "strong",
+      "extra": {}
+    },
+    {
+      "title": "Boost 1.93 新增跨编译器的固定 128 位整数",
+      "summary": "Boost.Int128 提供有符号和无符号 128 位整数，适用 C++14 及以上，支持包括 MSVC 在内的编译器，也是仅用头文件的库。平台有原生支持时可利用原生算术。",
+      "why_it_matters": "适用于需要固定宽度和跨平台一致的整数运算。金融金额若需要小数位、舍入与溢出规则，仍需另外建模和测试。",
+      "category": "OPEN_SOURCE",
+      "tags": [
+        "C++",
+        "Boost",
+        "整数"
+      ],
+      "source_name": "Boost",
+      "source_url": "https://www.boost.org/news/boostint128-is-available-in-boost-193/",
+      "image_url": null,
+      "published_at": null,
+      "evidence": "strong",
+      "extra": {}
+    }
+  ]
+}
