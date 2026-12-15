@@ -1,0 +1,222 @@
+{
+  "schema_version": 1,
+  "channel": "frontier",
+  "date": "2026-12-15",
+  "generated_at": "2026-12-15T00:02:22.317Z",
+  "title": "每日前沿简报",
+  "summary": "DeepSeek 发布 V4.1 Flash 1214，把重点放到长任务的完成率与总耗时；证监会把行业 AI 安全应用列入制度建设方向。两项临床随机试验分别为膀胱癌 BCG 替代方案和急诊高钾短期降钾提供了直接比较，也都留下了清楚的适用边界。",
+  "items": [
+    {
+      "title": "DeepSeek V4.1 Flash 更新：同一 API 名称切到 1214",
+      "summary": "DeepSeek 12 月 14 日将网页、App 和公开 API 的 V4.1 Flash 升级为 1214，调用名与定价不变，并公开权重。厂商将部分端到端耗时改善归因于并行工具调用，在 Claude Code 框架下报告 Terminal-Bench 4.1 得分 61.1。",
+      "why_it_matters": "公开版不代表内网已部署，也不能拿 4.1 分数与此前 2.1 直接比。若内网候选版可用，先固定 CodeBuddy 环境，用多文件任务比较成功率和总耗时。",
+      "category": "AI",
+      "tags": [
+        "DeepSeek",
+        "Agent",
+        "编码"
+      ],
+      "source_name": "DeepSeek API 更新日志",
+      "source_url": "https://api-docs.deepseek.com/updates/#deepseek-v41-flash-1214-update",
+      "image_url": null,
+      "published_at": null,
+      "evidence": "moderate",
+      "extra": {
+        "weights": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214"
+      }
+    },
+    {
+      "title": "证监会：研究跨部委投融资改革机制，完善行业 AI 应用规则",
+      "summary": "12 月 14 日证监会会议提出研究建立投融资综合改革跨部委推进机制、推动长期考核，并完善行业 AI 安全应用制度和资本市场基础设施防护。文中也提到 REITs 扩围和推进相关监管条例。",
+      "why_it_matters": "对登记结算系统，后续可重点看 AI 上线、审计留痕、生产权限等是否被具体规则覆盖；这是工作部署，不是即刻生效的技术标准。",
+      "category": "CHINA",
+      "tags": [
+        "证监会",
+        "登记结算",
+        "AI治理"
+      ],
+      "source_name": "证监会",
+      "source_url": "https://www.csrc.gov.cn/csrc/c100028/c7677230/content.shtml",
+      "image_url": null,
+      "published_at": null,
+      "evidence": "strong",
+      "extra": {}
+    },
+    {
+      "title": "膀胱癌随机Ⅲ期：Tokyo BCG 达到预设非劣标准",
+      "summary": "1000 人入组、984 人符合条件，中位随访 4.6 年。Tokyo 株对比 BCG live 的高等级无复发生存 HR 为 0.82（95.8% CI 0.63–1.08），达到预设非劣标准；皮内预免疫无额外获益。",
+      "why_it_matters": "在 BCG 供应紧张时支持评估替代株，但非劣不是更优；Tokyo 株组 3–4 级不良事件为 10.8%，对照为 6.4%，需同时看耐受性与当地可及性。",
+      "category": "MEDICINE",
+      "tags": [
+        "膀胱癌",
+        "Ⅲ期",
+        "随机试验"
+      ],
+      "source_name": "JAMA",
+      "source_url": "https://jamanetwork.com/journals/jama/article-abstract/2858037",
+      "image_url": null,
+      "published_at": null,
+      "evidence": "strong",
+      "extra": {
+        "trial": "NCT03091660"
+      }
+    },
+    {
+      "title": "急诊高钾随机试验：联合疗法降钾更快，临床结局仍待验证",
+      "summary": "13 家法国急诊的开放标签随机研究纳入 410 名成人。60 分钟平均降钾为联合组 1.3、胰岛素葡萄糖组 1.1、沙丁胺醇组 0.8 mEq/L。",
+      "why_it_matters": "补上了常用方案的直接比较，但主要终点是短时实验室值，不能据此推定心律失常、死亡或住院结局改善。",
+      "category": "MEDICINE",
+      "tags": [
+        "高钾血症",
+        "急诊",
+        "随机试验"
+      ],
+      "source_name": "JAMA Internal Medicine",
+      "source_url": "https://jamanetwork.com/journals/jamainternalmedicine/article-abstract/2857987",
+      "image_url": null,
+      "published_at": null,
+      "evidence": "strong",
+      "extra": {}
+    },
+    {
+      "title": "日本央行短观：大企业景气改善，对明年一季度较谨慎",
+      "summary": "12 月大型制造业景气 DI 从 24 升至 27，大型非制造业从 35 升至 36。受访企业对 2027 年 3 月相应预计为 23 和 31。",
+      "why_it_matters": "当期改善与前瞻转弱同时出现。DI 衡量受访者乐观与悲观比例之差，不是产出增长率，也不是利率决定。",
+      "category": "MACRO",
+      "tags": [
+        "日本",
+        "央行",
+        "景气"
+      ],
+      "source_name": "日本银行",
+      "source_url": "https://www.boj.or.jp/en/statistics/tk/yoshi/tk2612.htm",
+      "image_url": null,
+      "published_at": null,
+      "evidence": "strong",
+      "extra": {}
+    },
+    {
+      "title": "锂电干法负极尝试改用无氟聚乙烯粘结剂",
+      "summary": "研究在热辊压中让聚乙烯形成约 20 纳米纤维，2.5% 质量分数即可制得具有机械稳定性的石墨电极；作者在样品上报告循环稳定性改善。",
+      "why_it_matters": "把常见聚合物变成可用的干法粘结剂，比单纯换料多走了一步；量产成本、良率和整电芯长期稳定性尚待验证。",
+      "category": "TECH",
+      "tags": [
+        "锂电池",
+        "制造",
+        "聚乙烯"
+      ],
+      "source_name": "National Science Review",
+      "source_url": "https://doi.org/10.1093/nsr/nwag754",
+      "image_url": null,
+      "published_at": null,
+      "evidence": "moderate",
+      "extra": {}
+    },
+    {
+      "title": "嫦娥六号部分矿物颗粒检出分子水",
+      "summary": "研究用微尺度核磁比较嫦娥五号、六号与阿波罗 11 号斜长石颗粒，月球正面样品主要检出羟基，而六号部分颗粒还检出分子水。分子水形态约占这些颗粒所测氢的 5%。",
+      "why_it_matters": "关键是区分水分子与羟基。作者提出辐照形成的矿物缺陷有助于把水留在局部，尚不能据此估计月背水储量。",
+      "category": "TECH",
+      "tags": [
+        "嫦娥六号",
+        "月壤",
+        "核磁"
+      ],
+      "source_name": "National Science Review",
+      "source_url": "https://doi.org/10.1093/nsr/nwag776",
+      "image_url": null,
+      "published_at": null,
+      "evidence": "moderate",
+      "extra": {}
+    },
+    {
+      "title": "NVIDIA SoloSpec：同一模型先并行起草，再逐步验证",
+      "summary": "NVIDIA 公开适配 DiffusionGemma 的 LoRA：启用适配器时并行预测候选，关闭后由同一解码器按顺序验证。发布包是与指定 NVFP4 底座配合的适配器，不是一套新基础模型。",
+      "why_it_matters": "减少另备草稿模型的需求。实际收益仍取决于运行时、硬件和请求形态，厂商研究数据不能直接外推到现有推理服务器。",
+      "category": "AI",
+      "tags": [
+        "推理加速",
+        "LoRA",
+        "SGLang"
+      ],
+      "source_name": "NVIDIA 模型卡",
+      "source_url": "https://huggingface.co/nvidia/diffusiongemma-26B-A4B-it-NVFP4-SoloSpec",
+      "image_url": null,
+      "published_at": null,
+      "evidence": "moderate",
+      "extra": {}
+    },
+    {
+      "title": "Aleph Alpha 开放英德双语小型 MoE",
+      "summary": "Bienenelfe-Mini 模型卡披露 119 亿总参数、每 token 激活约 6.5 亿，并提供开放权重。官方 vLLM 用法需要额外的模型插件。",
+      "why_it_matters": "低激活量不意味着部署只需装入 6.5 亿参数，也不能假定中文能力足以替换现有内网模型。可当作小 MoE 和长上下文工程的参照。",
+      "category": "AI",
+      "tags": [
+        "MoE",
+        "开放权重",
+        "vLLM"
+      ],
+      "source_name": "Aleph Alpha 模型卡",
+      "source_url": "https://huggingface.co/Aleph-Alpha/Bienenelfe-Mini",
+      "image_url": null,
+      "published_at": null,
+      "evidence": "moderate",
+      "extra": {}
+    },
+    {
+      "title": "工信部部署制造业 AI、算力网与中试平台",
+      "summary": "12 月 14 日发布的会议消息提出推进算力网等重大工程、布局国家级制造业中试平台，并梯度培育智能工厂。同步提到治理中小企业回款难及整治低质量竞争。",
+      "why_it_matters": "看点是把试验验证和工厂改造放在一起；接下来要看专项试点名单、建设标准与预算，不能把部署当成已落地项目。",
+      "category": "CHINA",
+      "tags": [
+        "工信部",
+        "算力",
+        "智能制造"
+      ],
+      "source_name": "工业和信息化部",
+      "source_url": "https://hunca.miit.gov.cn/xwdt/xydt/art/2026/art_99c4a55c653844e8909542457658752d.html",
+      "image_url": null,
+      "published_at": null,
+      "evidence": "strong",
+      "extra": {}
+    },
+    {
+      "title": "12 月上旬生产资料价格：19 涨、24 跌",
+      "summary": "国家统计局监测的 50 种重要生产资料，相比 11 月下旬有 19 种涨、24 种跌、7 种持平。上期是 7 涨、41 跌、2 平，下跌品种有所收窄。",
+      "why_it_matters": "这是流通环节的旬度扩散信号，不是出厂价格，也不是 PPI 回升的直接证明。",
+      "category": "MACRO",
+      "tags": [
+        "国家统计局",
+        "工业品价格",
+        "中国"
+      ],
+      "source_name": "国家统计局",
+      "source_url": "https://www.stats.gov.cn/sj/zxfbhjd/202612/t20261214_1966062.html",
+      "image_url": null,
+      "published_at": null,
+      "evidence": "strong",
+      "extra": {
+        "comparison_source": "https://www.stats.gov.cn/xxgk/sjfb/zxfb2020/202612/t20261203_1966001.html"
+      }
+    },
+    {
+      "title": "hf-s3ream 用并行作业迁移 S3 数据到模型存储",
+      "summary": "Hugging Face 介绍了从 Amazon S3 向 Hugging Face Buckets 流式复制的开源工具：先枚举对象，再并行复制，结束后核对目标。官方迁移指南把它列为早期社区工具。",
+      "why_it_matters": "适合公开模型或训练数据的大规模迁移；真正落地要先算源端流量费用、抽检校验和权限，不应直接用于受限数据。",
+      "category": "OPEN_SOURCE",
+      "tags": [
+        "Hugging Face",
+        "S3",
+        "数据工程"
+      ],
+      "source_name": "Hugging Face",
+      "source_url": "https://huggingface.co/blog/hf-s3ream",
+      "image_url": null,
+      "published_at": null,
+      "evidence": "moderate",
+      "extra": {
+        "repo": "https://github.com/glutamatt/hf-s3ream"
+      }
+    }
+  ]
+}
