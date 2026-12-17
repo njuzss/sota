@@ -1,0 +1,218 @@
+{
+  "schema_version": 1,
+  "channel": "frontier",
+  "date": "2026-12-17",
+  "generated_at": "2026-12-17T08:01:57.365+08:00",
+  "title": "每日前沿简报",
+  "summary": "AI 创作开始强调局部可控：豆包邀测实时交互场景，Google 音乐模型可以改单段、换分轨。近五万人的老年女性试验没有发现轻量远程运动干预减少主要心血管事件。宏观方面，美国零售总额与剔除汽车汽油后的分项分化，英国核心和服务通胀持平。",
+  "items": [
+    {
+      "title": "豆包 Seed-World 开始邀测：单张图能变成实时可探索场景",
+      "summary": "火山方舟公开 Seed-World-1.0 接入文档。它以文字或单张首帧图开启场景，用户可以用键鼠、文字或拖拽影响接下来的音画；API 尚属邀测。",
+      "why_it_matters": "与一次生成整段视频不同，它适合边探索边取镜头。可以关注能否用于短片中的互动镜头，但目前不应当作随时可用的剪辑工具。",
+      "category": "AI",
+      "tags": [
+        "世界模型",
+        "视频",
+        "中国"
+      ],
+      "source_name": "火山方舟",
+      "source_url": "https://docs.volcengine.com/docs/ark/seed-world-1-0?lang=zh",
+      "image_url": null,
+      "published_at": null,
+      "evidence": "strong",
+      "extra": {}
+    },
+    {
+      "title": "Google Lyria 4 能改歌曲的一段，也能换掉单独乐器轨",
+      "summary": "Lyria 4 支持围绕自己的音频录音构建曲目、修改指定段落和替换乐器分轨。Google 列出的入口包括 Flow Music、AI Studio、Gemini API 和 Gemini App，具体开放条件取决于入口。",
+      "why_it_matters": "对短片配乐来说，可以保留满意的段落，只调人声、节奏或结尾；正式发布前仍要单独确认素材授权及使用条款。",
+      "category": "AI",
+      "tags": [
+        "音乐生成",
+        "分轨",
+        "剪辑"
+      ],
+      "source_name": "Google DeepMind",
+      "source_url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/lyria-4/",
+      "image_url": null,
+      "published_at": null,
+      "evidence": "strong",
+      "extra": {}
+    },
+    {
+      "title": "Sakana Code 发布：让编码工具和模型调度器一起优化",
+      "summary": "Sakana Code 搭配默认的 Fugu Max v2，后者把任务分给不同底层模型。厂商自测的 xhigh 组合在所列五项任务集平均解决率为 75.4%，平均成本的统计范围含六项基准，报每题 0.57 美元。",
+      "why_it_matters": "这比只比较模型名更接近日常工程选型。数字来自厂商和特定基准，不等于同条件击败最新版 Codex；其多模型路由也不意味着能在企业内网部署。",
+      "category": "AI",
+      "tags": [
+        "编码 Agent",
+        "模型路由",
+        "基准"
+      ],
+      "source_name": "Sakana AI",
+      "source_url": "https://sakana.ai/sakana-code-release/",
+      "image_url": null,
+      "published_at": null,
+      "evidence": "moderate",
+      "extra": {}
+    },
+    {
+      "title": "近 5 万名老年女性随机试验：远程活动干预未减少主要心血管事件",
+      "summary": "WHISH 将 49,331 名女性随机分组，平均约 80 岁。轻量远程干预小幅增加自报活动并减少久坐，但主要心血管事件年化率为 2.88% 对 2.92%，HR 0.99（95% CI 0.95–1.02）。",
+      "why_it_matters": "大样本仍没发现差异，回答的是这套低强度远程项目能否改善临床结局，不是所有锻炼是否有益。",
+      "category": "MEDICINE",
+      "tags": [
+        "随机试验",
+        "运动",
+        "心血管"
+      ],
+      "source_name": "JAMA Cardiology",
+      "source_url": "https://jamanetwork.com/journals/jamacardiology/fullarticle/2858071",
+      "image_url": null,
+      "published_at": null,
+      "evidence": "strong",
+      "extra": {}
+    },
+    {
+      "title": "美国 11 月零售额环比持平，剔除汽车与汽油后增长 0.7%",
+      "summary": "美国人口普查局公布零售及餐饮销售初值 7487 亿美元，环比约 0.0%，同比 6.2%。10 月环比修订为 0.3%；剔除汽车和汽油的 11 月销售额环比增长 0.7%。",
+      "why_it_matters": "总额与分项给出不同信号。金额未剔除价格变化，不能直接当作实际消费增速。",
+      "category": "MACRO",
+      "tags": [
+        "美国",
+        "零售",
+        "消费"
+      ],
+      "source_name": "美国人口普查局",
+      "source_url": "https://www.census.gov/retail/marts/www/marts_current.pdf",
+      "image_url": null,
+      "published_at": "2026-12-16T08:30:00-05:00",
+      "evidence": "strong",
+      "extra": {}
+    },
+    {
+      "title": "英国 11 月 CPI 同比 3.6%，核心与服务通胀未再降",
+      "summary": "英国国家统计局报告 CPI 同比 3.6%、核心 CPI 2.8%，均与 10 月相同。服务 CPI 同比仍为 3.7%；商品 CPI 从 3.5% 降到 3.4%。",
+      "why_it_matters": "价格压力仍有结构分化，不能把部分商品降温解读成通胀整体同步回落。",
+      "category": "MACRO",
+      "tags": [
+        "英国",
+        "通胀",
+        "服务价格"
+      ],
+      "source_name": "英国国家统计局",
+      "source_url": "https://www.ons.gov.uk/economy/inflationandpriceindices/bulletins/consumerpriceinflation/november2026",
+      "image_url": null,
+      "published_at": "2026-12-16T07:00:00Z",
+      "evidence": "strong",
+      "extra": {}
+    },
+    {
+      "title": "深交所列出稳市与科技直接融资的下一步工作",
+      "summary": "深交所公开党委会议部署，将加强 IPO、再融资和融资融券逆周期调节，并推动上市公司分红、回购和增持。另一项方向是建设适配科技创新规律的直接融资服务体系。",
+      "why_it_matters": "这是政策意图，不是已经落地的参数调整。后续真正影响业务设计的，是细则、适用范围、生效日期与交易所的配套通知。",
+      "category": "CHINA",
+      "tags": [
+        "资本市场",
+        "交易所",
+        "监管"
+      ],
+      "source_name": "深圳证券交易所",
+      "source_url": "https://www.szse.cn/aboutus/trends/news/t20261215_624427.html",
+      "image_url": null,
+      "published_at": null,
+      "evidence": "strong",
+      "extra": {}
+    },
+    {
+      "title": "工信部解读汽车操纵件新国标：关键操作不能全塞进屏幕",
+      "summary": "工信部发布 GB 4094—2026 的图解，涉及汽车操作件、指示器和信号装置的标志，以及部分关键操作的实体控制。国家标准平台给出的标准实施日为 2027 年 7 月 1 日，具体条款和车型另有过渡安排。",
+      "why_it_matters": "换挡、雨刷等操作能否在不找屏幕菜单时完成，是车机体验与安全共同关心的问题；不能把标准实施日理解为所有在售车型当天一律改完。",
+      "category": "CHINA",
+      "tags": [
+        "汽车",
+        "强制国标",
+        "人机交互"
+      ],
+      "source_name": "工业和信息化部",
+      "source_url": "https://www.miit.gov.cn/zwgk/zcjd/art/2026/art_5abaccae3cd7428a87b736c11539e190.html",
+      "image_url": null,
+      "published_at": null,
+      "evidence": "strong",
+      "extra": {
+        "standard_url": "https://std.samr.gov.cn/gb/search/gbDetailed?id=ofNG6PxOqmg%3D&mode=p"
+      }
+    },
+    {
+      "title": "为寻找类地系外行星，科学家先从远处观测地球",
+      "summary": "Nature 论文分析 NASA OSIRIS-APEX 在飞掠地球前拍到的高相位角光谱和图像，观察到海洋反光等随照明与视角变化的特征。用已知有海洋和大气的地球来校验对遥远行星光谱的解释。",
+      "why_it_matters": "同一颗行星从不同角度看会呈现不同信号；这项工作有助于选择观测几何，不是发现了另一颗宜居星球。",
+      "category": "TECH",
+      "tags": [
+        "天文",
+        "光谱",
+        "系外行星"
+      ],
+      "source_name": "Nature",
+      "source_url": "https://www.nature.com/articles/s41586-026-11395-6",
+      "image_url": null,
+      "published_at": null,
+      "evidence": "strong",
+      "extra": {}
+    },
+    {
+      "title": "电池基础模型研究提出把化学约束放进模型设计",
+      "summary": "Nature Computational Science 文章梳理 AI 电池研究，提出把化学先验写进模型结构，并学习可跨任务使用的多模态表示。这是研究路线提案，不是一款已经证明跨化学体系有效的模型。",
+      "why_it_matters": "比单纯追求更大数据或更大模型更值得关注的是：能否在新材料、少数据和跨实验条件中保持可验证的预测。",
+      "category": "TECH",
+      "tags": [
+        "电池",
+        "材料建模",
+        "研究观点"
+      ],
+      "source_name": "Nature Computational Science",
+      "source_url": "https://www.nature.com/articles/s43588-026-01101-x",
+      "image_url": null,
+      "published_at": null,
+      "evidence": "moderate",
+      "extra": {}
+    },
+    {
+      "title": "Claude Code 新增 MCP 事件订阅测试，修复中断恢复后的重复执行",
+      "summary": "2.1.349 为 Pro、Max、Ultra 提供需主动开启的 MCP 事件订阅测试，也修复崩溃后恢复会话时可能重复运行命令或编辑的问题。随后 2.1.350 的官方说明只写了可靠性修复。",
+      "why_it_matters": "事件订阅比不断轮询更适合等待外部状态，但不是所有服务器、套餐或无人值守环境都能用；关键任务仍应独立验证有没有实交付。",
+      "category": "AI",
+      "tags": [
+        "Claude Code",
+        "MCP",
+        "任务恢复"
+      ],
+      "source_name": "Anthropic",
+      "source_url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.349",
+      "image_url": null,
+      "published_at": null,
+      "evidence": "strong",
+      "extra": {
+        "follow_up": "https://github.com/anthropics/claude-code/releases/tag/v2.1.350"
+      }
+    },
+    {
+      "title": "LiteLLM 1.114.0 更新网关：流式计费与工具返回类型有修正",
+      "summary": "稳定版修复 Vertex 与 Gemini Interactions 透传流式调用的计费，并让 Chat 转 Responses 时的字符串工具返回值保持原类型。Terraform 的团队资源支持配置预算上限。",
+      "why_it_matters": "自建统一模型入口时，流式用量、工具类型与预算告警都可能影响真实运行。升级前可以用现有请求样本比较账单和结构化输出是否一致。",
+      "category": "OPEN_SOURCE",
+      "tags": [
+        "AI 网关",
+        "流式计费",
+        "预算"
+      ],
+      "source_name": "LiteLLM GitHub",
+      "source_url": "https://github.com/BerriAI/litellm/releases/tag/v1.114.0",
+      "image_url": null,
+      "published_at": null,
+      "evidence": "strong",
+      "extra": {}
+    }
+  ]
+}
