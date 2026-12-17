@@ -1,0 +1,290 @@
+{
+  "schema_version": 1,
+  "channel": "trending",
+  "date": "2026-12-17",
+  "generated_at": "2026-12-17T07:59:43.004+08:00",
+  "title": "Daily Trending Projects",
+  "summary": "今天最值得先试的是 Android 离线素材搜索、原生 Mac API 客户端、以及在写代码前先收集界面反馈的 MCP。GitHub 日榜还有 .NET IDE 和 Minecraft 的 Rust 重写，Show HN 则出现两个地图与音频实验。",
+  "top_picks": [
+    "sohamw03/media-search",
+    "Triplane/Relay",
+    "PostHog/tastelab"
+  ],
+  "items": [
+    {
+      "title": "sohamw03/media-search",
+      "summary": "在 Android 本机给照片、视频、音频和文档建语义索引，也可以按相似内容回找素材。",
+      "why_it_matters": "最贴合手机上找拍娃素材的需求：可先拿一个小目录测试中文描述和索引速度。Android 12 起；首次要下载约 462 MiB 模型，之后索引和搜索不联网。",
+      "category": "Android／照片管理",
+      "tags": [
+        "端侧 AI",
+        "相册",
+        "搜索"
+      ],
+      "source_name": "GitHub",
+      "source_url": "https://github.com/sohamw03/media-search",
+      "image_url": null,
+      "published_at": null,
+      "evidence": "moderate",
+      "extra": {
+        "repo": "sohamw03/media-search",
+        "github_stars": 2,
+        "stars_growth": null,
+        "trend_signal": "Show HN 新发布，榜单快照 8 票；小项目试用信号，不是装机量。",
+        "language": "Kotlin",
+        "official_url": "https://github.com/sohamw03/media-search",
+        "trend_url": "https://news.ycombinator.com/show"
+      }
+    },
+    {
+      "title": "Triplane/Relay",
+      "summary": "用 SwiftUI 写的原生 Mac API 客户端，有请求集合、环境变量、GraphQL、SSE 和 WebSocket。",
+      "why_it_matters": "比装一套重客户端更适合在 Mac 上临时查接口。可先导入一个脱敏 OpenAPI 集合，核对环境变量和鉴权；仅支持 macOS 26+，不是 UOS 客户端。",
+      "category": "macOS／开发工具",
+      "tags": [
+        "API",
+        "SwiftUI",
+        "本地工具"
+      ],
+      "source_name": "GitHub",
+      "source_url": "https://github.com/Triplane/Relay",
+      "image_url": null,
+      "published_at": null,
+      "evidence": "moderate",
+      "extra": {
+        "repo": "Triplane/Relay",
+        "github_stars": null,
+        "stars_growth": null,
+        "trend_signal": "Show HN 新发布，早期信号；官网已提供下载和功能文档。",
+        "language": "Swift",
+        "official_url": "https://relayhttp.com/",
+        "trend_url": "https://news.ycombinator.com/show"
+      }
+    },
+    {
+      "title": "PostHog/tastelab",
+      "summary": "本地网页加 MCP，把界面草图、交互或文案变体给人审，再把结构化反馈返回给编码助手。",
+      "why_it_matters": "适合页面先选方向再写代码。拿热榜插件的同一张卡片比较两三种行高和标签布局，比空谈‘更清晰’具体；不是自动可用性测试。",
+      "category": "AI／设计工作流",
+      "tags": [
+        "MCP",
+        "UI",
+        "交互原型"
+      ],
+      "source_name": "GitHub",
+      "source_url": "https://github.com/PostHog/tastelab",
+      "image_url": null,
+      "published_at": null,
+      "evidence": "moderate",
+      "extra": {
+        "repo": "PostHog/tastelab",
+        "github_stars": 281,
+        "stars_growth": null,
+        "trend_signal": "Show HN 新发布；GitHub 仓库快照已有 281 星，HN 讨论仍早期。",
+        "language": null,
+        "official_url": "https://github.com/PostHog/tastelab",
+        "trend_url": "https://news.ycombinator.com/show"
+      }
+    },
+    {
+      "title": "Zaneris/passenger",
+      "summary": "用 Avalonia 做的跨平台 .NET IDE，集成 Roslyn 编辑器、调试、Hot Reload、性能分析和 XAML 工具。",
+      "why_it_matters": "适合观察 .NET 开源 IDE 能否覆盖日常工作，不建议直接替换主力 IDE；Windows 专用设计器与调试功能不意味着 Linux 对等。",
+      "category": "开发工具／IDE",
+      "tags": [
+        ".NET",
+        "跨平台",
+        "调试"
+      ],
+      "source_name": "GitHub",
+      "source_url": "https://github.com/Zaneris/passenger",
+      "image_url": null,
+      "published_at": null,
+      "evidence": "strong",
+      "extra": {
+        "repo": "Zaneris/passenger",
+        "github_stars": 1877,
+        "stars_growth": "+521/GitHub Trending today",
+        "trend_signal": "GitHub 日榜；页面显示 521 stars today。",
+        "language": "C#",
+        "official_url": "https://github.com/Zaneris/passenger",
+        "trend_url": "https://github.com/trending"
+      }
+    },
+    {
+      "title": "horizon-rust/horizon",
+      "summary": "用 Rust 实现 Minecraft Java 版的兼容客户端和服务端，可尝试打开现有存档或连接兼容服务器。",
+      "why_it_matters": "很适合和喜欢《我的世界》的孩子看看 Rust 版本做了什么。需要已有正版 Java 版，不是网易版或基岩版替代品；先用存档副本。",
+      "category": "游戏／系统实验",
+      "tags": [
+        "Minecraft",
+        "Rust",
+        "桌面"
+      ],
+      "source_name": "GitHub",
+      "source_url": "https://github.com/horizon-rust/horizon",
+      "image_url": null,
+      "published_at": null,
+      "evidence": "strong",
+      "extra": {
+        "repo": "horizon-rust/horizon",
+        "github_stars": 14793,
+        "stars_growth": "+1040/GitHub Trending today",
+        "trend_signal": "GitHub 日榜；页面显示 1040 stars today。",
+        "language": "Rust",
+        "official_url": "https://github.com/horizon-rust/horizon",
+        "trend_url": "https://github.com/trending"
+      }
+    },
+    {
+      "title": "yazinsai/localgpt",
+      "summary": "iOS/Android 聊天客户端，通过扫码或服务器 URL 连接自己的 Ollama、llama.cpp、LM Studio 或 vLLM。",
+      "why_it_matters": "把模型放在可信的电脑上，手机当界面；并不在手机本机推理。先在可信网络试通，不为方便把未加鉴权的模型 API 暴露到公网。",
+      "category": "AI／移动端",
+      "tags": [
+        "自托管模型",
+        "Android",
+        "iOS"
+      ],
+      "source_name": "GitHub",
+      "source_url": "https://github.com/yazinsai/localgpt",
+      "image_url": null,
+      "published_at": null,
+      "evidence": "moderate",
+      "extra": {
+        "repo": "yazinsai/localgpt",
+        "github_stars": null,
+        "stars_growth": null,
+        "trend_signal": "Show HN 早期讨论，榜单快照 35 票、12 条评论。",
+        "language": null,
+        "official_url": "https://github.com/yazinsai/localgpt",
+        "trend_url": "https://news.ycombinator.com/show"
+      }
+    },
+    {
+      "title": "vmskonakanchi/stepci",
+      "summary": "本地逐步调试 GitHub Actions：在 Docker 中停在失败步骤，检查环境并回滚文件状态。",
+      "why_it_matters": "适合查脚本为什么只在 CI 失败。v0.1 不是完整 runner，矩阵、服务容器等要看支持范围；仅使用可信工作流和测试凭据。",
+      "category": "开发工具／CI",
+      "tags": [
+        "GitHub Actions",
+        "Docker",
+        "调试"
+      ],
+      "source_name": "GitHub",
+      "source_url": "https://github.com/vmskonakanchi/stepci",
+      "image_url": null,
+      "published_at": null,
+      "evidence": "moderate",
+      "extra": {
+        "repo": "vmskonakanchi/stepci",
+        "github_stars": null,
+        "stars_growth": null,
+        "trend_signal": "Show HN 新项目；作者提供可运行的失败示例和兼容表，关注度仍早期。",
+        "language": null,
+        "official_url": "https://github.com/vmskonakanchi/stepci",
+        "trend_url": "https://news.ycombinator.com/show"
+      }
+    },
+    {
+      "title": "push-in/pam",
+      "summary": "嵌入 PHP 8.5 的 C 运行时，把 Laravel 或普通 PHP 用于 HTTP 服务，也支持原生桌面和移动应用。",
+      "why_it_matters": "值得观察‘一套 PHP 做后端和桌面’的设计，而不是按作者单机跑分替换现有生产栈；先测目标平台的打包和常用依赖。",
+      "category": "运行时／跨平台",
+      "tags": [
+        "PHP",
+        "C",
+        "桌面"
+      ],
+      "source_name": "GitHub",
+      "source_url": "https://github.com/push-in/pam",
+      "image_url": null,
+      "published_at": null,
+      "evidence": "moderate",
+      "extra": {
+        "repo": "push-in/pam",
+        "github_stars": null,
+        "stars_growth": null,
+        "trend_signal": "Show HN 新帖；仓库公开多平台示例与作者测试。",
+        "language": null,
+        "official_url": "https://github.com/push-in/pam",
+        "trend_url": "https://news.ycombinator.com/show"
+      }
+    },
+    {
+      "title": "Lkkisme/winglide",
+      "summary": "Rust MCP 服务，用 Windows UI Automation 在后台操控支持的应用控件。",
+      "why_it_matters": "适合在 Windows 测试机上试记事本或计算器等普通桌面任务；README 显示部分 Excel、Electron 控件仍需要前台回退。不要拿来推断 Mac 或 UOS 能同样工作。",
+      "category": "Windows／桌面工具",
+      "tags": [
+        "MCP",
+        "Rust",
+        "辅助功能"
+      ],
+      "source_name": "GitHub",
+      "source_url": "https://github.com/Lkkisme/winglide",
+      "image_url": null,
+      "published_at": null,
+      "evidence": "moderate",
+      "extra": {
+        "repo": "Lkkisme/winglide",
+        "github_stars": null,
+        "stars_growth": null,
+        "trend_signal": "Show HN 新发布；仓库有逐应用测试记录，尚非普遍兼容。",
+        "language": "Rust",
+        "official_url": "https://github.com/Lkkisme/winglide",
+        "trend_url": "https://news.ycombinator.com/show"
+      }
+    },
+    {
+      "title": "Cloudburst Map",
+      "summary": "在真实地形地图上放一朵云，观察雨水沿地形汇流。",
+      "why_it_matters": "适合用来直观看分水岭与坡度，不含排水管网、土壤吸收等因素，不能用来估算家附近的暴雨风险。",
+      "category": "可视化／地理实验",
+      "tags": [
+        "地形",
+        "互动网页",
+        "地图"
+      ],
+      "source_name": "项目官网",
+      "source_url": "https://tactile.earth/cloudburst/",
+      "image_url": null,
+      "published_at": null,
+      "evidence": "moderate",
+      "extra": {
+        "repo": null,
+        "github_stars": null,
+        "stars_growth": null,
+        "trend_signal": "作者 Show HN 展示，榜单快照 64 票、12 条评论。",
+        "language": null,
+        "official_url": "https://tactile.earth/cloudburst/",
+        "trend_url": "https://news.ycombinator.com/item?id=50924255"
+      }
+    },
+    {
+      "title": "Undertone",
+      "summary": "用两台设备的扬声器和麦克风，在浏览器里做近距离离线文本传输实验。",
+      "why_it_matters": "能直观看到不用 Wi-Fi 或蓝牙也能传信号；距离、噪音和硬件差异很大，不把它当作可靠应急或保密通讯。",
+      "category": "实验／声音",
+      "tags": [
+        "声学",
+        "离线",
+        "浏览器"
+      ],
+      "source_name": "项目官网",
+      "source_url": "https://sparkyniner.github.io/undertone/",
+      "image_url": null,
+      "published_at": null,
+      "evidence": "moderate",
+      "extra": {
+        "repo": null,
+        "github_stars": null,
+        "stars_growth": null,
+        "trend_signal": "Show HN 快照 120 票、29 条评论，当日实验项目里讨论较多。",
+        "language": null,
+        "official_url": "https://sparkyniner.github.io/undertone/",
+        "trend_url": "https://news.ycombinator.com/item?id=50914988"
+      }
+    }
+  ]
+}
