@@ -1,0 +1,316 @@
+{
+  "schema_version": 1,
+  "channel": "trending",
+  "date": "2026-12-18",
+  "generated_at": "2026-12-18T00:02:35.970Z",
+  "title": "Daily Trending Projects",
+  "summary": "这期最值得看的是三种把工作留在原有工具里的做法：在 DeepSeek Harness 管并行会话，用 CLI 重现 3D 模型，在 SQL 客户端直接检查 App 数据。另有原生编辑器、终端应用和可审计的复古固件重做。",
+  "top_picks": [
+    "lukstei/dsh-plugins",
+    "wrong-nebula/sculta",
+    "Dotplane"
+  ],
+  "items": [
+    {
+      "title": "lukstei/dsh-plugins",
+      "summary": "在 DeepSeek Harness 的浏览器界面加看板、会话交接、并行任务状态、Git 审阅和 YAML 工作流。",
+      "why_it_matters": "把长会话交接和多任务等待状态做成看得见的界面。它是 DeepSeek Harness 插件，不是 CodeBuddy 通用插件。",
+      "category": "Developer tools",
+      "tags": [
+        "DeepSeek Harness",
+        "看板",
+        "工作流"
+      ],
+      "source_name": "GitHub",
+      "source_url": "https://github.com/lukstei/dsh-plugins",
+      "image_url": null,
+      "published_at": null,
+      "evidence": "moderate",
+      "extra": {
+        "repo": "lukstei/dsh-plugins",
+        "official_url": null,
+        "github_stars": null,
+        "stars_growth": null,
+        "language": null,
+        "trend_signal": "作者在 Show HN 展示插件套装；早期讨论。",
+        "signal_url": "https://news.ycombinator.com/item?id=50943885"
+      }
+    },
+    {
+      "title": "wrong-nebula/sculta",
+      "summary": "面向脚本和 Agent 的纯 Rust 无界面多边形建模工具，提供 CLI、WASM 和 MCP。",
+      "why_it_matters": "用代码生成可复现的模型，适合先试简单零件、道具和 3D 打印草模；不把 STEP 导出等同完整参数化 CAD。",
+      "category": "Creative tools",
+      "tags": [
+        "Rust",
+        "3D",
+        "CLI",
+        "MCP"
+      ],
+      "source_name": "GitHub",
+      "source_url": "https://github.com/wrong-nebula/sculta",
+      "image_url": null,
+      "published_at": null,
+      "evidence": "moderate",
+      "extra": {
+        "repo": "wrong-nebula/sculta",
+        "official_url": null,
+        "github_stars": null,
+        "stars_growth": null,
+        "language": "Rust",
+        "trend_signal": "近期维护者发布 0.4.7，提供 Linux、macOS 和 Windows 的原生 CLI/MCP 下载；近期仍在榜单出现。",
+        "signal_url": "https://github.com/wrong-nebula/sculta/releases"
+      }
+    },
+    {
+      "title": "Dotplane",
+      "summary": "将 SQL 编辑、数据库浏览、统计分析和向量检查做进同一客户端。",
+      "why_it_matters": "能在调试 App 时直接看 iOS 模拟器的 SQLite，或通过 ADB 查看可调试 Android 应用的快照；未核实 OceanBase、UOS 或内网部署兼容性。",
+      "category": "Database tools",
+      "tags": [
+        "SQL",
+        "SQLite",
+        "数据分析"
+      ],
+      "source_name": "项目官网",
+      "source_url": "https://dotplane.ai/app",
+      "image_url": null,
+      "published_at": null,
+      "evidence": "moderate",
+      "extra": {
+        "repo": null,
+        "official_url": "https://dotplane.ai/app",
+        "github_stars": null,
+        "stars_growth": null,
+        "language": null,
+        "trend_signal": "开发者登上 Show HN；本期是产品新发现，不代表大规模采用。",
+        "signal_url": "https://news.ycombinator.com/item?id=50944071"
+      }
+    },
+    {
+      "title": "rokartur/rscode",
+      "summary": "用 Rust 和 GPUI 重做 VS Code 的原生编辑器实现，近期 1.151.0.x 发布包含 macOS 和 Linux 构建。",
+      "why_it_matters": "值得对照观察原生界面和现有插件兼容度；Linux ARM64 有制品，不等于旧版 UOS 能跑，也不等于所有企业扩展兼容。",
+      "category": "Developer tools",
+      "tags": [
+        "Rust",
+        "GPUI",
+        "编辑器"
+      ],
+      "source_name": "GitHub",
+      "source_url": "https://github.com/rokartur/rscode",
+      "image_url": null,
+      "published_at": null,
+      "evidence": "moderate",
+      "extra": {
+        "repo": "rokartur/rscode",
+        "official_url": null,
+        "github_stars": null,
+        "stars_growth": null,
+        "language": "Rust",
+        "trend_signal": "12 月 17 日可见 1.151.0.3 的 Apple Silicon 构建制品；持续迭代。",
+        "signal_url": "https://github.com/rokartur/rscode/releases"
+      }
+    },
+    {
+      "title": "azakhary/humanoit",
+      "summary": "浏览器角色编辑器，覆盖身体和面部塑形、发丝修整、服装打版和布料模拟。",
+      "why_it_matters": "把几个本来要跨软件的角色制作步骤放进一个项目；桌面 Chrome/Edge 之外还需要本地 Companion，首次需下载素材和工具。",
+      "category": "Creative tools",
+      "tags": [
+        "3D",
+        "角色设计",
+        "Web"
+      ],
+      "source_name": "GitHub",
+      "source_url": "https://github.com/azakhary/humanoit",
+      "image_url": null,
+      "published_at": null,
+      "evidence": "moderate",
+      "extra": {
+        "repo": "azakhary/humanoit",
+        "official_url": null,
+        "github_stars": null,
+        "stars_growth": null,
+        "language": "JavaScript",
+        "trend_signal": "作者发布 Show HN，仓库公开了编辑、导出和本地运行说明。",
+        "signal_url": "https://news.ycombinator.com/item?id=50942393"
+      }
+    },
+    {
+      "title": "Whiteboard",
+      "summary": "面向大型变更的代码审阅工具，把语义 diff、流程图和变更证据关联起来。",
+      "why_it_matters": "适合观察如何先读清跨模块改动，再进具体文件；托管服务与开源 Desktop 不同，官方称自托管仍处 alpha。",
+      "category": "Developer tools",
+      "tags": [
+        "Code review",
+        "Diff",
+        "PR"
+      ],
+      "source_name": "项目官网",
+      "source_url": "https://whiteboard.build",
+      "image_url": null,
+      "published_at": null,
+      "evidence": "moderate",
+      "extra": {
+        "repo": null,
+        "official_url": "https://whiteboard.build",
+        "github_stars": null,
+        "stars_growth": null,
+        "language": null,
+        "trend_signal": "作者发布 Show HN；讨论聚焦超大 PR 的可审阅性。",
+        "signal_url": "https://news.ycombinator.com/item?id=50941287"
+      }
+    },
+    {
+      "title": "Matter Mail Terminal",
+      "summary": "Matter Mail 的终端客户端，含邮件处理、搜索、快速筛选、草稿和多账户。",
+      "why_it_matters": "Blitz 用方向键逐封处理积压。助手接入需开启，官方说明终端打开时外发仍要由用户按键确认。",
+      "category": "Productivity",
+      "tags": [
+        "TUI",
+        "邮件",
+        "键盘"
+      ],
+      "source_name": "项目官网",
+      "source_url": "https://mattermail.app/terminal",
+      "image_url": null,
+      "published_at": null,
+      "evidence": "moderate",
+      "extra": {
+        "repo": null,
+        "official_url": "https://mattermail.app/terminal",
+        "github_stars": null,
+        "stars_growth": null,
+        "language": null,
+        "trend_signal": "作者在 Show HN 发布桌面邮件客户端的终端移植。",
+        "signal_url": "https://news.ycombinator.com/item?id=50941198"
+      }
+    },
+    {
+      "title": "FedNazar/KittenRed",
+      "summary": "C99 无损压缩库，作者在 Silesia 样本中展示接近 zlib 高压缩档的体积与接近 LZ4 的解压速度。",
+      "why_it_matters": "值得对读多写少的数据集试压缩率与吞吐；数字是作者基准，且解压器目前只支持 x86，不适合 ARM64 直接用。",
+      "category": "Developer tools",
+      "tags": [
+        "压缩",
+        "SIMD",
+        "x86"
+      ],
+      "source_name": "GitHub",
+      "source_url": "https://github.com/FedNazar/KittenRed",
+      "image_url": null,
+      "published_at": null,
+      "evidence": "moderate",
+      "extra": {
+        "repo": "FedNazar/KittenRed",
+        "official_url": null,
+        "github_stars": 8,
+        "stars_growth": null,
+        "language": "C",
+        "trend_signal": "作者在 Show HN 发布了基准，讨论刚起步。",
+        "signal_url": "https://news.ycombinator.com/item?id=50944081"
+      }
+    },
+    {
+      "title": "Quigleybits/frn",
+      "summary": "在一个小型 Linux TUI 里浏览文件、编辑文本和审阅 Git 变更。",
+      "why_it_matters": "单二进制的设计值得参考；发布包要求 Linux x86-64 和 glibc 2.36+，不能指望直接跑在旧 UOS 或 ARM64 虚机上。",
+      "category": "CLI / TUI",
+      "tags": [
+        "Linux",
+        "文件管理",
+        "Git"
+      ],
+      "source_name": "GitHub",
+      "source_url": "https://github.com/Quigleybits/frn",
+      "image_url": null,
+      "published_at": null,
+      "evidence": "moderate",
+      "extra": {
+        "repo": "Quigleybits/frn",
+        "official_url": null,
+        "github_stars": null,
+        "stars_growth": null,
+        "language": "Rust",
+        "trend_signal": "作者发布 Show HN；项目官网展示 v0.1.7 和实测二进制尺寸。",
+        "signal_url": "https://news.ycombinator.com/item?id=50939373"
+      }
+    },
+    {
+      "title": "OpenII",
+      "summary": "面向增强版 Apple IIe 的开放固件项目，按独立研究、实现和复核的流程重做兼容行为。",
+      "why_it_matters": "公开兼容测试的分母和范围，适合作为旧系统替换如何建立可审计验收证据的案例；不把测试通过等同所有软件兼容。",
+      "category": "Experimental",
+      "tags": [
+        "Apple IIe",
+        "固件",
+        "兼容性测试"
+      ],
+      "source_name": "项目官网",
+      "source_url": "https://openii.gs",
+      "image_url": null,
+      "published_at": null,
+      "evidence": "moderate",
+      "extra": {
+        "repo": null,
+        "official_url": "https://openii.gs",
+        "github_stars": null,
+        "stars_growth": null,
+        "language": null,
+        "trend_signal": "维护者 Show HN 发布兼容性报告，已有社区讨论。",
+        "signal_url": "https://news.ycombinator.com/item?id=50936289"
+      }
+    },
+    {
+      "title": "Nutriterm/nutriterm",
+      "summary": "离线饮食日志，提供键盘界面和可脚本化 CLI，记录保存在本地 SQLite。",
+      "why_it_matters": "默认不用把饮食日志交给线上服务，发布页提供 Apple Silicon 和 Linux x86-64 包；食物数据仍需核对，不作医疗判断。",
+      "category": "Productivity",
+      "tags": [
+        "离线",
+        "TUI",
+        "SQLite"
+      ],
+      "source_name": "GitHub",
+      "source_url": "https://github.com/Nutriterm/nutriterm",
+      "image_url": null,
+      "published_at": null,
+      "evidence": "moderate",
+      "extra": {
+        "repo": "Nutriterm/nutriterm",
+        "official_url": null,
+        "github_stars": null,
+        "stars_growth": null,
+        "language": "Rust",
+        "trend_signal": "作者在 Show HN 推出，仓库提供 0.3.0 的安装与核验说明。",
+        "signal_url": "https://news.ycombinator.com/item?id=50940307"
+      }
+    },
+    {
+      "title": "t0mg/selfig",
+      "summary": "根据照片推荐可购买的 LEGO 人仔零件，结果指向 LEGO 零件页面。",
+      "why_it_matters": "适合做礼物或手工灵感，但需要 Gemini API，照片会交给模型处理；不是纯离线，也非 LEGO 官方服务。",
+      "category": "Creative tools",
+      "tags": [
+        "LEGO",
+        "DIY",
+        "Web"
+      ],
+      "source_name": "GitHub",
+      "source_url": "https://github.com/t0mg/selfig",
+      "image_url": null,
+      "published_at": null,
+      "evidence": "moderate",
+      "extra": {
+        "repo": "t0mg/selfig",
+        "official_url": null,
+        "github_stars": null,
+        "stars_growth": null,
+        "language": null,
+        "trend_signal": "作者在 Show HN 分享可试的网页和源码，属于有趣的小项目，不夸大热度。",
+        "signal_url": "https://news.ycombinator.com/item?id=50938160"
+      }
+    }
+  ]
+}
