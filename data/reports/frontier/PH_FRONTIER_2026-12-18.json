@@ -1,0 +1,247 @@
+{
+  "schema_version": 1,
+  "channel": "frontier",
+  "date": "2026-12-18",
+  "generated_at": "2026-12-18T00:07:03.981Z",
+  "title": "每日前沿简报",
+  "summary": "欧洲央行加息、英国央行以一票之差按兵不动，市场仍在观察能源冲击会否传到核心通胀。医药上，Glemway 在美国获批，复发难治骨髓瘤三期试验给出新的疗效和感染风险数据。技术上，Codex 补齐自动化日志，书生与 NVIDIA 的决策模型给出了把分类和分流从通用生成中拆出来的具体做法。",
+  "items": [
+    {
+      "title": "欧洲央行加息 25 个基点，存款利率升至 2.75%",
+      "category": "MACRO",
+      "tags": [
+        "欧央行",
+        "利率",
+        "通胀"
+      ],
+      "summary": "欧洲央行决定将三项关键利率各上调 25 个基点，12 月 23 日生效。新预测把 2027 年平均总体通胀放在 3.1%、核心通胀放在 2.8%，并强调能源冲击比此前预计更持久。",
+      "why_it_matters": "要观察的是能源成本有多快传到核心价格和工资，而非只看这次加息幅度。预测不是加息路径承诺。",
+      "source_name": "欧洲央行",
+      "source_url": "https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.mp261217~97b834c192.en.html",
+      "evidence": "strong",
+      "extra": {},
+      "image_url": null,
+      "published_at": null
+    },
+    {
+      "title": "英国央行 5 比 4 维持利率在 4%",
+      "category": "MACRO",
+      "tags": [
+        "英国央行",
+        "利率",
+        "货币政策"
+      ],
+      "summary": "五位委员支持维持利率，四位主张升至 4.25%。委员会预计能源账单将推动通胀在明年年中升至约 4%，但峰值低于 11 月预期。",
+      "why_it_matters": "虽然这次没有加息，投票仅差一票，部分委员仍支持收紧；按兵不动不能读成风险已转向宽松。",
+      "source_name": "英国央行",
+      "source_url": "https://www.bankofengland.co.uk/monetary-policy-summary-and-minutes/2026/december-2026",
+      "evidence": "strong",
+      "extra": {},
+      "image_url": null,
+      "published_at": null
+    },
+    {
+      "title": "诺和诺德称 Glemway 获 FDA 批准：GLP-1 与胰淀素类似物联合用于体重管理",
+      "category": "MEDICINE",
+      "tags": [
+        "肥胖",
+        "FDA",
+        "随机试验"
+      ],
+      "summary": "公司宣布，美国 FDA 批准司美格鲁肽与卡格列肽固定复方 Glemway。REDEFINE 1 的 68 周估计中，按假设持续治疗口径，平均减重为 22.7% 对 2.3%；不论是否持续治疗的估计为 20.4% 对 2.8%。两组均有生活方式干预。",
+      "why_it_matters": "同一项试验的两个数字回答不同问题。不能拿 22.7% 直接和其他药物在不同人群、不同口径的试验横向排名。",
+      "source_name": "Novo Nordisk",
+      "source_url": "https://www.novonordisk.com/news-and-media/news-and-ir-materials/news-details.html?id=922643",
+      "evidence": "moderate",
+      "extra": {
+        "methods_release": "https://www.prnewswire.com/news-releases/fda-approves-novos-glemway-the-first-combination-glp-1-ra-and-amylin-analog-treatment-for-adults-with-obesity-302971286.html",
+        "notes": "批准消息和统计口径据公司公告；未独立读回 FDA 标签。"
+      },
+      "image_url": null,
+      "published_at": null
+    },
+    {
+      "title": "美光公布创纪录季度，并推进纽约高带宽内存先进封装",
+      "category": "TECH",
+      "tags": [
+        "美光",
+        "存储",
+        "先进封装"
+      ],
+      "summary": "美光 2027 财年第一季度营收 636.13 亿美元，上季度为 542.29 亿美元，上年同期为 136.43 亿美元。公司同时在财报中提到纽约 Marcy 的新先进封装设施。",
+      "why_it_matters": "存储和先进封装的约束正在一起影响 AI 硬件供应。一个企业的当季业绩不能直接外推为整个行业需求。",
+      "source_name": "Micron 投资者关系",
+      "source_url": "https://investors.micron.com/news/press-release/2026/Micron-Technology-Inc--Reports-Record-Results-for-the-First-Quarter-of-Fiscal-2027/default.aspx",
+      "evidence": "strong",
+      "extra": {},
+      "image_url": null,
+      "published_at": null
+    },
+    {
+      "title": "小鼠脑回路开放图谱把脑区连接推进到单神经元投射",
+      "category": "TECH",
+      "tags": [
+        "神经科学",
+        "开放数据",
+        "脑图谱"
+      ],
+      "summary": "NIH 支持的联合团队发布开放图谱、工具及配套论文；通过示踪与神经元重建描述脑区内外的连接方式。它提供结构连接数据，不等同对活体动态信号的逐时测量。",
+      "why_it_matters": "对神经回路建模和实验设计，可把过去粗略的脑区连接图细化到细胞类型与投射结构；不能直接当成人脑图谱。",
+      "source_name": "NIH / Nature",
+      "source_url": "https://www.nih.gov/news-events/news-releases/expansive-blueprint-neuronal-circuitry-reveals-hidden-rules-brain-architecture",
+      "evidence": "strong",
+      "extra": {
+        "paper_url": "https://www.nature.com/articles/s41586-026-11381-y"
+      },
+      "image_url": null,
+      "published_at": null
+    },
+    {
+      "title": "复发或难治骨髓瘤三期：Elranatamab 延长无进展生存",
+      "category": "MEDICINE",
+      "tags": [
+        "骨髓瘤",
+        "三期",
+        "临床试验"
+      ],
+      "summary": "MagnetisMM-32 比较 Elranatamab 单药与研究者选择的三种联合方案，以既往接受过抗 CD38 治疗及来那度胺的患者为对象。中位随访 9.6 个月时，进展或死亡风险比为 0.41（95% CI 0.30–0.57）；3–4 级感染为 26.7% 对 18.1%。",
+      "why_it_matters": "无进展生存获益明显，但随访较短，仍需看总生存和感染管理，不能把风险比等同个体风险降低幅度。",
+      "source_name": "NEJM",
+      "source_url": "https://www.nejm.org/doi/full/10.1056/NEJMoa2613294",
+      "evidence": "strong",
+      "extra": {
+        "trial_url": "https://clinicaltrials.gov/study/NCT06152575",
+        "safety_url": "https://www.pfizer.com/news/press-release/press-release-detail/pfizers-elrexfio-meets-primary-endpoint-and-outperforms"
+      },
+      "image_url": null,
+      "published_at": null
+    },
+    {
+      "title": "Codex CLI 0.178 补齐无头任务的 JSON 事件",
+      "category": "AI",
+      "tags": [
+        "Codex",
+        "CLI",
+        "审计"
+      ],
+      "summary": "稳定版 0.178 的发布记录显示，codex exec --json 补报此前缺失的工具调用、Hook 提示和子任务活动，并把警告与错误分开标记。Unix 端还会清理退出或启动失败后遗留的本地 MCP 子进程。",
+      "why_it_matters": "对定时跑代码、保留审计日志更实用；有此功能不等于定时投递已验证。依赖固定事件类型的脚本适合用新输出回归一下。",
+      "source_name": "OpenAI GitHub",
+      "source_url": "https://github.com/openai/codex/releases/tag/rust-v0.178.0",
+      "evidence": "strong",
+      "extra": {},
+      "image_url": null,
+      "published_at": null
+    },
+    {
+      "title": "上海 AI 实验室开放 Sage-Decision-1.5 五档结构化决策模型",
+      "category": "CHINA",
+      "tags": [
+        "上海人工智能实验室",
+        "开放权重",
+        "结构化决策"
+      ],
+      "summary": "书生团队发布 0.8B 到 27B 五个规模的模型。27B 模型可输入共享状态、多道带选项的问题和可选图片，一次前向计算返回各题的校准概率，而不是自由生成答案。",
+      "why_it_matters": "适合把分类、复核分流或规则初筛从长文本模型中拆出来。公开基准不能替代自己做错误分布、置信校准和人工兜底测试。",
+      "source_name": "InternLM 模型卡",
+      "source_url": "https://huggingface.co/internlm/Sage-Decision-1.5-27B",
+      "evidence": "strong",
+      "extra": {
+        "collection": "https://huggingface.co/collections/internlm/sage-decision-15"
+      },
+      "image_url": null,
+      "published_at": null
+    },
+    {
+      "title": "NVIDIA 用金融事件标注展示小决策模型的微调方式",
+      "category": "AI",
+      "tags": [
+        "NVIDIA",
+        "金融文本",
+        "LoRA"
+      ],
+      "summary": "NVIDIA 发布 Nemotron 3.5 Decision 的 PyTorch 微调配方。其 FinHeadlineMix 示例在 35 类事件上，LoRA 与全量微调均将测试准确率从 54.9% 提高至 91% 以上，结果来自单一任务设置。",
+      "why_it_matters": "有意思的是可复现的标签体系和校准评估，不是用这个分数替代真实金融业务验收；长尾事件、时间切分和错分代价仍要单独看。",
+      "source_name": "NVIDIA 技术博客",
+      "source_url": "https://developer.nvidia.com/blog/fine-tune-nvidia-nemotron-3-5-decision-with-pytorch/",
+      "evidence": "moderate",
+      "extra": {},
+      "image_url": null,
+      "published_at": null
+    },
+    {
+      "title": "Google 开放专门面向医学影像与临床文字检索的 EmbeddingGemma",
+      "category": "AI",
+      "tags": [
+        "Google",
+        "医疗检索",
+        "多模态"
+      ],
+      "summary": "Google 发布面向医疗研究的开放小型嵌入模型，可将影像和临床文字转成可直接比较的向量。厂商在一组影像与临床文本任务上报告超过 MedSigLIP，另用合成纵向病历演示了检索增强。",
+      "why_it_matters": "有潜力把影像与病历检索放在本地，但合成数据或厂商基准都不是临床部署与诊断能力的证明。",
+      "source_name": "Google",
+      "source_url": "https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/",
+      "evidence": "moderate",
+      "extra": {},
+      "image_url": null,
+      "published_at": null
+    },
+    {
+      "title": "国产算力超节点发布，单柜宣称可集成 192 张算力卡",
+      "category": "CHINA",
+      "tags": [
+        "国产算力",
+        "超节点",
+        "互联"
+      ],
+      "summary": "国家先进计算产业创新中心发布新一代全国产超节点。中央广电总台采访报道给出的口径是单柜可集成 192 张卡；厂商同期展示超节点及集群建设方案。",
+      "why_it_matters": "单柜卡数只是密度，不等于有效算力；更值得核对实际模型的互联效率、故障恢复、工具链和交付周期。",
+      "source_name": "数字中国建设峰会 / 央视新闻",
+      "source_url": "https://www.digitalchina.gov.cn/2026/xwzx/szkx/202612/t20261216_5404278.htm",
+      "evidence": "moderate",
+      "extra": {
+        "vendor": "https://www.sugon.com/cut?id=3091&nav_id=48"
+      },
+      "image_url": null,
+      "published_at": null
+    },
+    {
+      "title": "美国上周初请失业金降至 18.1 万，四周均值降至 18.7 万",
+      "category": "MACRO",
+      "tags": [
+        "美国",
+        "就业",
+        "初请失业金"
+      ],
+      "summary": "美国劳工部 12 月 17 日公布，截至 12 月 12 日一周，经季节调整初请失业金为 18.1 万，较修正后的前周少 1.4 万。四周均值降至 18.7 万。",
+      "why_it_matters": "四周均值比单周更能平滑扰动；初请衡量的是新申请，不直接说明新增就业，也不能单独判断劳动力需求。",
+      "source_name": "美国劳工部",
+      "source_url": "https://www.dol.gov/ui/data.pdf?os=vbkandrefapp#page=1",
+      "evidence": "strong",
+      "extra": {
+        "published_at_et": "2026-12-17 08:30 EST"
+      },
+      "image_url": null,
+      "published_at": "2026-12-17T08:30:00-05:00"
+    },
+    {
+      "title": "PureDarwin 回到活跃发布，提供首批 Darwin 25.5 社区镜像",
+      "category": "OPEN_SOURCE",
+      "tags": [
+        "Darwin",
+        "操作系统",
+        "虚拟机"
+      ],
+      "summary": "社区项目发布 PureDarwin 2026.12，基于 Apple 开源的 Darwin 25.5，提供签名制品。后续维护公告列出了双显卡黑屏、固件引导和 ARM64 UTM 启动等早期问题。",
+      "why_it_matters": "适合在虚机里理解 Darwin 底层和社区开放系统开发，不是完整 macOS 的替代品。",
+      "source_name": "PureDarwin",
+      "source_url": "https://puredarwin.org/news/PureDarwin-2026-12-A-Fresh-Start.html",
+      "evidence": "strong",
+      "extra": {
+        "followup": "https://puredarwin.org/tracker/releases/2026.12.1.html"
+      },
+      "image_url": null,
+      "published_at": null
+    }
+  ]
+}
