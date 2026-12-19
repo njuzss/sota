@@ -1,0 +1,214 @@
+{
+  "schema_version": 1,
+  "channel": "frontier",
+  "date": "2026-12-19",
+  "generated_at": "2026-12-19T00:06:04.891Z",
+  "title": "每日前沿简报",
+  "summary": "AI 新进展集中在低延迟模型与可编辑视频：Gemini Helium 上线、Mistral 公开预览两个权重版本、Muse 可以生成带同步声音的多段素材。医疗方面，FDA 提出临床试验新规但尚未生效；宏观方面，日本央行将隔夜利率目标提高至约 1.5%。",
+  "items": [
+    {
+      "title": "Google 发布 Gemini Helium，主打低延迟、多步骤工作流",
+      "category": "AI",
+      "source_name": "Google",
+      "source_url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
+      "summary": "Google 将 Helium 带到 Gemini API、AI Studio 和 Gemini 应用。官方称长上下文 GraphWalks 为 86.8%，此前 Hydrogen 为 58.5%；这是一项基准，不代表长文档都能读对。",
+      "why_it_matters": "适合拿真实长文档、重复工具调用与视频标注作对照，比较准确率和总成本，而不是只看单轮速度。",
+      "evidence": "moderate",
+      "tags": [
+        "模型",
+        "多模态",
+        "Agent"
+      ],
+      "image_url": null,
+      "published_at": null,
+      "extra": {}
+    },
+    {
+      "title": "Mistral 5 Nano 和 Flash 公开预览并发布权重",
+      "category": "AI",
+      "source_name": "Mistral",
+      "source_url": "https://docs.mistral.ai/resources/release-notes/2026-12-17-mistral-5-nano-and-flash-public-preview",
+      "summary": "Nano 为 95B 总参数、6.7B 激活，Flash 为 422B 总参数、24.1B 激活。两者均支持图文输入与 1M 上下文，并以 Mistral Ecosystem Open Weight License 发布。",
+      "why_it_matters": "可分别用作低成本批量任务和复杂编码的候选。活跃参数不等于驻留权重，离线部署仍要核对显存、量化、工具调用和许可条款。",
+      "evidence": "strong",
+      "tags": [
+        "开放权重",
+        "MoE",
+        "长上下文"
+      ],
+      "image_url": null,
+      "published_at": null,
+      "extra": {}
+    },
+    {
+      "title": "Meta 的 Muse Video 2 支持带同步声音的单段及多场景拼接",
+      "category": "AI",
+      "source_name": "Meta",
+      "source_url": "https://about.fb.com/news/2026/12/introducing-muse-image-2-muse-video-2-new-ai-features/",
+      "summary": "官方介绍，新模型可生成最长 30 秒的单段，支持参考图或视频、延展镜头，并可组合多个场景。不同入口与账户可用性仍须分别确认。",
+      "why_it_matters": "可用一个虚构角色试跨镜头一致性，再决定哪些画面值得用视频生成；功能演示不保证人物在整片保持一致。",
+      "evidence": "strong",
+      "tags": [
+        "视频",
+        "音频",
+        "创作"
+      ],
+      "image_url": null,
+      "published_at": null,
+      "extra": {}
+    },
+    {
+      "title": "FDA 提议改写临床试验监管规则，并选出 9 组加速试点",
+      "category": "MEDICINE",
+      "source_name": "FDA",
+      "source_url": "https://www.fda.gov/news-events/press-announcements/fda-proposes-first-major-clinical-trial-regulatory-overhaul-40-years-advances-operation-trialblazer",
+      "summary": "拟议规则要求试验申办方按风险管理质量，明确监督责任，并更新数字工具和新数据源相关要求。FDA 同时选定 9 组申办方与研究机构，试行加快从候选药物到首次人体试验的流程。",
+      "why_it_matters": "规则仍是提案，试点也不免除 FDA 监管；值得看的是数据完整性和受试者保护要求是否清楚，以及试点能实际缩短多少时间。",
+      "evidence": "strong",
+      "tags": [
+        "临床试验",
+        "监管",
+        "研发"
+      ],
+      "image_url": null,
+      "published_at": null,
+      "extra": {}
+    },
+    {
+      "title": "香港 788 人整群随机试验：阶梯式基层干预小幅改善睡眠与情绪评分",
+      "category": "MEDICINE",
+      "source_name": "JAMA Network Open",
+      "source_url": "https://jamanetwork.com/journals/jamanetworkopen/fullarticle/2858207",
+      "summary": "研究在香港 18 个地区做阶梯式整群随机试验，纳入轻中度失眠、抑郁或焦虑症状的成人。对照为等待名单，综合干预的失眠、抑郁、焦虑评分平均差分别约为 −1.30、−1.08、−0.89。",
+      "why_it_matters": "有实际基层场景价值，但效应幅度有限，且综合干预和等待对照不能单独分离药方、心理治疗或就诊关注的贡献。",
+      "evidence": "moderate",
+      "tags": [
+        "失眠",
+        "随机试验",
+        "基层医疗"
+      ],
+      "image_url": null,
+      "published_at": null,
+      "extra": {}
+    },
+    {
+      "title": "日本央行上调隔夜利率目标至约 1.5%",
+      "category": "MACRO",
+      "source_name": "日本央行",
+      "source_url": "https://www.boj.or.jp/en/mopo/mpmdeci/mpr_2026/k261218a.pdf",
+      "summary": "政策委员会以 7 比 2 通过，新的隔夜利率目标从 12 月 21 日起适用。声明仍判断金融环境宽松，并把下一步节奏与经济、物价和金融条件挂钩。",
+      "why_it_matters": "比单次加息更值得跟踪的是日元与日本国债利率的变化，两者可能影响跨市场风险定价；不是资产涨跌的单一原因。",
+      "evidence": "strong",
+      "tags": [
+        "日本",
+        "利率",
+        "外汇"
+      ],
+      "image_url": null,
+      "published_at": null,
+      "extra": {}
+    },
+    {
+      "title": "上海发布 2026–2028 年人工智能消费行动方案",
+      "category": "CHINA",
+      "source_name": "上海市人民政府",
+      "source_url": "https://www.shanghai.gov.cn/gwk/search/content/87bd1e921e224c639f039798561f9627",
+      "summary": "方案覆盖智能终端、文旅、商贸、养老和教育等应用场景，并提出建设 3 个 AI 教育试验区和 89 所 AI 教育实验校。",
+      "why_it_matters": "这是目标和行动安排，不是资金已发放或相关项目已建成。后续更值得追踪场景名单、采购和落地进度。",
+      "evidence": "strong",
+      "tags": [
+        "上海",
+        "人工智能+消费",
+        "应用"
+      ],
+      "image_url": null,
+      "published_at": null,
+      "extra": {}
+    },
+    {
+      "title": "九部门印发人形机器人产业标准体系建设指南",
+      "category": "CHINA",
+      "source_name": "工信部",
+      "source_url": "https://www.miit.gov.cn/jgsj/kjs/wjfb/art/2026/art_07ac797da30e4e739883264e1f5e65be.html",
+      "summary": "工信部等九部门公开印发 2026 版标准体系建设指南，安排产业标准化工作。正式印发的是建设指南，并非全部细项技术标准已同时生效。",
+      "why_it_matters": "对产业落地而言，接口、测试评价和安全要求能否转成可执行验收，比发布当天的板块表现更有信息量。",
+      "evidence": "strong",
+      "tags": [
+        "机器人",
+        "标准",
+        "产业"
+      ],
+      "image_url": null,
+      "published_at": null,
+      "extra": {}
+    },
+    {
+      "title": "Linux Mint 27 Adrien 正式发布，支持期到 2031 年",
+      "category": "OPEN_SOURCE",
+      "source_name": "Linux Mint",
+      "source_url": "https://blog.linuxmint.com/?p=5131",
+      "summary": "项目公布 Mint 27 稳定版，并单列新功能、已知问题与安装资料。它是长期支持发行版，官方计划支持至 2031 年。",
+      "why_it_matters": "适合在虚机里先验桌面与兼容性，也可作为对照环境；在 Mint 跑通不意味着同一二进制可以原样跑在旧 UOS。",
+      "evidence": "strong",
+      "tags": [
+        "Linux",
+        "桌面",
+        "LTS"
+      ],
+      "image_url": null,
+      "published_at": null,
+      "extra": {}
+    },
+    {
+      "title": "NASA 介绍两个相似伽马暴是否源于一次引力透镜事件",
+      "category": "TECH",
+      "source_name": "NASA Science",
+      "source_url": "https://science.nasa.gov/image-article/apod-2026-december-18-candidate-grb-lens-pair/",
+      "summary": "两次观测来自近似天区，亮度变化模式也相似。有研究者提出它们是同一次爆发经引力透镜产生的延时像，独立复查仍在进行。",
+      "why_it_matters": "如果得到验证，将多一种利用瞬变观测研究宇宙的方式；现阶段是候选，不是对引力透镜伽马暴的确认。",
+      "evidence": "weak",
+      "tags": [
+        "天文",
+        "引力透镜",
+        "候选发现"
+      ],
+      "image_url": null,
+      "published_at": null,
+      "extra": {}
+    },
+    {
+      "title": "ChatGPT dot 可在 Apple Watch 收发消息和通话",
+      "category": "TECH",
+      "source_name": "OpenAI Help Center",
+      "source_url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
+      "summary": "官方说明支持查看 dot 消息、输入或口述回复及应用内语音通话。需要已激活的 dot、watchOS 26 或更高版本，以及配对 iPhone 上的最新版应用。",
+      "why_it_matters": "对已有 Apple Watch 的人，临时口述任务更方便；这是新入口，不是连接电脑或 Codex 的保证。",
+      "evidence": "strong",
+      "tags": [
+        "ChatGPT",
+        "Apple Watch",
+        "个人助理"
+      ],
+      "image_url": null,
+      "published_at": null,
+      "extra": {}
+    },
+    {
+      "title": "堪萨斯城联储制造业调查仍扩张，但 12 月读数回落",
+      "category": "MACRO",
+      "source_name": "Kansas City Fed",
+      "source_url": "https://www.kansascityfed.org/newsroom/2026-news-releases/tenth-district-manufacturing-activity-continued-to-increase-in-december/",
+      "summary": "辖区制造业月度综合指数由 11 月 18 回落到 12 月 14，仍为正；未来六个月综合指数为 14。调查中 58% 的受访企业表示过去一年因客户对价格敏感而自行吸收更大一部分成本上涨。",
+      "why_it_matters": "可以用来观察成本传导与需求，但这是地区扩散指数，不能作为全美制造业增速或利润率。",
+      "evidence": "strong",
+      "tags": [
+        "美国",
+        "制造业",
+        "调查"
+      ],
+      "image_url": null,
+      "published_at": null,
+      "extra": {}
+    }
+  ]
+}
