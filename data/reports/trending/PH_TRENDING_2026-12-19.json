@@ -1,0 +1,315 @@
+{
+  "schema_version": 1,
+  "channel": "trending",
+  "date": "2026-12-19",
+  "title": "Daily Trending Projects",
+  "generated_at": "2026-12-19T00:04:01.061Z",
+  "summary": "今天值得试的是三类实用工具：用代码制作并修改短片、从 Linux 连接 Mac、用 Mac 原生界面写启动盘。还有无需构建的前端样式、离线文档小工具，以及几项本地优先与硬件适配项目。",
+  "top_picks": [
+    "Leonxlnx/cinetic",
+    "jonesy827/pippin",
+    "dbishai/Inscribe"
+  ],
+  "items": [
+    {
+      "title": "Leonxlnx/cinetic",
+      "category": "Creative tools",
+      "tags": [
+        "编程式视频",
+        "Agent",
+        "Remotion"
+      ],
+      "summary": "为编码 Agent 提供宣传短片和动效制作技能，包含 Studio 与 Remotion 工具包。",
+      "why_it_matters": "适合把已有分镜做成可修改的定时画面、字幕和音轨；不是生成真人动作的视频模型。",
+      "source_name": "GitHub",
+      "source_url": "https://github.com/Leonxlnx/cinetic",
+      "image_url": null,
+      "published_at": null,
+      "evidence": "moderate",
+      "extra": {
+        "repo": "Leonxlnx/cinetic",
+        "official_url": null,
+        "github_stars": 3788,
+        "stars_growth": "+768（GitHub Trending 今日栏）",
+        "language": "TypeScript",
+        "trend_signal": "GitHub Trending 收录",
+        "signal_url": "https://github.com/trending"
+      }
+    },
+    {
+      "title": "jonesy827/pippin",
+      "category": "Desktop",
+      "tags": [
+        "Linux",
+        "macOS",
+        "远程桌面"
+      ],
+      "summary": "Linux 端连接 macOS 自带高性能屏幕共享，提供硬件解码、剪贴板和自动调整分辨率。",
+      "why_it_matters": "适合在获授权的设备之间试 Linux → Mac；不等同 Android 客户端、无人值守调度或 UOS 已验证支持。",
+      "source_name": "GitHub",
+      "source_url": "https://github.com/jonesy827/pippin",
+      "image_url": null,
+      "published_at": null,
+      "evidence": "weak",
+      "extra": {
+        "repo": "jonesy827/pippin",
+        "official_url": null,
+        "github_stars": null,
+        "stars_growth": null,
+        "language": "Rust",
+        "trend_signal": "开发者在 Show HN 展示；发布信号不代表广泛采用。",
+        "signal_url": "https://news.ycombinator.com/show"
+      }
+    },
+    {
+      "title": "dbishai/Inscribe",
+      "category": "Desktop",
+      "tags": [
+        "macOS",
+        "USB",
+        "Swift"
+      ],
+      "summary": "原生 macOS 工具，将 Linux ISO 等磁盘镜像写入 U 盘或存储卡，不依赖 root helper。",
+      "why_it_matters": "适合偶尔做启动盘、想避开复杂镜像工具的人；写入会覆盖目标介质，先确认设备。",
+      "source_name": "GitHub",
+      "source_url": "https://github.com/dbishai/Inscribe",
+      "image_url": null,
+      "published_at": null,
+      "evidence": "weak",
+      "extra": {
+        "repo": "dbishai/Inscribe",
+        "official_url": null,
+        "github_stars": null,
+        "stars_growth": null,
+        "language": "Swift",
+        "trend_signal": "开发者在 Show HN 展示；发布信号不代表广泛采用。",
+        "signal_url": "https://news.ycombinator.com/show"
+      }
+    },
+    {
+      "title": "fastrepl/anarlog",
+      "category": "Productivity",
+      "tags": [
+        "会议纪要",
+        "本地优先",
+        "GPUI"
+      ],
+      "summary": "本地优先的会议笔记工具，可用 SQLite 保留数据，并提供本机转录及自选模型。",
+      "why_it_matters": "适合用非敏感样本验证端侧转录；本地存储不意味着所有配置都离线，云摘要及联网搜索需单独核对。",
+      "source_name": "GitHub",
+      "source_url": "https://github.com/fastrepl/anarlog",
+      "image_url": null,
+      "published_at": null,
+      "evidence": "moderate",
+      "extra": {
+        "repo": "fastrepl/anarlog",
+        "official_url": null,
+        "github_stars": 10456,
+        "stars_growth": "+16（GitHub Trending 今日栏）",
+        "language": "Rust",
+        "trend_signal": "GitHub Trending 收录",
+        "signal_url": "https://github.com/trending"
+      }
+    },
+    {
+      "title": "Femto",
+      "category": "Web development",
+      "tags": [
+        "CSS",
+        "HTML",
+        "无构建"
+      ],
+      "summary": "把 Pico CSS 的语义化样式改成单文件原生 CSS，不需要 Sass 或 JavaScript。",
+      "why_it_matters": "给内网工具页快速获得默认表单、排版和亮暗主题；需用目标浏览器验 CSS 新特性。",
+      "source_name": "项目官网",
+      "source_url": "https://femto.style/",
+      "image_url": null,
+      "published_at": null,
+      "evidence": "weak",
+      "extra": {
+        "repo": null,
+        "official_url": "https://femto.style/",
+        "github_stars": null,
+        "stars_growth": null,
+        "language": "CSS",
+        "trend_signal": "开发者在 Show HN 展示；发布信号不代表广泛采用。",
+        "signal_url": "https://news.ycombinator.com/show"
+      }
+    },
+    {
+      "title": "ForkScript",
+      "category": "Developer tools",
+      "tags": [
+        "语言运行时",
+        "TypeScript",
+        "Rust"
+      ],
+      "summary": "在可续跑的脚本 VM 上加入可替换的效果处理器，以及运行状态隔离的多分支。",
+      "why_it_matters": "适合作为工作流试跑、分支和回放的设计参考，先不把实验型运行时用于生产任务。",
+      "source_name": "项目官网",
+      "source_url": "https://forkscript.com/",
+      "image_url": null,
+      "published_at": null,
+      "evidence": "weak",
+      "extra": {
+        "repo": null,
+        "official_url": "https://forkscript.com/",
+        "github_stars": null,
+        "stars_growth": null,
+        "language": "TypeScript / Rust",
+        "trend_signal": "开发者在 Show HN 展示；发布信号不代表广泛采用。",
+        "signal_url": "https://news.ycombinator.com/show"
+      }
+    },
+    {
+      "title": "Mecsocse/dni-seguro-pdf",
+      "category": "Productivity",
+      "tags": [
+        "离线",
+        "隐私",
+        "单文件"
+      ],
+      "summary": "单 HTML 工具，可给证件复印件加水印、遮挡字段，并渲染导出。",
+      "why_it_matters": "不必上传给在线转换站；先用虚构样例核对输出遮挡，仍应按单位规则处理证件。",
+      "source_name": "GitHub",
+      "source_url": "https://github.com/Mecsocse/dni-seguro-pdf",
+      "image_url": null,
+      "published_at": null,
+      "evidence": "weak",
+      "extra": {
+        "repo": "Mecsocse/dni-seguro-pdf",
+        "official_url": null,
+        "github_stars": null,
+        "stars_growth": null,
+        "language": "JavaScript",
+        "trend_signal": "开发者在 Show HN 展示；发布信号不代表广泛采用。",
+        "signal_url": "https://news.ycombinator.com/show"
+      }
+    },
+    {
+      "title": "OCR Arena",
+      "category": "Developer tools",
+      "tags": [
+        "OCR",
+        "基准",
+        "文档"
+      ],
+      "summary": "用同一份文档对比多个 OCR 方案。",
+      "why_it_matters": "用合成表单就能测中文、表格和格式出错的位置；未经确认不要上传真实办公资料。",
+      "source_name": "项目官网",
+      "source_url": "https://www.ocrarena.ai/",
+      "image_url": null,
+      "published_at": null,
+      "evidence": "weak",
+      "extra": {
+        "repo": null,
+        "official_url": "https://www.ocrarena.ai/",
+        "github_stars": null,
+        "stars_growth": null,
+        "language": null,
+        "trend_signal": "开发者在 Show HN 展示；发布信号不代表广泛采用。",
+        "signal_url": "https://news.ycombinator.com/show"
+      }
+    },
+    {
+      "title": "hridaya423/kelvin",
+      "category": "Creative tools",
+      "tags": [
+        "PCB",
+        "KiCad",
+        "Rust"
+      ],
+      "summary": "Rust 编写的电路板设计工具，项目称可读写 KiCad 10 工程，并带 MCP 接口。",
+      "why_it_matters": "适合拿副本验证布局与格式往返；不能把能打开当作设计规则及制造数据完全兼容。",
+      "source_name": "GitHub",
+      "source_url": "https://github.com/hridaya423/kelvin",
+      "image_url": null,
+      "published_at": null,
+      "evidence": "weak",
+      "extra": {
+        "repo": "hridaya423/kelvin",
+        "official_url": null,
+        "github_stars": null,
+        "stars_growth": null,
+        "language": "Rust",
+        "trend_signal": "开发者在 Show HN 展示；发布信号不代表广泛采用。",
+        "signal_url": "https://news.ycombinator.com/show"
+      }
+    },
+    {
+      "title": "benkilcoyne10-dev/tactwell",
+      "category": "Apps",
+      "tags": [
+        "家庭自动化",
+        "本地模型",
+        "Windows"
+      ],
+      "summary": "早期 Beta，将语音、提醒和 Home Assistant 等连接接入同一助手，支持 Ollama。",
+      "why_it_matters": "适合评估可在个人电脑运行的家庭入口；先用模拟设备与无敏感数据配置验证，不直接托管日常控制。",
+      "source_name": "GitHub",
+      "source_url": "https://github.com/benkilcoyne10-dev/tactwell",
+      "image_url": null,
+      "published_at": null,
+      "evidence": "weak",
+      "extra": {
+        "repo": "benkilcoyne10-dev/tactwell",
+        "official_url": null,
+        "github_stars": null,
+        "stars_growth": null,
+        "language": null,
+        "trend_signal": "开发者在 Show HN 展示；发布信号不代表广泛采用。",
+        "signal_url": "https://news.ycombinator.com/show"
+      }
+    },
+    {
+      "title": "vllm-project/vllm-ascend",
+      "category": "AI infrastructure",
+      "tags": [
+        "昇腾",
+        "vLLM",
+        "模型部署"
+      ],
+      "summary": "vLLM 在华为昇腾平台的社区维护硬件插件。",
+      "why_it_matters": "部署测试应先确认 CANN、驱动、vLLM 与模型版本匹配，不能从支持硬件推断内网模型可直接用。",
+      "source_name": "GitHub",
+      "source_url": "https://github.com/vllm-project/vllm-ascend",
+      "image_url": null,
+      "published_at": null,
+      "evidence": "moderate",
+      "extra": {
+        "repo": "vllm-project/vllm-ascend",
+        "official_url": null,
+        "github_stars": null,
+        "stars_growth": null,
+        "language": "Python",
+        "trend_signal": "GitHub Trending 收录",
+        "signal_url": "https://github.com/trending"
+      }
+    },
+    {
+      "title": "google-gemini/gemini-skills",
+      "category": "AI tools",
+      "tags": [
+        "Gemini",
+        "SDK",
+        "Skills"
+      ],
+      "summary": "Google 的 Gemini API、SDK 和模型交互技能集。",
+      "why_it_matters": "可对照如何给编码助手配厂商专属文档和用法；不是替其他模型提供通用工具权限。",
+      "source_name": "GitHub",
+      "source_url": "https://github.com/google-gemini/gemini-skills",
+      "image_url": null,
+      "published_at": null,
+      "evidence": "moderate",
+      "extra": {
+        "repo": "google-gemini/gemini-skills",
+        "official_url": null,
+        "github_stars": 6505,
+        "stars_growth": "+711（GitHub Trending 今日栏）",
+        "language": "Python",
+        "trend_signal": "GitHub Trending 收录",
+        "signal_url": "https://github.com/trending"
+      }
+    }
+  ]
+}
