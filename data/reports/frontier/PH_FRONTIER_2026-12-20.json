@@ -1,0 +1,213 @@
+{
+  "schema_version": 1,
+  "channel": "frontier",
+  "date": "2026-12-20",
+  "generated_at": "2026-12-20T08:06:20.621+08:00",
+  "title": "每日前沿简报",
+  "summary": "智能体评估从单一跑分转向完整微调交付、真实任务与运行成本。上海举行世界人工智能合作组织首次理事会，美国外部收支逆差扩大；医疗方面注意区分初筛检测获准和药品申请尚未获批。",
+  "items": [
+    {
+      "title": "TinkerBench 用完整微调流程测智能体",
+      "summary": "Thinking Machines Lab 发布 20 项 Tinker 微调任务，涵盖选底模、准备数据、构建评估和训练。最终评分同时考虑微调效果与成本。",
+      "why_it_matters": "比只测会不会写代码更接近实际交付；同一名次不一定能外推到别的平台、预算或数据。",
+      "category": "AI",
+      "tags": [
+        "微调",
+        "智能体评测",
+        "成本"
+      ],
+      "source_name": "Thinking Machines Lab",
+      "source_url": "https://thinkingmachines.ai/news/tinkerbench/",
+      "image_url": null,
+      "published_at": null,
+      "evidence": "moderate",
+      "extra": {}
+    },
+    {
+      "title": "Agent Arena 用随机试验拆分模型和运行框架的贡献",
+      "summary": "研究人员将执行真实任务的用户随机分配给不同的智能体配置，跟踪任务完成和满意度，再估计底模和运行框架各自的贡献。该研究是预印本。",
+      "why_it_matters": "做企业内测时可以固定任务分布，拆分模型和工具链的效果，而不是把差异全部归给底模。",
+      "category": "AI",
+      "tags": [
+        "智能体评测",
+        "随机试验",
+        "运行框架"
+      ],
+      "source_name": "arXiv",
+      "source_url": "https://arxiv.org/abs/2612.27331",
+      "image_url": null,
+      "published_at": null,
+      "evidence": "moderate",
+      "extra": {}
+    },
+    {
+      "title": "AWS 详解如何把智能体成本归因到单次任务和步骤",
+      "summary": "AWS 展示了 Bedrock AgentCore 的成本可观测预览：可按智能体、会话和调用步骤拆开估算，也可按账号查看团队的智能体群组。估算以公开价格为基础，不含私人折扣，不能当账单对账数据。",
+      "why_it_matters": "比只看每百万 token 的价格实用：可以同时看任务成功率和单次成功的成本，找出重复检索或无效重试。",
+      "category": "AI",
+      "tags": [
+        "AgentOps",
+        "可观测性",
+        "成本"
+      ],
+      "source_name": "AWS",
+      "source_url": "https://aws.amazon.com/blogs/machine-learning/understanding-ai-agent-costs-agent-level-cost-visibility-with-amazon-bedrock-agentcore/",
+      "image_url": null,
+      "published_at": null,
+      "evidence": "strong",
+      "extra": {}
+    },
+    {
+      "title": "世界人工智能合作组织理事会在上海举行首次全体会议",
+      "summary": "外交部称，12 月 19 日举行的首次理事会会议标志着组织正式投入运行。会议通过议事规则、秘书处工作条例和财务条例，并任命陈杰为首任秘书长。",
+      "why_it_matters": "后续可观察 2027 年工作计划是否落到跨境合作、标准和能力建设；成立本身不等于已经形成全球统一规则。",
+      "category": "CHINA",
+      "tags": [
+        "人工智能治理",
+        "上海",
+        "国际合作"
+      ],
+      "source_name": "中国外交部",
+      "source_url": "https://www.mfa.gov.cn/web/wjdt_674879/wjbxw_674885/202612/t20261219_12082991.shtml",
+      "image_url": null,
+      "published_at": "2026-12-19T22:41:00+08:00",
+      "evidence": "strong",
+      "extra": {}
+    },
+    {
+      "title": "FDA 首次授权两款用于人体样本的赛拉嗪初筛检测",
+      "summary": "美国 FDA 授权一款实验室尿液检测以及一款可在即时检测和非处方场景使用的试纸。两者均提供初筛结果，阳性需要更特异的方法确认。",
+      "why_it_matters": "覆盖场景扩大了，但筛查和确认是不同步骤，不应把试纸结果当成确诊。",
+      "category": "MEDICINE",
+      "tags": [
+        "FDA",
+        "药物检测",
+        "公共卫生"
+      ],
+      "source_name": "FDA",
+      "source_url": "https://www.fda.gov/news-events/press-announcements/fda-grants-first-authorizations-xylazine-detection-tests-human-use",
+      "image_url": null,
+      "published_at": null,
+      "evidence": "strong",
+      "extra": {}
+    },
+    {
+      "title": "Hansa 披露肾移植候选药 imlifidase 的美国申请未获本轮批准",
+      "summary": "Hansa 称 FDA 发出完整回复函，要求解决第三方生产设施的合规问题；按公司披露，信中未要求新增临床研究。",
+      "why_it_matters": "制造合规本身就可能阻断批准。不要求补试验不等于 FDA 已接受临床结论或承诺随后批准。",
+      "category": "MEDICINE",
+      "tags": [
+        "肾移植",
+        "药品监管",
+        "生产合规"
+      ],
+      "source_name": "Hansa Biopharma",
+      "source_url": "https://www.hansabiopharma.com/media/press-releases/2026/hansa-biopharma-receives-complete-response-letter-from-fda-regarding-imlifidase-for-the-desensitization-of-highly-sensitized-kidney-transplant-patients/",
+      "image_url": null,
+      "published_at": null,
+      "evidence": "moderate",
+      "extra": {}
+    },
+    {
+      "title": "英国拟投入 3,450 万英镑支持开放的 AI 药物发现工具",
+      "summary": "英国政府表示通过 UKRI 支持联合团队建设开放数据、模型与工具，面向临床前药物发现。到 2030 年将这一阶段缩短至 100 天是政策目标，不是试验结果，也不代表获批用时。",
+      "why_it_matters": "更值得跟踪的是开放资产能否复用，以及是否减少不同团队重复搭建研究基础设施。",
+      "category": "MEDICINE",
+      "tags": [
+        "英国",
+        "研发基础设施",
+        "AI 药物发现"
+      ],
+      "source_name": "英国政府",
+      "source_url": "https://www.gov.uk/government/news/new-medicines-could-reach-patients-faster-as-prime-minister-puts-ai-to-work-on-drug-discovery",
+      "image_url": null,
+      "published_at": null,
+      "evidence": "strong",
+      "extra": {}
+    },
+    {
+      "title": "美国三季度经常账户逆差扩大至 3,614 亿美元",
+      "summary": "美国经济分析局报告，逆差环比扩大约 39%，占当期名义 GDP 的 4.4%，上季为 3.2%。本次扩大主要反映货物贸易逆差扩张；二季度逆差修订为 2,600 亿美元。",
+      "why_it_matters": "观察外部失衡应区分货物、服务与收益流，不能只拿商品进口一项推断资本流向。",
+      "category": "MACRO",
+      "tags": [
+        "美国",
+        "国际收支"
+      ],
+      "source_name": "美国经济分析局",
+      "source_url": "https://bea.gov/news/2026/us-international-transactions-and-investment-position-3rd-quarter-2026",
+      "image_url": null,
+      "published_at": "2026-12-18T08:30:00-05:00",
+      "evidence": "strong",
+      "extra": {}
+    },
+    {
+      "title": "大不列颠 11 月零售量环比增加 0.3%",
+      "summary": "英国国家统计局公布，10 月增幅下修至 0.6%；截至 11 月的三个月比此前三个月只增长 0.1%。非食品零售受部分商品发布和促销提前推动。",
+      "why_it_matters": "单月改善没有转化成同等强度的三个月趋势，不能仅凭一个月判断消费已经加速。",
+      "category": "MACRO",
+      "tags": [
+        "英国",
+        "零售",
+        "消费"
+      ],
+      "source_name": "英国国家统计局",
+      "source_url": "https://www.ons.gov.uk/businessindustryandtrade/retailindustry/bulletins/retailsales/november2026",
+      "image_url": null,
+      "published_at": null,
+      "evidence": "strong",
+      "extra": {}
+    },
+    {
+      "title": "中科院介绍胶球与核光钟两项入选《科学》年度突破的研究",
+      "summary": "中科院通报，BESⅢ 的胶球候选研究和核光钟进展入选《科学》年度突破。前者提供了支持候选解释的实验线索，并非对粒子身份的最终确认。",
+      "why_it_matters": "年度评选是回看研究的入口。读这类基础物理新闻，最好把观测信号与理论解释分开。",
+      "category": "CHINA",
+      "tags": [
+        "基础物理",
+        "粒子物理",
+        "核光钟"
+      ],
+      "source_name": "中国科学院",
+      "source_url": "https://www.cas.cn/yw/202612/t20261218_5126761.shtml",
+      "image_url": null,
+      "published_at": null,
+      "evidence": "strong",
+      "extra": {}
+    },
+    {
+      "title": "古老恒星 DESI 1917：铁极少，却富含部分重元素",
+      "summary": "欧洲南方天文台报道，DESI 1917 的铁丰度不到太阳的百万分之一，却相对富含锶和钡等元素。研究人员认为它可能来自第一代恒星的遗迹，但具体形成过程仍未明。",
+      "why_it_matters": "这种反常的元素组合可用来约束早期宇宙化学演化模型，不是直接看到第一代恒星。",
+      "category": "TECH",
+      "tags": [
+        "天文",
+        "恒星",
+        "元素丰度"
+      ],
+      "source_name": "欧洲南方天文台",
+      "source_url": "https://www.eso.org/public/news/eso2616/",
+      "image_url": null,
+      "published_at": null,
+      "evidence": "moderate",
+      "extra": {}
+    },
+    {
+      "title": "PHP 五个分支同时发布维护更新",
+      "summary": "PHP 项目发布 8.2.37、8.3.38、8.4.29、8.5.14 和 8.6.1，标为安全维护版本。",
+      "why_it_matters": "使用这些分支的团队可以先在现有分支应用修订并做回归，不必把维护补丁与大版本迁移绑在一起。",
+      "category": "OPEN_SOURCE",
+      "tags": [
+        "PHP",
+        "维护更新",
+        "开发"
+      ],
+      "source_name": "PHP 项目",
+      "source_url": "https://www.php.net/news/2026-12-17-1/php-8-2-37-php-8-3-38-php-8-4-29-php-8-5-14-and-php-8-6-1-released",
+      "image_url": null,
+      "published_at": null,
+      "evidence": "strong",
+      "extra": {}
+    }
+  ]
+}
