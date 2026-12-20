@@ -1,0 +1,312 @@
+{
+  "schema_version": 1,
+  "channel": "trending",
+  "date": "2026-12-20",
+  "generated_at": "2026-12-20T08:06:20.621+08:00",
+  "title": "Daily Trending Projects",
+  "summary": "今天值得试的是本地资料问答、DeepSeek 本地推理和并行智能体可视化。还有原生 Mac 听写、家庭照片自托管与 Linux 缺依赖排查；榜单活跃度和新发布信号都不代表长期采用。",
+  "top_picks": [
+    "researchbook-team/ResearchBook",
+    "antirez/ds4",
+    "ktataa/patchbay"
+  ],
+  "items": [
+    {
+      "title": "researchbook-team/ResearchBook",
+      "summary": "本地优先的文档问答，附来源引用，并提供 MCP 接口。",
+      "why_it_matters": "拿几份非敏感 PDF 验证答案能否追到原文，再决定是否纳入资料库。",
+      "category": "AI 工具",
+      "tags": [
+        "MCP",
+        "文档问答",
+        "本地优先"
+      ],
+      "source_name": "GitHub",
+      "source_url": "https://github.com/researchbook-team/ResearchBook",
+      "image_url": null,
+      "published_at": null,
+      "evidence": null,
+      "extra": {
+        "repo": "researchbook-team/ResearchBook",
+        "official_url": null,
+        "github_stars": null,
+        "stars_growth": null,
+        "trend_signal": "作者近期在 Show HN 发布；是试用信号，尚不能说明广泛采用。",
+        "trend_url": "https://news.ycombinator.com/show",
+        "language": null
+      }
+    },
+    {
+      "title": "antirez/ds4",
+      "summary": "用 Metal、CUDA 或 ROCm 本地运行 DeepSeek 4 Flash 和 PRO 的推理引擎。",
+      "why_it_matters": "想了解 DeepSeek 本地推理的性能上限，可以复测内存与吞吐；不能因为支持 Metal 就认为普通笔记本跑得动。",
+      "category": "本地 AI",
+      "tags": [
+        "DeepSeek",
+        "Metal",
+        "推理"
+      ],
+      "source_name": "GitHub",
+      "source_url": "https://github.com/antirez/ds4",
+      "image_url": null,
+      "published_at": null,
+      "evidence": null,
+      "extra": {
+        "repo": "antirez/ds4",
+        "official_url": null,
+        "github_stars": 24854,
+        "stars_growth": "+95（榜单 Today）",
+        "trend_signal": "GitHub Trending 当日快照。",
+        "trend_url": "https://github.com/trending",
+        "language": "C"
+      }
+    },
+    {
+      "title": "ktataa/patchbay",
+      "summary": "把并行执行的智能体和交接活动绘成实时地图。",
+      "why_it_matters": "需要分清哪些任务在跑、哪些在等待时，比轮流切聊天窗口直观。它是观察工具，不是调度系统。",
+      "category": "开发者工具",
+      "tags": [
+        "Agent",
+        "可视化",
+        "并行"
+      ],
+      "source_name": "GitHub",
+      "source_url": "https://github.com/ktataa/patchbay",
+      "image_url": null,
+      "published_at": null,
+      "evidence": null,
+      "extra": {
+        "repo": "ktataa/patchbay",
+        "official_url": null,
+        "github_stars": null,
+        "stars_growth": null,
+        "trend_signal": "Show HN 发帖及讨论。",
+        "trend_url": "https://news.ycombinator.com/item?id=50964416",
+        "language": null
+      }
+    },
+    {
+      "title": "NeedleVox",
+      "summary": "Apple Silicon 上的原生听写工具，作者称利用 macOS 本地语音识别并支持自定义技术词表。要求 macOS 26 或更新。",
+      "why_it_matters": "适合拿常说错的代码名、接口名比较识别效果，不必先相信开发者的性能自测。",
+      "category": "macOS 应用",
+      "tags": [
+        "听写",
+        "离线",
+        "Apple Silicon"
+      ],
+      "source_name": "项目官网",
+      "source_url": "https://needlevox.hooosberg.com/",
+      "image_url": null,
+      "published_at": null,
+      "evidence": null,
+      "extra": {
+        "repo": null,
+        "official_url": "https://needlevox.hooosberg.com/",
+        "github_stars": null,
+        "stars_growth": null,
+        "trend_signal": "12 月 19 日 Product Hunt 上榜，功能来自作者介绍。",
+        "trend_url": "https://www.producthunt.com/products/needlevox",
+        "language": null
+      }
+    },
+    {
+      "title": "lucas-gonzales-dev/pkgpls",
+      "summary": "把缺少的 Linux 依赖映射成发行版软件包名，提供命令行和智能体接口。",
+      "why_it_matters": "给跨发行版的构建说明减少猜包名；先确认支持目标发行版，不能直接推定内网 UOS 可用。",
+      "category": "开发者工具",
+      "tags": [
+        "Linux",
+        "包管理",
+        "MCP"
+      ],
+      "source_name": "GitHub",
+      "source_url": "https://github.com/lucas-gonzales-dev/pkgpls",
+      "image_url": null,
+      "published_at": null,
+      "evidence": null,
+      "extra": {
+        "repo": "lucas-gonzales-dev/pkgpls",
+        "official_url": null,
+        "github_stars": null,
+        "stars_growth": null,
+        "trend_signal": "开发者在 Show HN 发布。",
+        "trend_url": "https://news.ycombinator.com/show",
+        "language": null
+      }
+    },
+    {
+      "title": "andyfowler/addrbench",
+      "summary": "用同一批地址样本对比多个地理编码服务。",
+      "why_it_matters": "统一输入与误差口径，能定位哪些地区容易匹配失败，而不只看一个平均准确率；只使用获准样本。",
+      "category": "开发者工具",
+      "tags": [
+        "地理编码",
+        "评测"
+      ],
+      "source_name": "GitHub",
+      "source_url": "https://github.com/andyfowler/addrbench",
+      "image_url": null,
+      "published_at": null,
+      "evidence": null,
+      "extra": {
+        "repo": "andyfowler/addrbench",
+        "official_url": null,
+        "github_stars": null,
+        "stars_growth": null,
+        "trend_signal": "Show HN 作者演示。",
+        "trend_url": "https://news.ycombinator.com/item?id=50970307",
+        "language": null
+      }
+    },
+    {
+      "title": "immich-app/immich",
+      "summary": "自托管的照片与视频归档工具，面向个人和家庭媒体库。",
+      "why_it_matters": "适合大量亲子照片和视频，但建议用副本验证导入及备份恢复，再移交主相册。",
+      "category": "自托管应用",
+      "tags": [
+        "照片",
+        "家庭影像",
+        "自托管"
+      ],
+      "source_name": "GitHub",
+      "source_url": "https://github.com/immich-app/immich",
+      "image_url": null,
+      "published_at": null,
+      "evidence": null,
+      "extra": {
+        "repo": "immich-app/immich",
+        "official_url": null,
+        "github_stars": 122298,
+        "stars_growth": "+197（榜单 Today）",
+        "trend_signal": "成熟项目仍在 GitHub Trending 当日榜单。",
+        "trend_url": "https://github.com/trending",
+        "language": "TypeScript"
+      }
+    },
+    {
+      "title": "NVIDIA/physicsnemo",
+      "summary": "面向物理机器学习的开源框架，覆盖模型实验、训练和部署。",
+      "why_it_matters": "适合复现有公开数据的参考实验；换边界条件后仍要单独检验误差和物理约束。",
+      "category": "科学计算",
+      "tags": [
+        "物理机器学习",
+        "仿真"
+      ],
+      "source_name": "GitHub",
+      "source_url": "https://github.com/NVIDIA/physicsnemo",
+      "image_url": null,
+      "published_at": null,
+      "evidence": null,
+      "extra": {
+        "repo": "NVIDIA/physicsnemo",
+        "official_url": null,
+        "github_stars": 4114,
+        "stars_growth": "+305（榜单 Today）",
+        "trend_signal": "GitHub Trending 当日快照。",
+        "trend_url": "https://github.com/trending",
+        "language": "Python"
+      }
+    },
+    {
+      "title": "Fursoy",
+      "summary": "开放的乱序 RISC-V CPU/SoC，作者展示了在 FPGA 上启动 Alpine Linux。",
+      "why_it_matters": "适合学习从处理器到启动用户态的整条链路，不是现成的通用开发板。",
+      "category": "硬件",
+      "tags": [
+        "RISC-V",
+        "FPGA",
+        "开源硬件"
+      ],
+      "source_name": "项目官网",
+      "source_url": "https://fursoy.com/",
+      "image_url": null,
+      "published_at": null,
+      "evidence": null,
+      "extra": {
+        "repo": null,
+        "official_url": "https://fursoy.com/",
+        "github_stars": null,
+        "stars_growth": null,
+        "trend_signal": "作者在 Show HN 展示。",
+        "trend_url": "https://news.ycombinator.com/item?id=50969692",
+        "language": null
+      }
+    },
+    {
+      "title": "jeboldman-rgb/hyper-palace-4d",
+      "summary": "把四维几何切片做成可走动探索的单文件 WebGL2 演示。",
+      "why_it_matters": "可作为轻量几何可视化或创意编码示例，不用先搭一套引擎。",
+      "category": "创意工具",
+      "tags": [
+        "WebGL",
+        "可视化",
+        "几何"
+      ],
+      "source_name": "GitHub",
+      "source_url": "https://github.com/jeboldman-rgb/hyper-palace-4d",
+      "image_url": null,
+      "published_at": null,
+      "evidence": null,
+      "extra": {
+        "repo": "jeboldman-rgb/hyper-palace-4d",
+        "official_url": null,
+        "github_stars": null,
+        "stars_growth": null,
+        "trend_signal": "Show HN 作者展示。",
+        "trend_url": "https://news.ycombinator.com/item?id=50970312",
+        "language": null
+      }
+    },
+    {
+      "title": "Elephant",
+      "summary": "让志愿者把本机存储空间贡献给档案保存项目。",
+      "why_it_matters": "适合想具体了解分布式长期保存的人；参与前先确认占用的磁盘、带宽以及托管内容。",
+      "category": "实验项目",
+      "tags": [
+        "数字档案",
+        "分布式存储"
+      ],
+      "source_name": "项目官网",
+      "source_url": "https://elephant.stavros.io/",
+      "image_url": null,
+      "published_at": null,
+      "evidence": null,
+      "extra": {
+        "repo": null,
+        "official_url": "https://elephant.stavros.io/",
+        "github_stars": null,
+        "stars_growth": null,
+        "trend_signal": "近期开发者在 Hacker News 介绍。",
+        "trend_url": "https://news.ycombinator.com/item?id=50965540",
+        "language": null
+      }
+    },
+    {
+      "title": "google/GNM",
+      "summary": "开放的人体参数模型与感知工具，首批从 GNM Head 开始。",
+      "why_it_matters": "值得用于头像和三维研究原型；使用前分开检查代码、模型和数据的许可。",
+      "category": "创意技术",
+      "tags": [
+        "3D",
+        "人体模型",
+        "计算机视觉"
+      ],
+      "source_name": "GitHub",
+      "source_url": "https://github.com/google/GNM",
+      "image_url": null,
+      "published_at": null,
+      "evidence": null,
+      "extra": {
+        "repo": "google/GNM",
+        "official_url": null,
+        "github_stars": 2915,
+        "stars_growth": "+329（榜单 Today）",
+        "trend_signal": "登上 GitHub Trending 当日榜单。",
+        "trend_url": "https://github.com/trending",
+        "language": "Python"
+      }
+    }
+  ]
+}
