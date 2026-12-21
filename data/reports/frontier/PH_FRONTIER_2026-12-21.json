@@ -1,0 +1,257 @@
+{
+  "schema_version": 1,
+  "channel": "frontier",
+  "date": "2026-12-21",
+  "generated_at": "2026-12-21T13:24:05.260Z",
+  "title": "每日前沿简报",
+  "summary": "实时多模态、MCP 图像能力与模型专门化提升 AI 工作流可用性；同时关注医疗监管、国内数据服务用电与宏观政策。科研开放数据有助于验证模型，不等同商业或临床结果。",
+  "items": [
+    {
+      "title": "OpenAI GPT Live 1.2：全双工视频语音交互",
+      "summary": "OpenAI 12月18日发布 GPT Live 1.2，面向实时视频和语音交互。支持在移动端分享摄像头或屏幕，在对话中同时理解和响应；付费账户和 API 的具体可用性仍取决于 rollout。",
+      "why_it_matters": "实时多模态交互从轮流说话走向连续互动，适合远程协助和实时讲解；实际延迟及打断表现仍要实测。",
+      "category": "AI",
+      "tags": [
+        "实时语音",
+        "多模态",
+        "OpenAI"
+      ],
+      "source_name": "OpenAI",
+      "source_url": "https://openai.com/zh-Hans-CN/index/introducing-gpt-live-1-2/",
+      "image_url": null,
+      "published_at": null,
+      "evidence": "strong",
+      "extra": {
+        "publication_date": "2026-12-18"
+      }
+    },
+    {
+      "title": "Anthropic 远程 MCP 连接器支持图像返回",
+      "summary": "12月18日发布说明加入远程 MCP 工具的原生图像返回能力，需使用 mcp-client-2026-11-21 beta header。仍是 beta，非通用稳定承诺。",
+      "why_it_matters": "远程 MCP 可更自然地传回视觉结果，减少将图像转成文本或另外下载的工作；上线前需核对客户端及接口版本。",
+      "category": "AI",
+      "tags": [
+        "MCP",
+        "Claude",
+        "API"
+      ],
+      "source_name": "Anthropic",
+      "source_url": "https://platform.claude.com/docs/en/release-notes/overview",
+      "image_url": null,
+      "published_at": null,
+      "evidence": "strong",
+      "extra": {
+        "publication_date": "2026-12-18"
+      }
+    },
+    {
+      "title": "Google Model Specializer：实验性自动模型专门化",
+      "summary": "Google Research 介绍以自动数据检查、提示工程及微调组合进行快速原型开发的实验系统。MedFact 示例中，研究方报告宏平均 F1 从53%升至72.6%，涉及重新划分及标签调整，不能归因于单一微调步骤。",
+      "why_it_matters": "能帮助分析数据质量与任务特化收益；医学基准是模拟/去标识实验，不等同临床验证。",
+      "category": "AI",
+      "tags": [
+        "微调",
+        "数据质量",
+        "评测"
+      ],
+      "source_name": "Google Research",
+      "source_url": "https://www.research.google/blog/beyond-the-bottleneck-rapid-ai-prototyping-with-model-specializer/",
+      "image_url": null,
+      "published_at": null,
+      "evidence": "moderate",
+      "extra": {
+        "publication_date": "2026-12-18"
+      }
+    },
+    {
+      "title": "AMoMo：从单张照片和文本生成三维人体运动",
+      "summary": "12月18日预印本提出从单图与动作文字推断带接触关系和实际尺度的3D运动。研究表明模型可生成更符合场景关系的动作表达，但不是实体物理验证。",
+      "why_it_matters": "适合关注视频、动画及真人互动的创作者；真实交互与稳定长镜头仍需独立评估。",
+      "category": "AI",
+      "tags": [
+        "3D",
+        "人体运动",
+        "生成模型"
+      ],
+      "source_name": "arXiv",
+      "source_url": "https://arxiv.org/abs/2612.29449",
+      "image_url": null,
+      "published_at": null,
+      "evidence": "moderate",
+      "extra": {
+        "publication_date": "2026-12-18"
+      }
+    },
+    {
+      "title": "FDA 最终指南：降低人体组织供体结核及脓毒症风险",
+      "summary": "FDA 12月18日最终发布供体资格相关指南，强调结核筛查与未缓解的确诊脓毒症供体排除，建议在六个月内实施。指南不是新颁布法定义务。",
+      "why_it_matters": "移植组织安全管理更明确，风险筛查需与临床线索和供体记录结合。",
+      "category": "MEDICINE",
+      "tags": [
+        "FDA",
+        "移植安全",
+        "结核"
+      ],
+      "source_name": "FDA",
+      "source_url": "https://www.fda.gov/news-events/press-announcements/fda-finalizes-guidances-aimed-reducing-risk-tuberculosis-transmission-and-sepsis-risk-through",
+      "image_url": null,
+      "published_at": null,
+      "evidence": "strong",
+      "extra": {
+        "publication_date": "2026-12-18"
+      }
+    },
+    {
+      "title": "Camurus 肢端肥大症长效奥曲肽收到第二份完整回复函",
+      "summary": "12月19日公司披露，在美国递交的 CAM2029 肢端肥大症适应证申请再次收到 FDA 完整回复函。公司称仍涉及欧洲生产场所检查及美国生产相关补件审查；FDA 函件未公开，药物尚未获本轮批准。",
+      "why_it_matters": "审批不确定性不仅来自疗效，也可能来自制造质量与审查流程；不能推断本次监管结论涉及新的安全风险。",
+      "category": "MEDICINE",
+      "tags": [
+        "罕见病",
+        "长效制剂",
+        "药品审批"
+      ],
+      "source_name": "Camurus",
+      "source_url": "https://www.camurus.com/media/press-releases/2026/camurus-provides-new-regulatory-update-on-cam2029-in-acromegaly-in-the-us/",
+      "image_url": null,
+      "published_at": null,
+      "evidence": "moderate",
+      "extra": {
+        "publication_date": "2026-12-19"
+      }
+    },
+    {
+      "title": "国家能源局：11月全社会用电量同比增长4.3%",
+      "summary": "国家能源局12月19日发布11月用电情况，全社会用电量8720亿千瓦时，同比增长4.3%，工业用电增长2.1%；互联网数据服务用电增长36.3%。",
+      "why_it_matters": "数据服务用电明显快于整体，是数字基础设施扩张的实物观察指标，但不能把全部增量归因于 AI。",
+      "category": "MACRO",
+      "tags": [
+        "用电量",
+        "数据中心",
+        "中国经济"
+      ],
+      "source_name": "国家能源局",
+      "source_url": "https://www.nea.gov.cn/20261219/e8a65c880f0d4788b346a5f23eb93fe9/c.html",
+      "image_url": null,
+      "published_at": null,
+      "evidence": "strong",
+      "extra": {
+        "publication_date": "2026-12-19"
+      }
+    },
+    {
+      "title": "中国经济年会：强调扩大内需、就业与政策协调",
+      "summary": "新华社12月20日报道，韩文秀在年会上谈到促进收入增长、优化以旧换新、治理拖欠企业账款和低效竞争等重点方向。内容为政策议程和部署，不代表所有具体措施已经实施。",
+      "why_it_matters": "关注后续可量化的财政投入、居民收入和企业现金流改善，而非仅凭表态预测市场。",
+      "category": "CHINA",
+      "tags": [
+        "扩大内需",
+        "就业",
+        "宏观政策"
+      ],
+      "source_name": "新华社",
+      "source_url": "https://imgs.news.cn/fortune/20261220/6cf4ea9d692847039a3c6e56265ae6ae/c.html",
+      "image_url": null,
+      "published_at": null,
+      "evidence": "strong",
+      "extra": {
+        "publication_date": "2026-12-20"
+      }
+    },
+    {
+      "title": "欧元区10月建筑产出环比下降0.4%",
+      "summary": "Eurostat 12月18日公布，10月欧元区与欧盟建筑产出均环比下降0.4%，欧元区同比下降2.9%。土木工程环比上涨0.5%，建筑物施工基本持平。",
+      "why_it_matters": "建筑市场恢复不均衡；数据早于最近欧洲央行利率决定，不能将其解释为最新政策结果。",
+      "category": "MACRO",
+      "tags": [
+        "欧元区",
+        "建筑",
+        "经济指标"
+      ],
+      "source_name": "Eurostat",
+      "source_url": "https://ec.europa.eu/eurostat/en/web/products-euro-indicators/w/4-18122026-ap",
+      "image_url": null,
+      "published_at": null,
+      "evidence": "strong",
+      "extra": {
+        "publication_date": "2026-12-18"
+      }
+    },
+    {
+      "title": "中国科学院广州能源所 REX-Grid：风光选址与电网协同优化",
+      "summary": "12月18日公布相关研究，开放的 REX-Grid 用于在资源条件、供需及电网约束下联合选择可再生能源项目位置。研究含南方五省情景。",
+      "why_it_matters": "可用于规划方案比较与量化取舍；情景结果不等于实际建成电网的性能或节省。",
+      "category": "TECH",
+      "tags": [
+        "可再生能源",
+        "电网",
+        "优化"
+      ],
+      "source_name": "中国科学院广州能源研究所",
+      "source_url": "https://giec.cas.cn/kxyj2016/kyjz2016/202612/t20261218_8326988.html",
+      "image_url": null,
+      "published_at": null,
+      "evidence": "moderate",
+      "extra": {
+        "publication_date": "2026-12-18"
+      }
+    },
+    {
+      "title": "NASA TWTR：开放动力升力风洞验证资料",
+      "summary": "NASA 12月18日发布包含六种构型的动力升力风洞验证实验资料，为相关模拟和计算模型提供对照。",
+      "why_it_matters": "实验数据有助于模型复现和验证，不能等同于实际航空器的飞行认证。",
+      "category": "TECH",
+      "tags": [
+        "NASA",
+        "实验数据",
+        "航空工程"
+      ],
+      "source_name": "NASA",
+      "source_url": "https://ntrs.nasa.gov/citations/20260011439",
+      "image_url": null,
+      "published_at": null,
+      "evidence": "strong",
+      "extra": {
+        "publication_date": "2026-12-18"
+      }
+    },
+    {
+      "title": "ESA：MetOp-SG B1 气象卫星发射推迟",
+      "summary": "ESA 12月20日更新 Ariane 6 搭载气象卫星的发射计划，预计调整到12月22日01:36 CET。今晨尚未确认发射或入轨。",
+      "why_it_matters": "新一代气象观测系统进展值得追踪；发射时间和后续在轨状态仍须官方确认。",
+      "category": "TECH",
+      "tags": [
+        "ESA",
+        "气象卫星",
+        "地球观测"
+      ],
+      "source_name": "ESA",
+      "source_url": "https://www.esa.int/articles/about-us/directorates/earth-observation-programmes/meteorological-missions/metop-second-generation/watch-live-metop-sg-b1-launch-on-ariane-6",
+      "image_url": null,
+      "published_at": null,
+      "evidence": "strong",
+      "extra": {
+        "publication_date": "2026-12-20"
+      }
+    },
+    {
+      "title": "Linux Foundation：2026 年开源研究年度回顾",
+      "summary": "Linux Foundation 12月18日总结全年29项实证研究，主题涵盖开源治理、AI、组织投资回报与软件生态。",
+      "why_it_matters": "企业选择开源或自建分支时可借用治理、维护成本及风险分析框架；不可把研究中的收益普遍套用到任意团队。",
+      "category": "OPEN_SOURCE",
+      "tags": [
+        "开源治理",
+        "企业软件",
+        "ROI"
+      ],
+      "source_name": "Linux Foundation",
+      "source_url": "https://www.linuxfoundation.org/blog/a-banner-year-for-insights-reflecting-on-2026-research",
+      "image_url": null,
+      "published_at": null,
+      "evidence": "moderate",
+      "extra": {
+        "publication_date": "2026-12-18"
+      }
+    }
+  ]
+}
