@@ -1,0 +1,315 @@
+{
+  "schema_version": 1,
+  "channel": "trending",
+  "date": "2026-12-21",
+  "generated_at": "2026-12-21T13:24:05.260Z",
+  "title": "Daily Trending Projects",
+  "summary": "画布浏览器、原生 Mac 菜单栏与 GIF 编码值得优先试用；Agent 协议、知识镜像、搜索引擎和 SSD 内存分层体现基础设施创新。热度为早晨采样的公开榜单或 HN 快照，不等同实际使用量。",
+  "top_picks": [
+    "Canvas Browser",
+    "stablebox/StableBar",
+    "jordanful/supergif"
+  ],
+  "items": [
+    {
+      "title": "Canvas Browser",
+      "summary": "以无限画布组织浏览网页，Option 点击将新页放在来源旁侧；针对 macOS 15+ Apple Silicon，非 AI 浏览器。",
+      "why_it_matters": "适合多源研究与网页互相对照，先拿公开资料测试，不把隐私或性能承诺当已验证。",
+      "category": "浏览器",
+      "tags": [
+        "macOS",
+        "画布",
+        "研究"
+      ],
+      "source_name": "Canvas Browser",
+      "source_url": "https://canvasbrowser.io/",
+      "image_url": null,
+      "published_at": null,
+      "evidence": null,
+      "extra": {
+        "repo": null,
+        "official_url": "https://canvasbrowser.io/",
+        "github_stars": null,
+        "stars_growth": null,
+        "trend_signal": "Show HN 391票、173评论，早期产品关注信号。",
+        "trend_url": "https://news.ycombinator.com/item?id=50975131",
+        "language": null
+      }
+    },
+    {
+      "title": "stablebox/StableBar",
+      "summary": "macOS 14+ Apple Silicon 原生菜单栏，可配置主题、小组件、JSON 与窗口管理工具联动。",
+      "why_it_matters": "对偏好原生精致界面的用户值得一试；并非已证实可取代 iStat Menus 的深入指标。",
+      "category": "macOS 工具",
+      "tags": [
+        "菜单栏",
+        "配置",
+        "Apple Silicon"
+      ],
+      "source_name": "GitHub",
+      "source_url": "https://github.com/stablebox/StableBar",
+      "image_url": null,
+      "published_at": null,
+      "evidence": null,
+      "extra": {
+        "repo": "stablebox/StableBar",
+        "official_url": "https://stablebar.app/",
+        "github_stars": 646,
+        "stars_growth": null,
+        "trend_signal": "GitHub 646 stars，Show HN 4票；项目有关注但当天讨论不多。",
+        "trend_url": "https://news.ycombinator.com/item?id=50981439",
+        "language": null
+      }
+    },
+    {
+      "title": "jordanful/supergif",
+      "summary": "Rust GIF89a 编码工具；作者在11段同等视觉质量样片中报告体积减少26%–32%，需 Python/FFmpeg，整体视频保留在内存中。",
+      "why_it_matters": "处理短动图尤其有价值；长视频应先评估内存、速度和质量。",
+      "category": "创意工具",
+      "tags": [
+        "GIF",
+        "FFmpeg",
+        "视频"
+      ],
+      "source_name": "GitHub",
+      "source_url": "https://github.com/jordanful/supergif",
+      "image_url": null,
+      "published_at": null,
+      "evidence": null,
+      "extra": {
+        "repo": "jordanful/supergif",
+        "official_url": null,
+        "github_stars": 118,
+        "stars_growth": null,
+        "trend_signal": "早晨 Show HN 161票、39评论，存在直接的开发者试用讨论。",
+        "trend_url": "https://news.ycombinator.com/item?id=50950997",
+        "language": "Rust"
+      }
+    },
+    {
+      "title": "HiveForensics-AI/knolo-core",
+      "summary": "将知识整理成可移植的本地内容寻址镜像，可通过 MCP 提供知识和来源记录。",
+      "why_it_matters": "有助于离线资料与 Agent 使用同一份可验证版本；来源凭据不证明内容为真。",
+      "category": "AI 知识基础设施",
+      "tags": [
+        "MCP",
+        "本地优先",
+        "可验证"
+      ],
+      "source_name": "GitHub",
+      "source_url": "https://github.com/HiveForensics-AI/knolo-core",
+      "image_url": null,
+      "published_at": null,
+      "evidence": null,
+      "extra": {
+        "repo": "HiveForensics-AI/knolo-core",
+        "official_url": null,
+        "github_stars": 725,
+        "stars_growth": "+326（榜单 Today）",
+        "trend_signal": "GitHub Trending 当日快照。",
+        "trend_url": "https://github.com/trending",
+        "language": "JavaScript"
+      }
+    },
+    {
+      "title": "1jehuang/jcode",
+      "summary": "Rust 编写的 Agent 工作环境，通过共享守护进程协调多个 Agent 和会话。",
+      "why_it_matters": "多任务和长会话有潜力；项目自身脚本内存基准不代表生产长上下文表现，内网还要验证模型及权限。",
+      "category": "AI Agent",
+      "tags": [
+        "CLI",
+        "多 Agent",
+        "Rust"
+      ],
+      "source_name": "GitHub",
+      "source_url": "https://github.com/1jehuang/jcode",
+      "image_url": null,
+      "published_at": null,
+      "evidence": null,
+      "extra": {
+        "repo": "1jehuang/jcode",
+        "official_url": null,
+        "github_stars": 22990,
+        "stars_growth": "+180（榜单 Today）",
+        "trend_signal": "GitHub Trending 当日快照。",
+        "trend_url": "https://github.com/trending",
+        "language": "Rust"
+      }
+    },
+    {
+      "title": "ag-ui-protocol/ag-ui",
+      "summary": "Agent 与用户界面的事件流协议，1.0稳定规范及 TypeScript/Python/.NET SDK，声称兼容旧版双向交互。",
+      "why_it_matters": "适合为 Agent 建统一交互前端；集成前验证版本转换和事件边界。",
+      "category": "Agent 协议",
+      "tags": [
+        "SDK",
+        "UI",
+        "协议"
+      ],
+      "source_name": "GitHub",
+      "source_url": "https://github.com/ag-ui-protocol/ag-ui",
+      "image_url": null,
+      "published_at": null,
+      "evidence": null,
+      "extra": {
+        "repo": "ag-ui-protocol/ag-ui",
+        "official_url": null,
+        "github_stars": 23268,
+        "stars_growth": "+91（榜单 Today）",
+        "trend_signal": "GitHub Trending 当日快照。",
+        "trend_url": "https://github.com/trending",
+        "language": "TypeScript"
+      }
+    },
+    {
+      "title": "google-research/harness2",
+      "summary": "研究在固定模型下通过任务与学习循环递归优化 Agent harness 的方法及代码。",
+      "why_it_matters": "可推动从只选模型转向比较工作流；须控成本、权限和复现约束。",
+      "category": "AI 研究",
+      "tags": [
+        "Harness",
+        "Agent",
+        "评测"
+      ],
+      "source_name": "GitHub",
+      "source_url": "https://github.com/google-research/harness2",
+      "image_url": null,
+      "published_at": null,
+      "evidence": null,
+      "extra": {
+        "repo": "google-research/harness2",
+        "official_url": null,
+        "github_stars": 30788,
+        "stars_growth": "+357（榜单 Today）",
+        "trend_signal": "GitHub Trending 当日快照。",
+        "trend_url": "https://github.com/trending",
+        "language": "Python"
+      }
+    },
+    {
+      "title": "luxir-search/luxir",
+      "summary": "Solr 原作者开发的混合文本、向量、facet 与分析搜索系统，为预发行阶段，默认 loopback，无内置认证。",
+      "why_it_matters": "可比较搜索架构，但 API 和索引可能变更，不直接用于对外线上服务。",
+      "category": "搜索",
+      "tags": [
+        "C++",
+        "向量检索",
+        "全文"
+      ],
+      "source_name": "GitHub",
+      "source_url": "https://github.com/luxir-search/luxir",
+      "image_url": null,
+      "published_at": null,
+      "evidence": null,
+      "extra": {
+        "repo": "luxir-search/luxir",
+        "official_url": null,
+        "github_stars": 177,
+        "stars_growth": null,
+        "trend_signal": "Show HN 93票、16评论。",
+        "trend_url": "https://news.ycombinator.com/item?id=50979538",
+        "language": "C++"
+      }
+    },
+    {
+      "title": "Shabang-Systems/elucidate",
+      "summary": "离线画布式演示与动画工具，尝试程序化组织演示内容，基于 Tauri。",
+      "why_it_matters": "值得关注可复现的演示编辑方式；项目早期，不宜承担紧急正式演出。",
+      "category": "演示工具",
+      "tags": [
+        "动画",
+        "离线",
+        "Tauri"
+      ],
+      "source_name": "GitHub",
+      "source_url": "https://github.com/Shabang-Systems/elucidate",
+      "image_url": null,
+      "published_at": null,
+      "evidence": null,
+      "extra": {
+        "repo": "Shabang-Systems/elucidate",
+        "official_url": null,
+        "github_stars": 0,
+        "stars_growth": null,
+        "trend_signal": "Show HN 3票；是实验信号，不是广泛采用。",
+        "trend_url": "https://news.ycombinator.com/item?id=50980501",
+        "language": null
+      }
+    },
+    {
+      "title": "lschaffer/hypura",
+      "summary": "为 Mac 的 GGUF 本地模型尝试用 SSD 作为内存层；作者测试 M4 Pro 24GB 下约33.6 GiB Qwen4 模型有9–13.8 tok/s的结果。",
+      "why_it_matters": "显存不足时有探索价值，但不能据此推断 M1 Pro 表现；关注 SSD 压力与上下文长度。",
+      "category": "本地 AI",
+      "tags": [
+        "GGUF",
+        "SSD",
+        "Mac"
+      ],
+      "source_name": "GitHub",
+      "source_url": "https://github.com/lschaffer/hypura",
+      "image_url": null,
+      "published_at": null,
+      "evidence": null,
+      "extra": {
+        "repo": "lschaffer/hypura",
+        "official_url": null,
+        "github_stars": 5,
+        "stars_growth": null,
+        "trend_signal": "Show HN 4票；测试尚以作者结果为主。",
+        "trend_url": "https://news.ycombinator.com/item?id=50975333",
+        "language": "Rust"
+      }
+    },
+    {
+      "title": "macedotavares/aleph",
+      "summary": "GPL 本地优先大纲与知识图谱工具，提供 PDF 剪藏及日历能力，目前主要在 Mac 测试。",
+      "why_it_matters": "适合对比轻量本地资料工作流；Linux/Windows 移植与长期维护尚未证实。",
+      "category": "生产力",
+      "tags": [
+        "大纲",
+        "本地优先",
+        "知识图谱"
+      ],
+      "source_name": "GitHub",
+      "source_url": "https://github.com/macedotavares/aleph",
+      "image_url": null,
+      "published_at": null,
+      "evidence": null,
+      "extra": {
+        "repo": "macedotavares/aleph",
+        "official_url": null,
+        "github_stars": 0,
+        "stars_growth": null,
+        "trend_signal": "Show HN 5票，属于新项目试用信号。",
+        "trend_url": "https://news.ycombinator.com/item?id=50980567",
+        "language": null
+      }
+    },
+    {
+      "title": "wojfil/iskierka",
+      "summary": "实验性配对语法生成工具，利用随机种子产生对应的自然语言及代码字符串。",
+      "why_it_matters": "有潜力构建语法属性和可复现合成测试，不是实际事实训练集。",
+      "category": "开发者工具",
+      "tags": [
+        "合成数据",
+        "测试",
+        "语法"
+      ],
+      "source_name": "GitHub",
+      "source_url": "https://github.com/wojfil/iskierka",
+      "image_url": null,
+      "published_at": null,
+      "evidence": null,
+      "extra": {
+        "repo": "wojfil/iskierka",
+        "official_url": null,
+        "github_stars": 0,
+        "stars_growth": null,
+        "trend_signal": "Show HN 37票、3评论。",
+        "trend_url": "https://news.ycombinator.com/item?id=50981562",
+        "language": "C++"
+      }
+    }
+  ]
+}
