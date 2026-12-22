@@ -1,0 +1,321 @@
+{
+  "schema_version": 1,
+  "channel": "trending",
+  "date": "2026-12-23",
+  "generated_at": "2026-12-22T23:59:17.396Z",
+  "title": "Daily Trending Projects",
+  "summary": "今日重点是把 Agent 置于可控的桌面环境并提升代码审查可验证性，同时出现了适合照片筛选的原生 Mac 客户端和支持 AI 修订的自托管 Markdown 协作。微型英语语音、3D 电子实验室和 Linux 系统语言也值得留意。",
+  "top_picks": [
+    "alibaba/open-code-review",
+    "NVIDIA/NOCA",
+    "Semblense for Immich"
+  ],
+  "items": [
+    {
+      "title": "alibaba/open-code-review",
+      "summary": "把确定性的差异文件选择、规则匹配、评论定位和 LLM Agent 的上下文判断结合，以减轻大批次代码审查漏文件、行号错位等问题。",
+      "why_it_matters": "尤其适合有存量代码迁移、批量 Review 的团队研究其分组及证据定位设计；需 Git 2.41+ 和 ocr CLI，内网模型与 CodeBuddy 兼容性需实测。不要把模型结论当作确定性证明。",
+      "category": "开发工具",
+      "tags": [
+        "代码审查",
+        "Agent",
+        "Java"
+      ],
+      "source_name": "GitHub",
+      "source_url": "https://github.com/alibaba/open-code-review",
+      "image_url": null,
+      "published_at": null,
+      "evidence": "strong",
+      "extra": {
+        "repo": "alibaba/open-code-review",
+        "official_url": "https://github.com/alibaba/open-code-review",
+        "github_stars": 59917,
+        "stars_growth": "+55（GitHub Trending Today）",
+        "trend_signal": "GitHub Trending Today 榜单增加 55 星（非严格滚动24小时）",
+        "language": "Go",
+        "trend_url": "https://github.com/trending"
+      }
+    },
+    {
+      "title": "NVIDIA/NOCA",
+      "summary": "通过 CLI 调度隔离的 Agent 沙箱和独立目标 VM，提供计算机、浏览器、终端控制及运行记录，使用 OpenShell 管理网络与文件策略。",
+      "why_it_matters": "可研究多个实验并行与可审计的桌面操作，尤其适合想知道 Agent 任务究竟执行了什么的人。部署需要 VM、镜像和模型端点，不是轻量本机桌面助手。",
+      "category": "AI / Agent",
+      "tags": [
+        "Computer Use",
+        "OpenShell",
+        "VM"
+      ],
+      "source_name": "GitHub",
+      "source_url": "https://github.com/NVIDIA/NOCA",
+      "image_url": null,
+      "published_at": null,
+      "evidence": "strong",
+      "extra": {
+        "repo": "NVIDIA/NOCA",
+        "official_url": "https://github.com/NVIDIA/NOCA",
+        "github_stars": 8133,
+        "stars_growth": "+2494（GitHub Trending Today）",
+        "trend_signal": "GitHub Trending Today 榜单增加 2494 星（非严格滚动24小时）",
+        "language": "Python",
+        "trend_url": "https://github.com/trending",
+        "paper_url": "https://arxiv.org/abs/2612.29645"
+      }
+    },
+    {
+      "title": "Semblense for Immich",
+      "summary": "第三方原生 macOS 相册客户端，连接 Immich 服务后按日期、人像、地点或描述筛选素材；支持导出和相册操作。",
+      "why_it_matters": "如果准备把多来源照片统一到 Immich，可先用内置样本库看交互，再用少量素材检查动态照片和视频是否符合工作流。它不是独立相册服务器，也不修复 OPPO 端索引。要求 macOS 26+、Immich 3.2+，官网提供免费试用，正式许可付费。",
+      "category": "桌面应用",
+      "tags": [
+        "macOS",
+        "Immich",
+        "相册"
+      ],
+      "source_name": "官网",
+      "source_url": "https://semblense.ricobeck.de/",
+      "image_url": null,
+      "published_at": null,
+      "evidence": "moderate",
+      "extra": {
+        "repo": null,
+        "official_url": "https://semblense.ricobeck.de/",
+        "github_stars": null,
+        "stars_growth": null,
+        "trend_signal": "Show HN 榜单抓取时 83 分，讨论热度不等于使用量",
+        "language": null,
+        "trend_url": "https://news.ycombinator.com/item?id=51008514"
+      }
+    },
+    {
+      "title": "mr-karan/paraph",
+      "summary": "自托管 Markdown 协作编辑器，支持实时协同、批注、修订建议、审批和版本历史；MCP 可用仅建议权限的 token。",
+      "why_it_matters": "可做技术方案多人评审，把 AI 的修改作为建议保留，接受与否由人决定。早期项目，先用虚构文档验证权限、导出与备份；AGPL-3.0。",
+      "category": "生产力",
+      "tags": [
+        "Markdown",
+        "MCP",
+        "自托管"
+      ],
+      "source_name": "GitHub",
+      "source_url": "https://github.com/mr-karan/paraph",
+      "image_url": null,
+      "published_at": null,
+      "evidence": "moderate",
+      "extra": {
+        "repo": "mr-karan/paraph",
+        "official_url": "https://github.com/mr-karan/paraph",
+        "github_stars": 8,
+        "stars_growth": null,
+        "trend_signal": "Show HN 榜单抓取时 55 分，讨论热度不等于使用量",
+        "language": "Rust",
+        "trend_url": "https://news.ycombinator.com/item?id=51010129"
+      }
+    },
+    {
+      "title": "mesmertech/mesm-tts",
+      "summary": "Kokoro 等模型蒸馏出的微型英语 TTS，可用浏览器内 WebAssembly 运行。模型卡报告最小浏览器包约 0.74 MB、特定单线程基准最高约 1326 倍实时。",
+      "why_it_matters": "适合尝试离线英文朗读、短片占位旁白和低延迟语音交互。数字是作者基准，不代表所有设备的速度或音质，不支持由此推断中文效果。",
+      "category": "AI / 音频",
+      "tags": [
+        "TTS",
+        "WebAssembly",
+        "本地推理"
+      ],
+      "source_name": "Hugging Face",
+      "source_url": "https://huggingface.co/mesmertech/mesm-tts",
+      "image_url": null,
+      "published_at": null,
+      "evidence": "moderate",
+      "extra": {
+        "repo": null,
+        "official_url": "https://huggingface.co/mesmertech/mesm-tts",
+        "github_stars": null,
+        "stars_growth": null,
+        "trend_signal": "Show HN 榜单抓取时 232 分，讨论热度不等于使用量",
+        "language": null,
+        "trend_url": "https://news.ycombinator.com/item?id=51000025",
+        "demo_url": "https://mesmer.tools/free-tools/tts-generator"
+      }
+    },
+    {
+      "title": "Jakubantalik/transitions.dev",
+      "summary": "一组可预览和复用的界面 CSS 动效，包含布局变化、下拉框、模态窗口、数字切换和错误提示；提供 Agent Skill 与 CLI。",
+      "why_it_matters": "适合给个人工具补细腻的反馈与过渡，免费代码片段带 reduced-motion 支持；Pro 部分需要授权及登录，勿假设全部动效免费。",
+      "category": "设计工具",
+      "tags": [
+        "CSS",
+        "动效",
+        "Skills"
+      ],
+      "source_name": "GitHub",
+      "source_url": "https://github.com/Jakubantalik/transitions.dev",
+      "image_url": null,
+      "published_at": null,
+      "evidence": "strong",
+      "extra": {
+        "repo": "Jakubantalik/transitions.dev",
+        "official_url": "https://github.com/Jakubantalik/transitions.dev",
+        "github_stars": 7355,
+        "stars_growth": "+110（GitHub Trending Today）",
+        "trend_signal": "GitHub Trending Today 榜单增加 110 星（非严格滚动24小时）",
+        "language": "HTML",
+        "trend_url": "https://github.com/trending"
+      }
+    },
+    {
+      "title": "Prestical/BreadPilot",
+      "summary": "把 Pico、Arduino Uno 等硬件项目放到 3D 面包板进行教学、虚拟接线与运行模拟。v0.6.1 更新在 Show HN 曝光。",
+      "why_it_matters": "很适合先在电脑上体验一个 LED 或按钮的小项目，再转到真实板子；教程及 Playground 可离线不用 AI。作者自测亦承认模拟覆盖有限、Uno 生成逻辑可能出错，真实接线仍需核验。",
+      "category": "教育 / 创客",
+      "tags": [
+        "Arduino",
+        "Pico",
+        "3D 模拟"
+      ],
+      "source_name": "GitHub",
+      "source_url": "https://github.com/Prestical/BreadPilot",
+      "image_url": null,
+      "published_at": null,
+      "evidence": "moderate",
+      "extra": {
+        "repo": "Prestical/BreadPilot",
+        "official_url": "https://github.com/Prestical/BreadPilot",
+        "github_stars": 29,
+        "stars_growth": null,
+        "trend_signal": "Show HN 榜单抓取时 9 分，讨论热度不等于使用量",
+        "language": null,
+        "trend_url": "https://news.ycombinator.com/item?id=50995450",
+        "release_signal": "Show HN v0.6.1"
+      }
+    },
+    {
+      "title": "earendil-works/pi",
+      "summary": "可扩展 CLI Agent 工具包，提供统一 LLM 接入、扩展、Skills、交互 TUI、JSON / RPC 模式和 TypeScript SDK。",
+      "why_it_matters": "适合研究极简 Agent 核心与可组合的自动化，尤其是有内部模型接口时的自定义工作流。新版要求 Node.js 22.19+；UOS 兼容性与内部 API 授权要另测。",
+      "category": "AI / Agent",
+      "tags": [
+        "CLI",
+        "TUI",
+        "SDK"
+      ],
+      "source_name": "GitHub",
+      "source_url": "https://github.com/earendil-works/pi",
+      "image_url": null,
+      "published_at": null,
+      "evidence": "strong",
+      "extra": {
+        "repo": "earendil-works/pi",
+        "official_url": "https://github.com/earendil-works/pi",
+        "github_stars": 128450,
+        "stars_growth": "+310（GitHub Trending Today）",
+        "trend_signal": "GitHub Trending Today 榜单增加 310 星（非严格滚动24小时）",
+        "language": "TypeScript",
+        "trend_url": "https://github.com/trending"
+      }
+    },
+    {
+      "title": "deepseek-ai/3FS",
+      "summary": "AI 训练和推理的分布式文件系统，通过 CRAQ 复制、事务型元数据、FUSE/USRBIO 等提供并行 I/O；官方文档包含超大规模 KV cache 的生产测量。",
+      "why_it_matters": "理解为什么大模型推理也需要高带宽持久存储；官方报告的数百节点规模不是普通设备可复现的性能，适合架构调研而非个人部署。",
+      "category": "基础设施",
+      "tags": [
+        "分布式存储",
+        "KV Cache",
+        "DeepSeek"
+      ],
+      "source_name": "GitHub",
+      "source_url": "https://github.com/deepseek-ai/3FS",
+      "image_url": null,
+      "published_at": null,
+      "evidence": "strong",
+      "extra": {
+        "repo": "deepseek-ai/3FS",
+        "official_url": "https://github.com/deepseek-ai/3FS",
+        "github_stars": 12045,
+        "stars_growth": "+568（GitHub Trending Today）",
+        "trend_signal": "GitHub Trending Today 榜单增加 568 星（非严格滚动24小时）",
+        "language": "C++",
+        "trend_url": "https://github.com/trending"
+      }
+    },
+    {
+      "title": "nextlevelbuilder/ui-ux-pro-max-skill",
+      "summary": "面向代码 Agent 的 UI/UX 设计参考与规则检索工具，可生成颜色、字体、布局和设计 token，并按产品类型及技术栈搜索。",
+      "why_it_matters": "适合对比 UI 改版前后效果，先把现有设计图和约束交给 Agent，生成可检查的 token；最后仍需真实屏幕尺寸、字体和交互验收。",
+      "category": "设计工具",
+      "tags": [
+        "UI/UX",
+        "Design Tokens",
+        "Skills"
+      ],
+      "source_name": "GitHub",
+      "source_url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
+      "image_url": null,
+      "published_at": null,
+      "evidence": "strong",
+      "extra": {
+        "repo": "nextlevelbuilder/ui-ux-pro-max-skill",
+        "official_url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
+        "github_stars": 167077,
+        "stars_growth": "+415（GitHub Trending Today）",
+        "trend_signal": "GitHub Trending Today 榜单增加 415 星（非严格滚动24小时）",
+        "language": "Python",
+        "trend_url": "https://github.com/trending"
+      }
+    },
+    {
+      "title": "lone-lang/lone",
+      "summary": "直接基于 Linux 系统调用工作的 freestanding Lisp，不依赖 C 标准库。作者展示可作为 PID 1 启动系统，支持 x86_64 与 AArch64。",
+      "why_it_matters": "用于研究 Linux 启动、系统调用和独立运行时的边界很有意思；是实验型语言，不是稳定桌面系统替代品。",
+      "category": "实验 / 系统",
+      "tags": [
+        "Linux",
+        "Lisp",
+        "系统调用"
+      ],
+      "source_name": "GitHub",
+      "source_url": "https://github.com/lone-lang/lone",
+      "image_url": null,
+      "published_at": null,
+      "evidence": "moderate",
+      "extra": {
+        "repo": "lone-lang/lone",
+        "official_url": "https://github.com/lone-lang/lone",
+        "github_stars": 443,
+        "stars_growth": null,
+        "trend_signal": "Show HN 榜单抓取时 35 分，讨论热度不等于使用量",
+        "language": "C",
+        "trend_url": "https://news.ycombinator.com/item?id=51011417"
+      }
+    },
+    {
+      "title": "Leonxlnx/cinetic",
+      "summary": "用代码和 Agent 制作可编辑的产品短片和动效，适合时间轴、字幕及品牌画面。",
+      "why_it_matters": "持续升温，适合比较年会片头模板的可复现性与手工剪辑成本；不是直接生成真人互动的视频模型。",
+      "category": "创作工具",
+      "tags": [
+        "视频",
+        "动效",
+        "Agent"
+      ],
+      "source_name": "GitHub",
+      "source_url": "https://github.com/Leonxlnx/cinetic",
+      "image_url": null,
+      "published_at": null,
+      "evidence": "strong",
+      "extra": {
+        "repo": "Leonxlnx/cinetic",
+        "official_url": "https://github.com/Leonxlnx/cinetic",
+        "github_stars": 10210,
+        "stars_growth": "+1932（GitHub Trending Today）",
+        "trend_signal": "GitHub Trending Today 榜单增加 1932 星（非严格滚动24小时）",
+        "language": "TypeScript",
+        "trend_url": "https://github.com/trending",
+        "recommendation_type": "持续热门",
+        "last_recommended_at": "2026-12-19",
+        "repeat_reason": "12月19日正式稿入选；12月23日仍在 GitHub Trending Today，榜单新增1932星，累计已过一万。"
+      }
+    }
+  ]
+}
