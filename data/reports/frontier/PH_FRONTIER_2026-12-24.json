@@ -1,0 +1,290 @@
+{
+  "schema_version": 1,
+  "channel": "frontier",
+  "date": "2026-12-24",
+  "generated_at": "2026-12-24T00:05:54.098Z",
+  "title": "每日前沿简报",
+  "summary": "低成本多模态模型与完整软件重建基准强调，Agent 的竞争正从单次任务转向长期执行和可验证性。医学方面，个体化 mRNA 肿瘤疗法进入优先审评，新的 CAR-T 疗法获得加速批准，同时机制研究和临床终点设计均有进展。美国 GDP 第三次估计维持强劲，月度 PCE 边际放缓；国内民企重大项目推介进入新一批具体清单。",
+  "items": [
+    {
+      "title": "Kimi K3.2 Flash：1M 上下文的低成本多模态执行模型",
+      "summary": "月之暗面公开 K3.2 Flash 文档，支持图像、视频、工具调用和百万 token 上下文。标价每百万输入/输出 token 为 0.30/1.20 美元，缓存命中输入 0.006 美元。官方文档目前明确普通 API 平台尚未开放，要联系销售获取。",
+      "why_it_matters": "这个模型与 K3.1 Pro 的定位形成规划/审查与高并发执行的搭配，值得比较实际工作负载的延迟、成本与准确率；官方自测不等同独立评测，权重及可用性需等正式发布。",
+      "category": "AI",
+      "tags": [
+        "Kimi",
+        "多模态",
+        "Agent",
+        "推理成本"
+      ],
+      "source_name": "Moonshot AI",
+      "source_url": "https://platform.kimi.ai/docs/guide/kimi-k3-2-flash-quickstart",
+      "image_url": null,
+      "published_at": null,
+      "evidence": "moderate",
+      "extra": {
+        "publication_date": "2026-12-22",
+        "notes": "产品接口、价格来自官方文档；发布时间为公开发布日，当前 API 可用性以平台说明为准。"
+      }
+    },
+    {
+      "title": "ProgramBench Pro：让代码 Agent 从黑盒重建完整 GUI 应用",
+      "summary": "研究构建包含 37 个成熟软件、五种应用类型的任务集合，要求智能体在八小时内观察原程序并自行实现，不提供源码或隐藏测试。11 个模型的 21 种配置中最好得分为 69.1，7 个模型的最好配置低于 35；多 Agent 分工能改善行为覆盖。",
+      "why_it_matters": "相比单个代码补丁，完整应用的用户路径、状态一致性和端到端验证更接近真实研发。论文为预印本，结果仍依赖任务、验证器和运行环境。",
+      "category": "AI",
+      "tags": [
+        "Coding Agent",
+        "GUI",
+        "Benchmark"
+      ],
+      "source_name": "arXiv",
+      "source_url": "https://arxiv.org/abs/2612.33947",
+      "image_url": null,
+      "published_at": null,
+      "evidence": "moderate",
+      "extra": {
+        "publication_date": "2026-12-21",
+        "notes": "预印本；69.1 为该基准得分。"
+      }
+    },
+    {
+      "title": "LiveGeneBench：测试 AI 能否从历史数据推导未来遗传学发现",
+      "summary": "研究将 2022–2026 年已发表的人类遗传学发现转化成使用冻结于 2022 年前的组学数据和工具的任务，比较 16 个模型/智能体系统。最佳 GPT-6.3 Astra 端到端通过率也只有 53.8%，其中机制证明、非编码变异与开放式全基因组发现仍困难。",
+      "why_it_matters": "比知识问答更能检验因果推理与工具证据链；它是模拟的时间隔离评估，不是 AI 独立完成前瞻临床验证。",
+      "category": "AI",
+      "tags": [
+        "遗传学",
+        "Agent",
+        "药物发现",
+        "Benchmark"
+      ],
+      "source_name": "arXiv",
+      "source_url": "https://arxiv.org/abs/2612.34691",
+      "image_url": null,
+      "published_at": null,
+      "evidence": "moderate",
+      "extra": {
+        "publication_date": "2026-12-21"
+      }
+    },
+    {
+      "title": "E2B 比较 Firecracker 与 gVisor 的 Agent 沙箱边界",
+      "summary": "E2B 技术文章比较独立 guest kernel 的 Firecracker 与用户态系统调用实现的 gVisor；前者需要 KVM，后者可不依赖 KVM 但存在系统调用兼容差异。文章还提醒启动时间的定义和测量区间常不同，不能直接拿厂商标称毫秒数横比。",
+      "why_it_matters": "对于企业内网的 Agent 执行环境，安全隔离、实际命令兼容性和端到端启动时间需要一起评估。E2B 本身选用 Firecracker，本文是供应商视角，不能当作独立的优劣排名。",
+      "category": "TECH",
+      "tags": [
+        "沙箱",
+        "Linux",
+        "Firecracker",
+        "gVisor"
+      ],
+      "source_name": "E2B",
+      "source_url": "https://e2b.dev/resources/firecracker-vs-gvisor-for-ai-agent-sandboxes",
+      "image_url": null,
+      "published_at": null,
+      "evidence": "moderate",
+      "extra": {
+        "publication_date": null,
+        "notes": "页面在12月23日受到 HN 讨论关注；精确发布时间未核实。"
+      }
+    },
+    {
+      "title": "VectorWare：用普通 Rust 并行代码挑战手写 CUDA",
+      "summary": "VectorWare 在 GPU 上实现线程和 portable SIMD，把 Rust 中常见的并行方式映射到硬件执行单元。作者报告改写后的 Smith–Waterman 序列比对在五种 NVIDIA GPU 上较 CUDASW++ 快 4%–18%，H100 为 16%。",
+      "why_it_matters": "可复用 CPU 生态代码的 GPU 编程模型值得关注；这里是作者对指定生物序列算法和硬件的测试，不意味着通用 Rust 性能都优于 CUDA。",
+      "category": "TECH",
+      "tags": [
+        "Rust",
+        "GPU",
+        "CUDA",
+        "并行计算"
+      ],
+      "source_name": "VectorWare",
+      "source_url": "https://www.vectorware.com/blog/beating-cuda-with-ordinary-rust/",
+      "image_url": null,
+      "published_at": null,
+      "evidence": "moderate",
+      "extra": {
+        "publication_date": null,
+        "notes": "12月23日 HN 公开讨论；作者基准，未独立复现。"
+      }
+    },
+    {
+      "title": "个体化 mRNA 黑色素瘤辅助治疗进入 FDA 优先审评",
+      "summary": "默沙东和 Moderna 12 月 22 日宣布，FDA 已受理 intismeran autogene 联合帕博利珠单抗的申请，拟用于完全切除的 IIB–IV 期黑色素瘤。III 期研究意向治疗分析中位随访 24.6 个月，复发或死亡 HR 0.58（95% CI 0.45–0.75）；远处转移或死亡 HR 0.62。",
+      "why_it_matters": "如果最终批准，将是个体化新抗原治疗与 mRNA 肿瘤技术的重要监管里程碑。现为审评，不是批准；目标审评日期 2027 年 6 月 28 日，生存获益仍需按终点及长期随访解读。",
+      "category": "MEDICINE",
+      "tags": [
+        "mRNA",
+        "肿瘤免疫",
+        "黑色素瘤",
+        "FDA"
+      ],
+      "source_name": "Merck / Moderna",
+      "source_url": "https://www.merck.com/news/merck-and-moderna-receive-u-s-fda-priority-review-for-intismeran-autogene-plus-keytruda-pembrolizumab-as-adjuvant-therapy-for-completely-resected-stage-iib-iv-melanoma/",
+      "image_url": null,
+      "published_at": null,
+      "evidence": "strong",
+      "extra": {
+        "publication_date": "2026-12-22",
+        "notes": "优先审评由公司正式公告；III期试验结果并非本日新发布。"
+      }
+    },
+    {
+      "title": "FDA 加速批准新的 BCMA CAR-T 疗法 Zenddmya",
+      "summary": "FDA 12 月 21 日加速批准 anitocabtagene autoleucel，用于接受至少三线治疗且包含指定药物类别的复发或难治性多发性骨髓瘤成人。关键 iMMagine-1 为开放标签单臂试验，疗效可评估群体 113 人，依据缓解及缓解持续时间等结果。",
+      "why_it_matters": "增加后线 CAR-T 选择，但加速批准需要确认性研究，不能据此宣称优于既有疗法；标签对 CRS、神经毒性、持续性血细胞减少等严重风险设有黑框警告。",
+      "category": "MEDICINE",
+      "tags": [
+        "CAR-T",
+        "多发性骨髓瘤",
+        "FDA"
+      ],
+      "source_name": "FDA",
+      "source_url": "https://www.fda.gov/drugs/cancer-approvals/fda-grants-accelerated-approval-anitocabtagene-autoleucel-relapsed-or-refractory-multiple-myeloma",
+      "image_url": null,
+      "published_at": null,
+      "evidence": "strong",
+      "extra": {
+        "publication_date": "2026-12-21"
+      }
+    },
+    {
+      "title": "心衰试验终点：门诊强化口服利尿剂能否纳入复合终点",
+      "summary": "JAMA Cardiology 12 月 23 日发表三项随机试验的跨试验分析，发现门诊口服利尿剂升级较常见、与不佳预后相关，并可被研究中的治疗类别减少。纳入复合终点有潜力减少试验样本量和规模。",
+      "why_it_matters": "新终点可能更快捕捉心衰恶化，但会改变复合终点中死亡、住院等硬终点占比。所据为期刊官方摘要，不能外推为具体处方建议。",
+      "category": "MEDICINE",
+      "tags": [
+        "心衰",
+        "循证医学",
+        "临床试验"
+      ],
+      "source_name": "JAMA Cardiology",
+      "source_url": "https://media.jamanetwork.com/media-releases/10.1001/jamacardio.2026.5858",
+      "image_url": null,
+      "published_at": null,
+      "evidence": "moderate",
+      "extra": {
+        "publication_date": "2026-12-23",
+        "doi": "10.1001/jamacardio.2026.5858"
+      }
+    },
+    {
+      "title": "中科院研究：Hsp90/α4 整合素是多发性硬化潜在免疫调节靶点",
+      "summary": "研究观察到活动期患者 CD4+ T 细胞 Hsp90 表达与残疾评分相关，并在小鼠模型中以基因敲入阻断特定结合位点，减轻神经炎症且保留所测正常免疫功能。研究发表于 Journal of Clinical Investigation。",
+      "why_it_matters": "提示可以探索更选择性的免疫调节机制，但动物遗传干预并非已经可用于患者的药物；治疗安全性和其他自身免疫病适用性尚待研究。",
+      "category": "MEDICINE",
+      "tags": [
+        "自身免疫",
+        "多发性硬化",
+        "靶点",
+        "中国研究"
+      ],
+      "source_name": "中国科学院",
+      "source_url": "https://www.cas.cn/syky/202612/t20261217_5126641.shtml",
+      "image_url": null,
+      "published_at": null,
+      "evidence": "moderate",
+      "extra": {
+        "publication_date": "2026-12-21"
+      }
+    },
+    {
+      "title": "美国三季度 GDP 第三次估计仍为年化增长 4.3%",
+      "summary": "BEA 12 月 23 日公布三季度第三次估计：实际 GDP 季调年化增长 4.3%，与第二次估计一致；私人国内最终销售增幅从 5.8% 修订为 5.5%，实际 GDI 修订至 4.6%。",
+      "why_it_matters": "美国经济增长仍强，但消费、投资组成和价格修订比总量不变更值得观察。4.3% 是季度折算年率，不是同比增速，也不能直接预测第四季度。",
+      "category": "MACRO",
+      "tags": [
+        "美国",
+        "GDP",
+        "BEA"
+      ],
+      "source_name": "BEA",
+      "source_url": "https://www.bea.gov/news/2026/gdp-third-estimate-industries-corporate-profits-state-gdp-and-state-personal-income-3rd",
+      "image_url": null,
+      "published_at": null,
+      "evidence": "strong",
+      "extra": {
+        "publication_date": "2026-12-23"
+      }
+    },
+    {
+      "title": "美国 11 月 PCE 同比 3.8%，核心 PCE 同比 3.4%",
+      "summary": "BEA 12 月 23 日公布：11 月 PCE 价格指数环比 +0.1%、核心环比 +0.2%；同比为 3.8% 和 3.4%。实际个人消费支出环比 +0.3%，名义个人收入环比 +0.3%。",
+      "why_it_matters": "通胀边际降温但核心同比仍显著高于长期 2% 目标，消费保持增长；这是利率预期的重要输入，但一月数据不足以确认政策拐点。",
+      "category": "MACRO",
+      "tags": [
+        "美国",
+        "PCE",
+        "通胀",
+        "利率"
+      ],
+      "source_name": "BEA",
+      "source_url": "https://www.bea.gov/index.php/news/2026/personal-income-and-outlays-november-2026",
+      "image_url": null,
+      "published_at": null,
+      "evidence": "strong",
+      "extra": {
+        "publication_date": "2026-12-23"
+      }
+    },
+    {
+      "title": "发改委第五批向民企推介 46 个投资项目，计划引入 268 亿元",
+      "summary": "12 月 23 日，国家发改委民营局披露推介 46 个项目，预计总投资 1931 亿元，拟引入民间资本 268 亿元。此前八部门发布长期机制方案，支持民企参与人工智能、集成电路、具身智能等重大项目及科研攻关。",
+      "why_it_matters": "政策从制度安排走向具体项目清单，值得关注实际签约、资金到位和项目回报；推介金额不等同已发生投资。",
+      "category": "CHINA",
+      "tags": [
+        "民间投资",
+        "产业政策",
+        "基础设施"
+      ],
+      "source_name": "国家发展改革委",
+      "source_url": "https://www.ndrc.gov.cn/fzggw/jgsj/myj/myjjfzj/202612/t20261223_1410801.html",
+      "image_url": null,
+      "published_at": null,
+      "evidence": "strong",
+      "extra": {
+        "publication_date": "2026-12-23",
+        "related_url": "https://www.ndrc.gov.cn/xxgk/jd/jd/202612/t20261221_1410728.html"
+      }
+    },
+    {
+      "title": "全国电动汽车充电设施达到 2606.6 万个枪位",
+      "summary": "国家能源局 12 月 22 日发布，截至 11 月底全国充电设施枪位总数 2606.6 万，同比增长 34.9%；公共枪位 534.1 万，同比增长 15.5%，私人枪位 2072.5 万，同比增长 41.0%。",
+      "why_it_matters": "充电设施扩张已明显偏向私人端，公共服务可达性仍需结合地理分布、峰值并发和使用率评估；枪位数量不是充电站数量。",
+      "category": "CHINA",
+      "tags": [
+        "新能源汽车",
+        "充电设施",
+        "能源"
+      ],
+      "source_name": "国家能源局",
+      "source_url": "https://www.nea.gov.cn/20261222/a302c83782e64c228c4007fb5c72b821/c.html",
+      "image_url": null,
+      "published_at": null,
+      "evidence": "strong",
+      "extra": {
+        "publication_date": "2026-12-22"
+      }
+    },
+    {
+      "title": "120 特斯拉实验首次观测笼目量子磁体的 5/9 磁化平台",
+      "summary": "中科院团队与合作者利用实验室超强脉冲磁场在笼目反铁磁材料中观测到新的分数磁化平台，结合量子多体理论提出磁振子晶体特征及可能的自旋超固态。论文发表于 Physical Review Letters。",
+      "why_it_matters": "极端条件下的磁化测量提供检验受挫量子体系与多体理论的证据；自旋超固态仍为理论预测，并非已直接观测或工程器件突破。",
+      "category": "TECH",
+      "tags": [
+        "量子材料",
+        "强磁场",
+        "中国研究"
+      ],
+      "source_name": "中国科学院",
+      "source_url": "https://www.cas.cn/syky/202612/t20261221_5126801.shtml",
+      "image_url": null,
+      "published_at": null,
+      "evidence": "moderate",
+      "extra": {
+        "publication_date": "2026-12-22"
+      }
+    }
+  ]
+}
