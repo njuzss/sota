@@ -1,0 +1,323 @@
+{
+  "schema_version": 1,
+  "channel": "trending",
+  "date": "2026-12-24",
+  "generated_at": "2026-12-24T00:03:16.415Z",
+  "title": "Daily Trending Projects",
+  "summary": "今天的亮点集中在 Apple Silicon 本地推理、语音电脑 Agent、任务工作台组件与办公文档差异处理；高热度的 NOCA 和 UI 设计 Skill 则延续昨日势能。HN 上字体内运行类 Unix 环境的创意实验与模型舆论可视化值得单独关注。新发现多处早期阶段，榜单关注不等同已验证的生产可用性。",
+  "top_picks": [
+    "erfanzar/inferrax",
+    "manurueda/dardo",
+    "plattegruber/kitbash-ui"
+  ],
+  "items": [
+    {
+      "title": "erfanzar/inferrax",
+      "summary": "面向 Apple Silicon 的 Rust + Metal 推理服务，直接读取 MLX SafeTensors，通过选择性加载 MoE 专家降低统一内存占用，兼容 OpenAI/Anthropic 服务接口。",
+      "why_it_matters": "作者在 M5 Max 上展示 95B-A7B MoE 约 23 GiB 内存的方案，适合观察低内存本地推理的新路线；M1 Pro 的 Metal 回退性能尚未验证，不能把 M5 成绩外推。",
+      "category": "本地 AI",
+      "tags": [
+        "Apple Silicon",
+        "Rust",
+        "Metal",
+        "MoE"
+      ],
+      "source_name": "GitHub",
+      "source_url": "https://github.com/erfanzar/inferrax",
+      "image_url": null,
+      "published_at": null,
+      "evidence": "moderate",
+      "extra": {
+        "repo": "erfanzar/inferrax",
+        "github_stars": 262,
+        "stars_growth": null,
+        "trend_signal": "Show HN 293 分、85 评论；仓库 262 stars。",
+        "language": "Rust",
+        "trend_source_url": "https://news.ycombinator.com/show"
+      }
+    },
+    {
+      "title": "manurueda/dardo",
+      "summary": "Freefall 的独立 Rust 重写：通过本地语音识别、屏幕感知与模型调用，用语音驱动 Mac 桌面操作。作者支持现有 Claude/ChatGPT 方案、API 或自有模型，具体后端需核对。",
+      "why_it_matters": "适合探索语音驱动桌面 Agent，官方安装文档要求 Apple Silicon/macOS 14+，作者只报告在一台 M3 Max 实测；首次试用应限制权限和任务范围。",
+      "category": "桌面 Agent",
+      "tags": [
+        "macOS",
+        "语音",
+        "Rust",
+        "Computer Use"
+      ],
+      "source_name": "GitHub",
+      "source_url": "https://github.com/manurueda/dardo",
+      "image_url": null,
+      "published_at": null,
+      "evidence": "moderate",
+      "extra": {
+        "repo": "manurueda/dardo",
+        "github_stars": 11,
+        "stars_growth": null,
+        "trend_signal": "Show HN 59 分、21 评论；作者仓库仅 11 stars，属于早期探索。",
+        "language": "Rust",
+        "trend_source_url": "https://news.ycombinator.com/show"
+      }
+    },
+    {
+      "title": "plattegruber/kitbash-ui",
+      "summary": "针对多 Agent 工作台的 React/Svelte UI 组件，包含等距工厂场景、Agent 对话、任务看板、时间线、依赖图与 ACP 对话界面。",
+      "why_it_matters": "对 SOTA、任务监控或内部研发仪表板有直接设计参考价值；组件可拷入项目，先用模拟任务验证，不依赖真实生产数据。",
+      "category": "开发者工具",
+      "tags": [
+        "UI",
+        "Agent",
+        "ACP",
+        "React",
+        "Svelte"
+      ],
+      "source_name": "GitHub",
+      "source_url": "https://github.com/plattegruber/kitbash-ui",
+      "image_url": null,
+      "published_at": null,
+      "evidence": "moderate",
+      "extra": {
+        "repo": "plattegruber/kitbash-ui",
+        "github_stars": 56,
+        "stars_growth": null,
+        "trend_signal": "Show HN 31 分、4 评论；仓库 56 stars。",
+        "language": null,
+        "trend_source_url": "https://news.ycombinator.com/show"
+      }
+    },
+    {
+      "title": "Eginn-33/DuoInput",
+      "summary": "Mac 与 Windows 间共享一套键鼠、剪贴板及文件；Windows 端为 C#，Mac 端为 Swift，项目描述支持配对加密。",
+      "why_it_matters": "对双机办公、剪贴板同步工具设计有启发；锁屏与 UAC 支持需要高权限辅助程序，勿用于未获批准的企业终端，当前不支持 UOS/Linux。",
+      "category": "桌面工具",
+      "tags": [
+        "macOS",
+        "Windows",
+        "KVM",
+        "剪贴板"
+      ],
+      "source_name": "GitHub",
+      "source_url": "https://github.com/Eginn-33/DuoInput",
+      "image_url": null,
+      "published_at": null,
+      "evidence": "moderate",
+      "extra": {
+        "repo": "Eginn-33/DuoInput",
+        "github_stars": 19,
+        "stars_growth": null,
+        "trend_signal": "Show HN 24 分、7 评论；仓库 19 stars。",
+        "language": null,
+        "trend_source_url": "https://news.ycombinator.com/show"
+      }
+    },
+    {
+      "title": "Shellvetica",
+      "summary": "把一个类 Unix 命令环境实现为 TrueType 字体的字形替换逻辑，作者展示在 Apple Pages 中运行文本编辑、grep 和 cut 等操作。",
+      "why_it_matters": "非常有趣的技术实验，揭示字体塑形机制的计算表达能力；并非可替代真实操作系统的工具，长会话和不同编辑器有兼容性限制。",
+      "category": "创意实验",
+      "tags": [
+        "字体",
+        "TrueType",
+        "Unix"
+      ],
+      "source_name": "官方项目页",
+      "source_url": "https://eieio.games/shellvetica/",
+      "image_url": null,
+      "published_at": null,
+      "evidence": "strong",
+      "extra": {
+        "repo": null,
+        "github_stars": null,
+        "stars_growth": null,
+        "trend_signal": "HN 首页 874 分、125 评论。",
+        "language": null,
+        "official_url": "https://eieio.games/shellvetica/",
+        "trend_source_url": "https://news.ycombinator.com/"
+      }
+    },
+    {
+      "title": "HN Lab Sentiment",
+      "summary": "Adrian Krebs 构建的交互式 AI 实验室与模型舆论追踪站，按 HN 评论分类，分别比较公司态度、模型评价及样本规模。",
+      "why_it_matters": "可作为模型跟踪的补充信号，尤其有助于发现发布后口碑变化；HN 样本偏差和分类误差意味着它不是模型能力基准或市场份额。",
+      "category": "AI 情报",
+      "tags": [
+        "HN",
+        "模型评估",
+        "数据可视化"
+      ],
+      "source_name": "官方项目页",
+      "source_url": "https://www.adriankrebs.ch/hn-lab-sentiment/",
+      "image_url": null,
+      "published_at": null,
+      "evidence": "strong",
+      "extra": {
+        "repo": null,
+        "github_stars": null,
+        "stars_growth": null,
+        "trend_signal": "Show HN 308 分、150 评论；页面标注 2026-12-23 发布。",
+        "language": null,
+        "official_url": "https://www.adriankrebs.ch/hn-lab-sentiment/",
+        "trend_source_url": "https://news.ycombinator.com/show",
+        "publication_date": "2026-12-23"
+      }
+    },
+    {
+      "title": "ClickHouse/libcBench",
+      "summary": "将 glibc、musl、LLVM libc、ARM 优化库等常见内存和字符串函数放入同一基准，覆盖 x86_64 与 aarch64，并验证边界行为。",
+      "why_it_matters": "适合比较国产 ARM 与 AMD64、基础依赖和编译器差异；仓库公开六套 Linux 系统的 12 月 21–23 日结果，不能代替实际业务压力测试。",
+      "category": "开发者工具",
+      "tags": [
+        "Linux",
+        "ARM64",
+        "glibc",
+        "benchmark"
+      ],
+      "source_name": "GitHub",
+      "source_url": "https://github.com/ClickHouse/libcBench",
+      "image_url": null,
+      "published_at": null,
+      "evidence": "moderate",
+      "extra": {
+        "repo": "ClickHouse/libcBench",
+        "github_stars": 18,
+        "stars_growth": null,
+        "trend_signal": "Show HN 47 分、4 评论；仓库 18 stars。",
+        "language": null,
+        "trend_source_url": "https://news.ycombinator.com/show"
+      }
+    },
+    {
+      "title": "AnmolSahai/mergeclause",
+      "summary": "面向 Word/PDF 合同的命令行版本管理和语义差异工具，三方合并可生成原生修订痕迹，按规则检查数值、否定语和交叉引用变化。",
+      "why_it_matters": "适合研究办公文档 diff 与内网审阅自动化；需先用合成 DOCX/PDF 验证准确性、WPS 兼容性与许可证，不能替代人工法律或业务审核。",
+      "category": "文档工具",
+      "tags": [
+        "DOCX",
+        "PDF",
+        "diff",
+        "CLI"
+      ],
+      "source_name": "GitHub",
+      "source_url": "https://github.com/AnmolSahai/mergeclause",
+      "image_url": null,
+      "published_at": null,
+      "evidence": "weak",
+      "extra": {
+        "repo": "AnmolSahai/mergeclause",
+        "github_stars": 0,
+        "stars_growth": null,
+        "trend_signal": "Show HN 上线约 2 小时、2 分，仓库 0 stars；仅作为与文档 diff 需求契合的早期发现。",
+        "language": null,
+        "trend_source_url": "https://news.ycombinator.com/show"
+      }
+    },
+    {
+      "title": "Random Earth",
+      "summary": "浏览器里的随机地球探索器，支持按地标、类别筛选随机地点，使用 MapLibre、OpenStreetMap 和地形数据，提供分享与图片下载入口。",
+      "why_it_matters": "适合亲子地理探索、旅行灵感和视觉地图交互原型，页面无需安装；图像服务、网络及地图数据覆盖可能影响体验。",
+      "category": "网页应用",
+      "tags": [
+        "地图",
+        "地理",
+        "亲子",
+        "Web"
+      ],
+      "source_name": "官方项目页",
+      "source_url": "https://random.earth/",
+      "image_url": null,
+      "published_at": null,
+      "evidence": "moderate",
+      "extra": {
+        "repo": null,
+        "github_stars": null,
+        "stars_growth": null,
+        "trend_signal": "Show HN 78 分、25 评论。",
+        "language": null,
+        "official_url": "https://random.earth/",
+        "trend_source_url": "https://news.ycombinator.com/show"
+      }
+    },
+    {
+      "title": "otthe/elda",
+      "summary": "Erlang 编译器前端，用更简洁的语法和热重载 Shell 保留 Erlang/OTP 互操作；项目自述仍处实验阶段。",
+      "why_it_matters": "希望研究高并发与容错系统的人可用小型 demo 尝试 OTP 的设计，并观察语言表层重设计；不宜替代生产 Erlang 工具链。",
+      "category": "编程语言",
+      "tags": [
+        "Erlang",
+        "OTP",
+        "REPL"
+      ],
+      "source_name": "GitHub",
+      "source_url": "https://github.com/otthe/elda",
+      "image_url": null,
+      "published_at": null,
+      "evidence": "moderate",
+      "extra": {
+        "repo": "otthe/elda",
+        "github_stars": 15,
+        "stars_growth": null,
+        "trend_signal": "Show HN 35 分、17 评论；仓库 15 stars。",
+        "language": "Erlang",
+        "trend_source_url": "https://news.ycombinator.com/show"
+      }
+    },
+    {
+      "title": "NVIDIA/NOCA",
+      "summary": "NVIDIA 开源电脑操作 Agent 与 CLI，针对隔离目标机器的桌面、浏览器和终端任务提供执行工作流。",
+      "why_it_matters": "昨日已经推荐，今天仍有接近三千新增 star 的榜单信号；适合用隔离虚拟机研究桌面操作，不能把榜单热度等同真实企业部署。",
+      "category": "桌面 Agent",
+      "tags": [
+        "AI",
+        "Computer Use",
+        "CLI",
+        "虚拟机"
+      ],
+      "source_name": "GitHub",
+      "source_url": "https://github.com/NVIDIA/NOCA",
+      "image_url": null,
+      "published_at": null,
+      "evidence": "strong",
+      "extra": {
+        "repo": "NVIDIA/NOCA",
+        "github_stars": 11132,
+        "stars_growth": "+2,976 / GitHub Trending today",
+        "trend_signal": "GitHub Trending：2,976 stars today（榜单口径），累计 11,132。",
+        "language": "Python",
+        "trend_source_url": "https://github.com/trending",
+        "recommendation_type": "持续热门",
+        "last_recommended_at": "2026-12-23",
+        "repeat_reason": "次日仍位居高增长项目之列，榜单新增 2,976 stars，适合继续关注部署实践。"
+      }
+    },
+    {
+      "title": "nextlevelbuilder/ui-ux-pro-max-skill",
+      "summary": "给编码 Agent 提供跨平台的界面设计知识与设计系统指导，用于生成和审查前端界面。",
+      "why_it_matters": "昨天入选后继续明显增长，适合用于自己的 SOTA、个人站及桌面工具 UI 的设计检查；安装前核对 Skill 来源并实际审查生成结果。",
+      "category": "AI Skills",
+      "tags": [
+        "UI",
+        "UX",
+        "Codex",
+        "设计系统"
+      ],
+      "source_name": "GitHub",
+      "source_url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
+      "image_url": null,
+      "published_at": null,
+      "evidence": "strong",
+      "extra": {
+        "repo": "nextlevelbuilder/ui-ux-pro-max-skill",
+        "github_stars": 168497,
+        "stars_growth": "+1,255 / GitHub Trending today",
+        "trend_signal": "GitHub Trending：1,255 stars today（榜单口径），累计 168,497。",
+        "language": "Python",
+        "trend_source_url": "https://github.com/trending",
+        "recommendation_type": "持续热门",
+        "last_recommended_at": "2026-12-23",
+        "repeat_reason": "榜单当期增幅超过一千，较昨日观察的增长信号进一步增强。"
+      }
+    }
+  ]
+}
