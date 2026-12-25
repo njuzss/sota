@@ -1,0 +1,392 @@
+{
+  "schema_version": 1,
+  "channel": "trending",
+  "date": "2026-12-25",
+  "generated_at": "2026-12-25T00:05:01.479Z",
+  "title": "Daily Trending Projects",
+  "summary": "今日热度主要聚焦跨设备 Agent 开发工作台、可配置新闻雷达、研究/设计 Skills 与两类沙箱。独立浏览器、英语阅读辅助字体、用户态块设备和面向视频分镜的学习工具则提供了不同于 AI IDE 的方向。小型 Show HN 项目明确标注早期信号；会议笔记工具 Anarlog 因持续榜单增长再次入选。",
+  "top_picks": [
+    "Thysrael/Horizon",
+    "stablyai/orca",
+    "google-gemini/demolab"
+  ],
+  "items": [
+    {
+      "title": "Thysrael/Horizon",
+      "summary": "可自定义信息源和编辑主题的 AI 新闻雷达。采集 HN、RSS、Reddit、GitHub 等，按评分、阈值、主题去重及配额输出中英双语日报；可以 CLI、MCP 或 Agent Skill 调用，发布 Markdown、GitHub Pages 或 webhook。",
+      "why_it_matters": "今天最值得 SOTA 对照的工程：它把采集、编辑配置和发布分离，尤其适合借鉴跨来源聚合、主题去重和自定义 Profile。无需替换已有系统，也可以先研究其模块化实现。",
+      "category": "AI / 信息聚合",
+      "tags": [
+        "AI",
+        "RSS",
+        "简报",
+        "MCP"
+      ],
+      "source_name": "GitHub",
+      "source_url": "https://github.com/Thysrael/Horizon",
+      "image_url": null,
+      "published_at": null,
+      "evidence": "moderate",
+      "extra": {
+        "repo": "Thysrael/Horizon",
+        "github_stars": 16831,
+        "stars_growth": "+360 stars today",
+        "trend_signal": "GitHub Trending 当日 +360；仓库说明验证功能。",
+        "language": "Python",
+        "trend_url": "https://github.com/trending",
+        "official_url": "https://www.horizon1123.top",
+        "recommendation_type": "新发现",
+        "last_recommended_at": null,
+        "repeat_reason": null
+      }
+    },
+    {
+      "title": "stablyai/orca",
+      "summary": "开源多 Agent 开发工作台，复用自己的 Codex、Claude Code 等工具与本地/远程执行环境。支持 Slack、手机接收消息、SSH 和独立 worktree、终端与聊天切换、代码差异审阅。",
+      "why_it_matters": "如果经常在多个会话之间交接研发任务，值得用非敏感项目测试远程工作台及手机续跑。但其支持的账户、网络、许可和内网部署能力需要另行核实。",
+      "category": "AI / 开发工具",
+      "tags": [
+        "Codex",
+        "Claude Code",
+        "Worktree",
+        "远程"
+      ],
+      "source_name": "GitHub",
+      "source_url": "https://github.com/stablyai/orca",
+      "image_url": null,
+      "published_at": null,
+      "evidence": "moderate",
+      "extra": {
+        "repo": "stablyai/orca",
+        "github_stars": 210510,
+        "stars_growth": "+3015 stars today",
+        "trend_signal": "GitHub Trending 当日 +3015；为榜单快照，非独立复算24小时增量。",
+        "language": "TypeScript",
+        "trend_url": "https://github.com/trending",
+        "official_url": "https://orca.dev",
+        "recommendation_type": "新发现",
+        "last_recommended_at": null,
+        "repeat_reason": null
+      }
+    },
+    {
+      "title": "google-gemini/demolab",
+      "summary": "Google 发布用于复现 Gemini demo 的 Skills、提示与脚本，包含多 Agent 深度研究、前端设计、2.5D 视差互动网页和研究可视化。仓库有 Codex、Claude、Cursor 插件配置。",
+      "why_it_matters": "比单纯提示词合集更有参考价值，尤其是把一手来源调研、原生图表、视觉设计和 Playwright QA 串成可复用流程。效果评测由作者提供，不能直接外推到其他模型。",
+      "category": "AI / Skills",
+      "tags": [
+        "Gemini",
+        "研究",
+        "设计",
+        "视觉"
+      ],
+      "source_name": "GitHub",
+      "source_url": "https://github.com/google-gemini/demolab",
+      "image_url": null,
+      "published_at": null,
+      "evidence": "moderate",
+      "extra": {
+        "repo": "google-gemini/demolab",
+        "github_stars": 9256,
+        "stars_growth": "+550 stars today",
+        "trend_signal": "GitHub Trending 当日 +550。",
+        "language": "JavaScript",
+        "trend_url": "https://github.com/trending",
+        "official_url": null,
+        "recommendation_type": "新发现",
+        "last_recommended_at": null,
+        "repeat_reason": null
+      }
+    },
+    {
+      "title": "obliqueco/elaris",
+      "summary": "基于独立 Ladybird 引擎的 Rust 浏览器，设计借鉴 Arc，提供工作空间、侧边标签、链接预览及分屏，支持 Apple Silicon macOS 14.4+ 与 Linux x64/ARM64。",
+      "why_it_matters": "这个项目有价值之处不是又一个 Chromium 外壳，而是独立引擎与现代交互的结合。新公开 Beta 尚可能有兼容性和性能问题，不能替代主力浏览器；UOS 实测也未确认。",
+      "category": "桌面 / 浏览器",
+      "tags": [
+        "Ladybird",
+        "macOS",
+        "Linux",
+        "Arc"
+      ],
+      "source_name": "GitHub",
+      "source_url": "https://github.com/obliqueco/elaris",
+      "image_url": null,
+      "published_at": null,
+      "evidence": null,
+      "extra": {
+        "repo": "obliqueco/elaris",
+        "github_stars": 348,
+        "stars_growth": null,
+        "trend_signal": "Show HN 24票、4条讨论；公开 Beta，仓库348 stars。",
+        "language": "Rust",
+        "trend_url": "https://news.ycombinator.com/item?id=51029005",
+        "official_url": "https://www.elarisbrowser.com",
+        "recommendation_type": "新发现",
+        "last_recommended_at": null,
+        "repeat_reason": null
+      }
+    },
+    {
+      "title": "pydantic/monty",
+      "summary": "Rust 编写的 Python 沙箱，借助显式宿主函数与挂载控制模型生成代码访问外部环境；提供 Python、JS/TS、Rust 接口。作者报告预热池中新沙箱启动不到1ms。",
+      "why_it_matters": "适合研究如何给 Agent 提供轻量计算能力，而不是直接放开系统 Shell。注意并非任意 Python 脚本或通用容器的等价替代，安全和兼容性都应自行评估。",
+      "category": "开发工具 / 安全",
+      "tags": [
+        "Python",
+        "Rust",
+        "Sandbox",
+        "Agent"
+      ],
+      "source_name": "GitHub",
+      "source_url": "https://github.com/pydantic/monty",
+      "image_url": null,
+      "published_at": null,
+      "evidence": "moderate",
+      "extra": {
+        "repo": "pydantic/monty",
+        "github_stars": 9818,
+        "stars_growth": "+124 stars today",
+        "trend_signal": "GitHub Trending 当日 +124；作者文档和 README。",
+        "language": "Rust",
+        "trend_url": "https://github.com/trending",
+        "official_url": "https://pydantic.dev/docs/monty/",
+        "recommendation_type": "新发现",
+        "last_recommended_at": null,
+        "repeat_reason": null
+      }
+    },
+    {
+      "title": "anthropics/sandbox-runtime",
+      "summary": "Anthropic 的独立进程沙箱 CLI/库，macOS 使用 sandbox-exec，Linux 使用 bubblewrap，并提供网络、文件系统和 Unix socket 约束。仓库标注研究预览。",
+      "why_it_matters": "与 Monty 的语言解释器沙箱不同，它面向实际 Bash、MCP 服务和其他进程，可用于学习 Agent 最小权限设计。不同系统内核和依赖约束要单独验证。",
+      "category": "开发工具 / 安全",
+      "tags": [
+        "Claude Code",
+        "Linux",
+        "macOS",
+        "Sandbox"
+      ],
+      "source_name": "GitHub",
+      "source_url": "https://github.com/anthropics/sandbox-runtime",
+      "image_url": null,
+      "published_at": null,
+      "evidence": "moderate",
+      "extra": {
+        "repo": "anthropics/sandbox-runtime",
+        "github_stars": 8298,
+        "stars_growth": "+429 stars today",
+        "trend_signal": "GitHub Trending 当日 +429。",
+        "language": "TypeScript",
+        "trend_url": "https://github.com/trending",
+        "official_url": null,
+        "recommendation_type": "新发现",
+        "last_recommended_at": null,
+        "repeat_reason": null
+      }
+    },
+    {
+      "title": "Say Sans",
+      "summary": "可直接下载的英语辅助阅读字体，以字形提示不发音的字母、发音变化与重音，并可逐步淡化提示、不改变字母布局。SIL Open Font License，作者称网页输入不上传。",
+      "why_it_matters": "把英语发音提示嵌入字体很巧妙，可用作儿童或成人辅助阅读工具，不需要逐字加标注。美国英语早期版，Windows 和 Word 尚未验证，不能替代发音教学。",
+      "category": "教育 / 字体",
+      "tags": [
+        "English",
+        "字体",
+        "学习",
+        "本地"
+      ],
+      "source_name": "官方网站",
+      "source_url": "https://adam.am/saysans/",
+      "image_url": null,
+      "published_at": null,
+      "evidence": null,
+      "extra": {
+        "repo": null,
+        "github_stars": null,
+        "stars_growth": null,
+        "trend_signal": "Show HN 149票、83条讨论，讨论热度明显。",
+        "language": null,
+        "trend_url": "https://news.ycombinator.com/item?id=51028540",
+        "official_url": "https://adam.am/saysans/",
+        "recommendation_type": "新发现",
+        "last_recommended_at": null,
+        "repeat_reason": null
+      }
+    },
+    {
+      "title": "guilt/buse",
+      "summary": "跨平台用户态块设备框架，将内存、文件、磁盘镜像、RAID 和加密卷组合为操作系统块设备，支持 NBD、iSCSI 及平台原生挂载方式。",
+      "why_it_matters": "类似块设备版 FUSE，在自定义存储、镜像测试、实验性文件系统工具中很有意思。Linux 挂载需要相应内核支持和权限，不能当成普通用户免权限 UOS 工具。",
+      "category": "系统工具 / 存储",
+      "tags": [
+        "Rust",
+        "Block Device",
+        "Linux",
+        "macOS"
+      ],
+      "source_name": "GitHub",
+      "source_url": "https://github.com/guilt/buse",
+      "image_url": null,
+      "published_at": null,
+      "evidence": null,
+      "extra": {
+        "repo": "guilt/buse",
+        "github_stars": 42,
+        "stars_growth": null,
+        "trend_signal": "Show HN 72票、35条讨论；项目早期、小型技术圈关注。",
+        "language": "Rust",
+        "trend_url": "https://news.ycombinator.com/item?id=51037202",
+        "official_url": null,
+        "recommendation_type": "新发现",
+        "last_recommended_at": null,
+        "repeat_reason": null
+      }
+    },
+    {
+      "title": "A79-ai/ampup-memory-obsidian",
+      "summary": "Obsidian 插件把选定笔记提取成带时间的事实，区分来源、人物和历史版本，回答问题时链接回原始笔记。需要独立 AmpUp Memory server 和 Claude CLI/API 或兼容模型，支持 macOS/Linux。",
+      "why_it_matters": "对已有剪藏和长期工作笔记特别有意思的是，同一事实变化时保留旧值而非简单覆盖。项目非常早期，选定的笔记会发给模型提供方，因此只适合先用非敏感测试库。",
+      "category": "效率 / 知识库",
+      "tags": [
+        "Obsidian",
+        "Memory",
+        "RAG",
+        "时间线"
+      ],
+      "source_name": "GitHub",
+      "source_url": "https://github.com/A79-ai/ampup-memory-obsidian",
+      "image_url": null,
+      "published_at": null,
+      "evidence": null,
+      "extra": {
+        "repo": "A79-ai/ampup-memory-obsidian",
+        "github_stars": 4,
+        "stars_growth": null,
+        "trend_signal": "Show HN 5票；GitHub 4 stars，属于新项目发现而非爆发。",
+        "language": "JavaScript",
+        "trend_url": "https://news.ycombinator.com/item?id=51039562",
+        "official_url": null,
+        "recommendation_type": "新发现",
+        "last_recommended_at": null,
+        "repeat_reason": null
+      }
+    },
+    {
+      "title": "anthod0/fast-prompt-guard",
+      "summary": "纯 TypeScript 的小型英语提示注入分类器，运行在浏览器、Node 和边缘环境。作者报告 1.15MB base 在三套公开攻击基准上的宏平均 ROC-AUC 0.8763，CPU 中位耗时约0.146ms；tiny 约296KB。",
+      "why_it_matters": "适合低成本为文档、网页和工具输出增加第一层风险筛查。但不是确定性的安全边界，中文和领域操作没有覆盖，必须与权限控制和独立验证配合。",
+      "category": "AI / 安全",
+      "tags": [
+        "Prompt Injection",
+        "TypeScript",
+        "Edge",
+        "Agent"
+      ],
+      "source_name": "GitHub",
+      "source_url": "https://github.com/anthod0/fast-prompt-guard",
+      "image_url": null,
+      "published_at": null,
+      "evidence": null,
+      "extra": {
+        "repo": "anthod0/fast-prompt-guard",
+        "github_stars": 5,
+        "stars_growth": null,
+        "trend_signal": "Show HN 11票、2条讨论；作者基准，尚无独立复现。",
+        "language": "TypeScript",
+        "trend_url": "https://news.ycombinator.com/item?id=51039292",
+        "official_url": "https://guard.anthod.com",
+        "recommendation_type": "新发现",
+        "last_recommended_at": null,
+        "repeat_reason": null
+      }
+    },
+    {
+      "title": "Speak Cinema",
+      "summary": "交互式影视镜头术语学习页，可查看镜头技法演示，并在简短剧本上给镜头配置不同技法以观看效果。",
+      "why_it_matters": "对 AI 视频创作很具体：先学构图和运镜术语，再写分镜提示，比仅说电影质感更有效。它是术语学习工具而非视频生成器。",
+      "category": "创意 / 影视",
+      "tags": [
+        "Cinematography",
+        "视频",
+        "分镜",
+        "Prompt"
+      ],
+      "source_name": "官方网站",
+      "source_url": "https://speakcinema.interjectedfuture.com/",
+      "image_url": null,
+      "published_at": null,
+      "evidence": null,
+      "extra": {
+        "repo": null,
+        "github_stars": null,
+        "stars_growth": null,
+        "trend_signal": "Show HN 3票；热度很早期，因高度匹配影视创作用途入选。",
+        "language": null,
+        "trend_url": "https://news.ycombinator.com/item?id=51043034",
+        "official_url": "https://speakcinema.interjectedfuture.com/",
+        "recommendation_type": "新发现",
+        "last_recommended_at": null,
+        "repeat_reason": null
+      }
+    },
+    {
+      "title": "Wikimile",
+      "summary": "将维基百科地理地点做成收集卡片的步行游戏，按步数获取开启机会，到现场探索地点、照片、介绍，并在个人地图收集。官方称已覆盖多个国家/地区，iOS 可下载、Android 暂需 APK。",
+      "why_it_matters": "把城市散步变成知识探索，对周末亲子活动和科普很有灵感。上海实际卡片覆盖、定位权限、Android 安装可靠性尚未独立验证。",
+      "category": "创意 / 移动 App",
+      "tags": [
+        "Wikipedia",
+        "地图",
+        "步行",
+        "亲子"
+      ],
+      "source_name": "官方网站",
+      "source_url": "https://wikimile.com/",
+      "image_url": null,
+      "published_at": null,
+      "evidence": null,
+      "extra": {
+        "repo": null,
+        "github_stars": null,
+        "stars_growth": null,
+        "trend_signal": "Show HN 42票、17条讨论。",
+        "language": null,
+        "trend_url": "https://news.ycombinator.com/item?id=51034656",
+        "official_url": "https://wikimile.com/",
+        "recommendation_type": "新发现",
+        "last_recommended_at": null,
+        "repeat_reason": null
+      }
+    },
+    {
+      "title": "fastrepl/anarlog",
+      "summary": "无会议机器人、以本地 SQLite 保存会议笔记的开源 AI 记事工具，采用 Rust/GPUI 原生界面与自带模型服务配置，项目还包含 Agent 插件和 Skills。",
+      "why_it_matters": "对于个人会议记录与本地知识工作流，值得比较数据保留、导出以及模型服务选择；但本地存储不等于模型处理完全离线，不能直接用于保密会议。",
+      "category": "效率 / 会议笔记",
+      "tags": [
+        "local-first",
+        "Rust",
+        "GPUI",
+        "BYOK"
+      ],
+      "source_name": "GitHub",
+      "source_url": "https://github.com/fastrepl/anarlog",
+      "image_url": null,
+      "published_at": null,
+      "evidence": "moderate",
+      "extra": {
+        "repo": "fastrepl/anarlog",
+        "github_stars": 14075,
+        "stars_growth": "+378 stars today",
+        "trend_signal": "GitHub Trending 当日 +378，距上次推荐6天后仍有强增长。",
+        "language": "Rust",
+        "trend_url": "https://github.com/trending",
+        "official_url": "https://anarlog.so",
+        "recommendation_type": "持续热门",
+        "last_recommended_at": "2026-12-19",
+        "repeat_reason": "当前榜单再获378 stars today，达到14075 stars；仍有本地优先会议笔记与 Agent 插件结合的可研究价值。"
+      }
+    }
+  ]
+}
