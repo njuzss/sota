@@ -1,0 +1,403 @@
+{
+  "schema_version": 1,
+  "channel": "trending",
+  "date": "2026-12-26",
+  "generated_at": "2026-12-26T00:00:33.401Z",
+  "title": "Daily Trending Projects",
+  "summary": "今日热门集中在跨设备 Agent 控制、桌面原生工具及生成式像素素材。DSH Go、T3 Code 的移动/远程工作流明显活跃，Agent Sprite Forge、Microsprite 则使角色动画与游戏资源更易进入可复用流程；另有原生 Mac 文本编辑器、离线百科和早期 Swift 跨平台项目值得观察。部分 Show HN 项目仍属早期试验。",
+  "top_picks": [
+    "ccch1mneyyy/dsh-Go",
+    "0x0funky/agent-sprite-forge",
+    "erikhellman/kiri"
+  ],
+  "items": [
+    {
+      "title": "ccch1mneyyy/dsh-Go",
+      "summary": "面向手机和桌面的社区 Agent 客户端，能在手机运行 DeepSeek Harness，也能通过 SSH 或现有 Agent 连接电脑上的 Claude Code、Codex、Antigravity 等。Agent Hive 支持跨设备协同和集中命令确认，另有 Live2D 伙伴与主题。",
+      "why_it_matters": "尤其适合 Android 与 Mac 混合工作流、离开电脑后查看任务进度和桌宠交互；但它是第三方客户端，iOS 为未签名 IPA，内网的认证与代码访问需另行测试。",
+      "category": "AI_AGENT",
+      "tags": [
+        "Agent",
+        "Android",
+        "macOS",
+        "远程控制",
+        "桌宠"
+      ],
+      "source_name": "GitHub",
+      "source_url": "https://github.com/ccch1mneyyy/dsh-Go",
+      "image_url": null,
+      "published_at": null,
+      "evidence": "strong",
+      "extra": {
+        "repo": "ccch1mneyyy/dsh-Go",
+        "official_url": "https://github.com/ccch1mneyyy/dsh-Go",
+        "github_stars": 77433,
+        "stars_growth": "+2386 今日（GitHub Trending）",
+        "trend_signal": "GitHub Trending 日榜第一，今日新增2386 stars；仓库标明支持多平台。",
+        "language": "Dart",
+        "trend_url": "https://github.com/trending",
+        "recommendation_type": "新发现",
+        "last_recommended_at": null,
+        "repeat_reason": null
+      }
+    },
+    {
+      "title": "0x0funky/agent-sprite-forge",
+      "summary": "将已确认的角色静态图转成一组动作动画：由 Agent 调用图片和图生视频能力，再用 Python 工具对齐、抠图、定时、循环并导出适合 Godot、Aseprite 或网页游戏的素材。新增完整可玩网页游戏流程。",
+      "why_it_matters": "可直接借鉴做 Codex 桌宠、角色多状态动图和生日视频动画素材；AI生成阶段仍需模型授权及一致性审核，不能直接保证每个动作都可用。",
+      "category": "CREATIVE",
+      "tags": [
+        "Agent Skill",
+        "Sprite",
+        "动画",
+        "游戏开发",
+        "桌宠"
+      ],
+      "source_name": "GitHub",
+      "source_url": "https://github.com/0x0funky/agent-sprite-forge",
+      "image_url": null,
+      "published_at": null,
+      "evidence": "strong",
+      "extra": {
+        "repo": "0x0funky/agent-sprite-forge",
+        "official_url": "https://github.com/0x0funky/agent-sprite-forge",
+        "github_stars": 7335,
+        "stars_growth": "+127 今日（GitHub Trending）",
+        "trend_signal": "GitHub Trending 日榜，今日新增127 stars；README 展示一张立绘到多动作的工作流。",
+        "language": "Python",
+        "trend_url": "https://github.com/trending",
+        "recommendation_type": "新发现",
+        "last_recommended_at": null,
+        "repeat_reason": null
+      }
+    },
+    {
+      "title": "erikhellman/kiri",
+      "summary": "原生 macOS 26+ 文本编辑器，支持 SSH 编辑远程文件、GB 级日志只读查看和实时追踪、Markdown 双栏预览、CSV 表格视图及常用语言高亮。作者称 M1 上启动约半秒。",
+      "why_it_matters": "适合 Mac 上快速看日志、配置文件和 Markdown，而无需启动完整 IDE。支持大文件但只读，暂不支持 macOS 26 之前系统，速度仍需个人实测。",
+      "category": "DESKTOP",
+      "tags": [
+        "macOS",
+        "SSH",
+        "日志",
+        "Markdown",
+        "CSV"
+      ],
+      "source_name": "GitHub",
+      "source_url": "https://github.com/erikhellman/kiri",
+      "image_url": null,
+      "published_at": null,
+      "evidence": "moderate",
+      "extra": {
+        "repo": "erikhellman/kiri",
+        "official_url": "https://github.com/erikhellman/kiri",
+        "github_stars": 58,
+        "stars_growth": null,
+        "trend_signal": "Show HN 发布约6小时，52分、46条评论；关于原生体验与最低系统版本的实际反馈。",
+        "language": "Swift",
+        "trend_url": "https://news.ycombinator.com/item?id=51051509",
+        "recommendation_type": "新发现",
+        "last_recommended_at": null,
+        "repeat_reason": null
+      }
+    },
+    {
+      "title": "pingdotgg/t3code",
+      "summary": "一个开源控制台统一操作本机运行的多种编程 Agent，提供桌面、网页、手机端，同一服务器同步会话；包含 Git worktree、Diff、提交、PR 操作及远程连接。",
+      "why_it_matters": "是另一条多 Agent 工作台路线：保留已有订阅与本地运行，手机可继续授权。适合有多套 Agent 的用户对照试验；远程访问要遵守设备与网络权限。",
+      "category": "AI_AGENT",
+      "tags": [
+        "Codex",
+        "Claude Code",
+        "Remote",
+        "Git",
+        "Mobile"
+      ],
+      "source_name": "GitHub",
+      "source_url": "https://github.com/pingdotgg/t3code",
+      "image_url": null,
+      "published_at": null,
+      "evidence": "strong",
+      "extra": {
+        "repo": "pingdotgg/t3code",
+        "official_url": "https://github.com/pingdotgg/t3code",
+        "github_stars": 112033,
+        "stars_growth": "+1283 今日（GitHub Trending）",
+        "trend_signal": "GitHub Trending 日榜，今日新增1283 stars，仓库有 iOS、Android 和多平台桌面入口。",
+        "language": "TypeScript",
+        "trend_url": "https://github.com/trending",
+        "recommendation_type": "新发现",
+        "last_recommended_at": null,
+        "repeat_reason": null
+      }
+    },
+    {
+      "title": "thesysdev/openui",
+      "summary": "框架无关的生成式 UI 工具，提供面向流式生成的 OpenUI Lang、组件约束和跨框架渲染器，覆盖 React、Vue、Svelte、Angular、SwiftUI、Compose 与部分聊天渠道原生卡片。",
+      "why_it_matters": "让模型输出限定组件而不是随意生成 HTML，适合做交互式报告、表单与数据助手；项目宣称相对 JSON 减少至多67% token，实际应结合业务组件测量。",
+      "category": "DEVELOPER",
+      "tags": [
+        "Generative UI",
+        "React",
+        "SwiftUI",
+        "Agent",
+        "流式"
+      ],
+      "source_name": "GitHub",
+      "source_url": "https://github.com/thesysdev/openui",
+      "image_url": null,
+      "published_at": null,
+      "evidence": "strong",
+      "extra": {
+        "repo": "thesysdev/openui",
+        "official_url": "https://github.com/thesysdev/openui",
+        "github_stars": 25833,
+        "stars_growth": "+301 今日（GitHub Trending）",
+        "trend_signal": "GitHub Trending 日榜，今日新增301 stars；README 已列出跨平台渲染包。",
+        "language": "TypeScript",
+        "trend_url": "https://github.com/trending",
+        "recommendation_type": "新发现",
+        "last_recommended_at": null,
+        "repeat_reason": null
+      }
+    },
+    {
+      "title": "Microsprite",
+      "summary": "一个面向浏览器的像素画与帧动画编辑器，帖子介绍 Godot/Phaser 导出及托管 MCP。作者将其定位为随开随画的轻量工具；MCP 可在登录后让 Agent 修改账户中的绘图。",
+      "why_it_matters": "可在设计桌宠动作时用手工定基准帧、再让 Agent 修改；与 Aseprite 相比仍早期，在线 MCP 涉及账户与远端数据，不能等同本地离线。",
+      "category": "CREATIVE",
+      "tags": [
+        "Pixel Art",
+        "MCP",
+        "Sprite",
+        "Godot",
+        "Phaser"
+      ],
+      "source_name": "项目官网",
+      "source_url": "https://microsprite.com/",
+      "image_url": null,
+      "published_at": null,
+      "evidence": "moderate",
+      "extra": {
+        "repo": null,
+        "official_url": "https://microsprite.com/",
+        "github_stars": null,
+        "stars_growth": null,
+        "trend_signal": "Show HN 约6小时46分、13条评论，作者解释了浏览器与托管 MCP 的定位；本站直连页面未能独立打开。",
+        "language": null,
+        "trend_url": "https://news.ycombinator.com/item?id=51051388",
+        "recommendation_type": "新发现",
+        "last_recommended_at": null,
+        "repeat_reason": null
+      }
+    },
+    {
+      "title": "Rejigged",
+      "summary": "根据已有 LEGO Technic 套装的零件库存生成另一个机械模型的设计与拼装步骤。作者公开展示由两套旧零件制作联合收割机，并提供部分免费样例。",
+      "why_it_matters": "把生成任务变为必须满足零件清单和组装可行性的约束问题；对爱动手的小朋友有趣，但社区质疑验证方法和收费模式，先看免费样例而不是直接购入。",
+      "category": "CREATIVE",
+      "tags": [
+        "LEGO",
+        "生成设计",
+        "手工",
+        "约束求解"
+      ],
+      "source_name": "项目官网",
+      "source_url": "https://rejigged.app/",
+      "image_url": null,
+      "published_at": null,
+      "evidence": "moderate",
+      "extra": {
+        "repo": null,
+        "official_url": "https://rejigged.app/",
+        "github_stars": null,
+        "stars_growth": null,
+        "trend_signal": "Show HN 约6小时61分、16条评论；作者演示与评论均可读，产品页直连未成功。",
+        "language": null,
+        "trend_url": "https://news.ycombinator.com/item?id=51051252",
+        "recommendation_type": "新发现",
+        "last_recommended_at": null,
+        "repeat_reason": null
+      }
+    },
+    {
+      "title": "cl3m/swift-native",
+      "summary": "实验性跨平台 UI 框架，用接近 SwiftUI 的 Swift 语法开发 iOS 与 Android 原生界面，通过 React Native Fabric 提供渲染，支持热重载及无需模拟器的交互测试。",
+      "why_it_matters": "值得从 Swift/React Native 混合架构角度学习。但目前仅为概念验证，官方列出 iOS 17+、Android 9+，要求 Xcode 27 等环境，不适合直接替换生产框架。",
+      "category": "DEVELOPER",
+      "tags": [
+        "Swift",
+        "iOS",
+        "Android",
+        "Fabric",
+        "Hot Reload"
+      ],
+      "source_name": "GitHub",
+      "source_url": "https://github.com/cl3m/swift-native",
+      "image_url": null,
+      "published_at": null,
+      "evidence": "moderate",
+      "extra": {
+        "repo": "cl3m/swift-native",
+        "official_url": "https://github.com/cl3m/swift-native",
+        "github_stars": 22,
+        "stars_growth": null,
+        "trend_signal": "Show HN 40分、13条评论，仓库22 stars；发布作者明确为PoC。",
+        "language": "Swift",
+        "trend_url": "https://news.ycombinator.com/item?id=51049676",
+        "recommendation_type": "新发现",
+        "last_recommended_at": null,
+        "repeat_reason": null
+      }
+    },
+    {
+      "title": "Atlas Library",
+      "summary": "iPhone/iPad 离线百科与本地 AI，默认含约3.3万简短条目，可下载完整约100万篇英文 Wikipedia 快照；支持兼容设备的 Apple 本地模型或可选 Gemma 4 搜索、问答。",
+      "why_it_matters": "不是简单的本地模型聊天器，而是把知识库、检索、引用与端侧推理整合成实用产品，可作为离线知识助手架构参考；英文内容、设备支持和下载体积需留意。",
+      "category": "PRODUCTIVITY",
+      "tags": [
+        "iOS",
+        "离线知识库",
+        "Local AI",
+        "RAG",
+        "Wikipedia"
+      ],
+      "source_name": "Apple App Store",
+      "source_url": "https://apps.apple.com/at/app/atlas-library/id6849308820",
+      "image_url": null,
+      "published_at": null,
+      "evidence": "moderate",
+      "extra": {
+        "repo": null,
+        "official_url": "https://apps.apple.com/at/app/atlas-library/id6849308820",
+        "github_stars": null,
+        "stars_growth": null,
+        "trend_signal": "Show HN 6分、1条评论，属于早期发现，不是爆红。App Store 已有可下载产品。",
+        "language": null,
+        "trend_url": "https://news.ycombinator.com/item?id=51054102",
+        "recommendation_type": "新发现",
+        "last_recommended_at": null,
+        "repeat_reason": null
+      }
+    },
+    {
+      "title": "ryanseys/zr",
+      "summary": "一个用 Ruby 自身实现的 AOT 编译器，包含解析器、运行时、垃圾回收等部分，可输出原生二进制或 WebAssembly；作者展示自举，即可用编译器重新构建自身。",
+      "why_it_matters": "技术实验价值高：可研究动态语言静态编译和自举，官方明确 pre-1.0，无法保证支持所有 Ruby 程序，不建议生产迁移。",
+      "category": "DEVELOPER",
+      "tags": [
+        "Ruby",
+        "编译器",
+        "AOT",
+        "WebAssembly"
+      ],
+      "source_name": "GitHub",
+      "source_url": "https://github.com/ryanseys/zr",
+      "image_url": null,
+      "published_at": null,
+      "evidence": "moderate",
+      "extra": {
+        "repo": "ryanseys/zr",
+        "official_url": "https://github.com/ryanseys/zr",
+        "github_stars": 20,
+        "stars_growth": null,
+        "trend_signal": "Show HN 发布约2小时，10分、1条评论，仓库20 stars；早期技术分享。",
+        "language": "Ruby",
+        "trend_url": "https://news.ycombinator.com/item?id=51054032",
+        "recommendation_type": "新发现",
+        "last_recommended_at": null,
+        "repeat_reason": null
+      }
+    },
+    {
+      "title": "ccch1mneyyy/dsh-TUI",
+      "summary": "DeepSeek Harness 社区终端界面，包含流式输出、分屏 Diff、侧栏任务时间线和像素鲸鱼；README 列出 npm 安装及 Windows x64 离线安装包。",
+      "why_it_matters": "适合对比 DSH 原生/TUI 前端与整合式桌面工作流。Windows 默认权限配置有风险提示，应收紧授权再接触真实仓库；不等同 CodeBuddy 内部版本。",
+      "category": "AI_AGENT",
+      "tags": [
+        "DeepSeek",
+        "TUI",
+        "Whale",
+        "Terminal",
+        "Diff"
+      ],
+      "source_name": "GitHub",
+      "source_url": "https://github.com/ccch1mneyyy/dsh-TUI",
+      "image_url": null,
+      "published_at": null,
+      "evidence": "strong",
+      "extra": {
+        "repo": "ccch1mneyyy/dsh-TUI",
+        "official_url": "https://github.com/ccch1mneyyy/dsh-TUI",
+        "github_stars": 9613,
+        "stars_growth": "+55 今日（GitHub Trending）",
+        "trend_signal": "GitHub Trending 日榜，今日新增55 stars；与移动端 dsh-Go 相互补充而非同一软件。",
+        "language": "TypeScript",
+        "trend_url": "https://github.com/trending",
+        "recommendation_type": "新发现",
+        "last_recommended_at": null,
+        "repeat_reason": null
+      }
+    },
+    {
+      "title": "google-gemini/demolab",
+      "summary": "Gemini 团队公开的技能集合：多 Agent 深度研究、前端设计、图片分层视差交互和研究可视化，还提供演示复现素材。仓库含面向 Codex/Claude 等的插件配置。",
+      "why_it_matters": "适合拆解优秀可视化与视频分镜思路，而不是把厂商内部评测直接等同生产效果。",
+      "category": "AI_AGENT",
+      "tags": [
+        "Agent Skills",
+        "Gemini",
+        "Frontend",
+        "Research",
+        "Visual"
+      ],
+      "source_name": "GitHub",
+      "source_url": "https://github.com/google-gemini/demolab",
+      "image_url": null,
+      "published_at": null,
+      "evidence": "strong",
+      "extra": {
+        "repo": "google-gemini/demolab",
+        "official_url": "https://github.com/google-gemini/demolab",
+        "github_stars": 10073,
+        "stars_growth": "+882 今日（GitHub Trending）",
+        "trend_signal": "GitHub Trending 日榜第二，今日新增882 stars，超过昨日9256 stars的榜单记录。",
+        "language": "JavaScript",
+        "trend_url": "https://github.com/trending",
+        "recommendation_type": "持续热门",
+        "last_recommended_at": "2026-12-25",
+        "repeat_reason": "连续入榜，新增量由昨日榜单+550升至今日+882；保留一次作为持续关注信号。"
+      }
+    },
+    {
+      "title": "alibaba/open-code-review",
+      "summary": "开源代码审查 CLI，确定性工程负责文件选择、规则和行号定位，LLM Agent 负责上下文及判断。支持可配置模型端点和整文件扫描。",
+      "why_it_matters": "与企业金融软件代码审计、迁移回归证据和 PR review 的需求相关；可用脱敏样例验证误报、漏报和位置准确率，再考虑内网部署。",
+      "category": "DEVELOPER",
+      "tags": [
+        "Code Review",
+        "LLM",
+        "Go",
+        "Enterprise",
+        "CI"
+      ],
+      "source_name": "GitHub",
+      "source_url": "https://github.com/alibaba/open-code-review",
+      "image_url": null,
+      "published_at": null,
+      "evidence": "strong",
+      "extra": {
+        "repo": "alibaba/open-code-review",
+        "official_url": "https://github.com/alibaba/open-code-review",
+        "github_stars": 61205,
+        "stars_growth": "+455 今日（GitHub Trending）",
+        "trend_signal": "GitHub Trending 日榜，今日新增455 stars。",
+        "language": "Go",
+        "trend_url": "https://github.com/trending",
+        "recommendation_type": "持续热门",
+        "last_recommended_at": "2026-12-23",
+        "repeat_reason": "三天前已入选，今日日榜仍有明确新增关注；确定性管线+Agent 对内网代码审计持续有价值。"
+      }
+    }
+  ]
+}
