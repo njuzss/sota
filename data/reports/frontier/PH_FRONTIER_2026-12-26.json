@@ -1,0 +1,339 @@
+{
+  "schema_version": 1,
+  "channel": "frontier",
+  "date": "2026-12-26",
+  "generated_at": "2026-12-26T00:03:22.472Z",
+  "title": "每日前沿简报",
+  "summary": "本期最值得关注的是本地开放权重模型与历史前沿的实际差距，以及Agent如何借助持久化论证树、任务框架演化和轨迹蒸馏提高长程执行。临床方面，机器人甲状腺超声的91.7%扫描成功率与结节漏检须分开看，HPV非劣效和宫颈癌试验展示终点定义的重要性。国内财政及市场稳市政策继续协调推进，日本企业服务价格与东京CPI呈不同变化。",
+  "items": [
+    {
+      "title": "Epoch AI：40B以下开放权重模型平均晚约11个月追上历史前沿",
+      "summary": "Epoch AI按2024年以来的ECI纪录模型拟合，40B以下开放权重模型达到整体前沿相同水平平均晚11.2个月（90%区间9.8—12.2个月），但2026年12月的拟合差距已扩大至16.2个月。编程、STEM等基准与前沿差距较小，离线事实问答的滞后更大；研究者还在48GB MacBook Pro上实际运行了三款模型的短时编程任务。",
+      "why_it_matters": "不能把历史平均滞后等同于今天差距，也不能把48GB测试直接外推到所有Mac。对离线部署和任务分流而言，单任务评测比单看参数量更有意义。",
+      "category": "AI",
+      "tags": [
+        "本地模型",
+        "Open Weight",
+        "ECI",
+        "Mac"
+      ],
+      "source_name": "Epoch AI",
+      "source_url": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
+      "image_url": null,
+      "published_at": null,
+      "evidence": "moderate",
+      "extra": {
+        "publication_date": "2026-12-22",
+        "method": "基于截至12月21日的ECI重新拟合与有限单机测试，不是预测保证。"
+      }
+    },
+    {
+      "title": "Ramulus：跨会话的多智能体科研，用持久化论证树保存研究",
+      "summary": "研究者将主张、证据和待解问题保存在由普通程序维护的树结构中，让不同Agent与批次持续接力。12月24日预印本报告，系统用两条不同路径求出了平面Delaunay三角剖分最坏伸长因子的精确值，作者称两种证明均经人工检查及区间算术验证。",
+      "why_it_matters": "跨会话保存可验证的问题状态，比仅存总结更适合推进持续时间很长的研究。数学结论仍待独立审查，不能直接推广到所有科研领域。",
+      "category": "AI",
+      "tags": [
+        "Agent",
+        "Research",
+        "持久化",
+        "数学证明"
+      ],
+      "source_name": "arXiv",
+      "source_url": "https://arxiv.org/abs/2612.41435",
+      "image_url": null,
+      "published_at": "2026-12-24T18:57:07Z",
+      "evidence": "moderate",
+      "extra": {
+        "publication_date": "2026-12-24",
+        "publication_type": "preprint",
+        "arxiv_id": "2612.41435",
+        "notes": "作者报告的数学结论，尚未见独立同行核验。"
+      }
+    },
+    {
+      "title": "RSI-Galaxy：按任务演化Agent Harness，再把成功轨迹蒸馏回模型",
+      "summary": "论文将提示词、规划、工具、记忆、上下文压缩五个模块在固定执行循环中逐任务优化，并利用1000多个MCP服务构建逾万任务。作者在DeepSeek-V4.1-Flash-1017上报告AutomationBench、MCPMark Verified、SkillsBench分别提高6.33、5.51、4.79个百分点；使用任务与框架演化轨迹蒸馏Qwen3.6-27B后也获得改善。",
+      "why_it_matters": "框架优化和模型能力改进是不同层面：把高质量执行轨迹纳入训练值得关注，但基准提升来自预印本，真实内网工具与安全边界未验证。",
+      "category": "AI",
+      "tags": [
+        "Agent Harness",
+        "MCP",
+        "DeepSeek",
+        "Qwen",
+        "蒸馏"
+      ],
+      "source_name": "arXiv",
+      "source_url": "https://arxiv.org/abs/2612.41368",
+      "image_url": null,
+      "published_at": "2026-12-24T18:21:59Z",
+      "evidence": "moderate",
+      "extra": {
+        "publication_date": "2026-12-24",
+        "publication_type": "preprint",
+        "arxiv_id": "2612.41368"
+      }
+    },
+    {
+      "title": "中科院软件所：从因果充分性与必要性改进多模态表征",
+      "summary": "团队把能保留预测所需信息、又避免冗余噪声的因果约束设计为模型无关正则化模块，支持不同多模态架构。研究者报告其在多个基准中改善预测精度及噪声、缺失模态时的鲁棒性，相关论文获IEEE TPAMI录用。",
+      "why_it_matters": "如果用于图像和文本联合分析，现实中缺图、噪声与信息冲突比完美输入更常见。需继续看完整实验及泛化范围。",
+      "category": "AI",
+      "tags": [
+        "多模态",
+        "鲁棒性",
+        "因果推理",
+        "TPAMI"
+      ],
+      "source_name": "中国科学院",
+      "source_url": "https://www.cas.cn/syky/202612/t20261225_5127397.shtml",
+      "image_url": null,
+      "published_at": null,
+      "evidence": "moderate",
+      "extra": {
+        "publication_date": "2026-12-25",
+        "publication_type": "机构科研通报；论文已录用"
+      }
+    },
+    {
+      "title": "301人双中心交叉试验：自主机器人甲状腺超声完成率91.7%",
+      "summary": "Nature Biomedical Engineering发表IS-MAN机器人超声研究。双中心前瞻随机交叉诊断试验纳入301名成人，系统在监督下实现工作流自主扫描，完成率91.7%；在确认有结节的228名参与者中，系统检出195名，资深医师检出228名。",
+      "why_it_matters": "扫描成功率不能替代结节检出率，且临床仍需监督与漏检处理。对于医疗具身Agent，比较不同操作员的真实诊断结果比只测任务做完更有说服力。",
+      "category": "MEDICINE",
+      "tags": [
+        "超声",
+        "具身AI",
+        "诊断试验",
+        "甲状腺"
+      ],
+      "source_name": "Nature Biomedical Engineering",
+      "source_url": "https://www.nature.com/articles/s41551-026-01856-8",
+      "image_url": null,
+      "published_at": null,
+      "evidence": "strong",
+      "extra": {
+        "publication_date": "2026-12-22",
+        "study_type": "双中心前瞻性随机交叉诊断研究",
+        "trial_id": "ChiCTR2300073307",
+        "notes": "临床自主性处于监督工作流，不等于独立临床替代。"
+      }
+    },
+    {
+      "title": "九价HPV两剂与三剂：青年女性半年血清转阳主要终点非劣",
+      "summary": "美国随机非劣效性临床试验纳入438名15—26岁女性。最后一剂后6个月，第2剂方案的血清转阳率达到非劣效标准；抗体几何均值的次要终点中，9种型别有8种达到标准，HPV45未达标准（比值0.64，95% CI 0.48—0.84）。",
+      "why_it_matters": "这是免疫原性而非长期感染、癌症或临床疗效指标。不能据单项试验直接改变现行免疫接种指南，尤其不外推至免疫功能特殊人群。",
+      "category": "MEDICINE",
+      "tags": [
+        "HPV",
+        "疫苗",
+        "随机试验",
+        "非劣效"
+      ],
+      "source_name": "JAMA Network Open",
+      "source_url": "https://cdn.jamanetwork.com/article-minimal/2858387",
+      "image_url": null,
+      "published_at": null,
+      "evidence": "strong",
+      "extra": {
+        "publication_date": "2026-12-23",
+        "study_type": "随机非劣效性临床试验",
+        "trial_id": "NCT03943875",
+        "doi": "10.1001/jamanetworkopen.2026.50249"
+      }
+    },
+    {
+      "title": "中国宫颈癌III期试验：尼妥珠单抗表观获益依赖终点判定",
+      "summary": "在中国28个中心开展的286人随机III期试验中，按原始事件编码，加用尼妥珠单抗的3年无进展生存率87.0%，对照76.3%（HR 0.54，95% CI 0.30—0.97）。但对照组11个事件缺乏进展记录，条件删失分析HR为0.87（95% CI 0.45—1.66），不显著；总生存未显示显著差异。",
+      "why_it_matters": "这是终点数据核对的重要案例：显著结果会因事件定义、删失与失访假设改变而失稳。现有记录不足以确认疗效和安全性，不能把表观差异当成确定临床获益。",
+      "category": "MEDICINE",
+      "tags": [
+        "肿瘤",
+        "随机对照",
+        "宫颈癌",
+        "数据质量"
+      ],
+      "source_name": "JAMA Network Open",
+      "source_url": "https://cdn.jamanetwork.com/article-minimal/2858386",
+      "image_url": null,
+      "published_at": null,
+      "evidence": "strong",
+      "extra": {
+        "publication_date": "2026-12-23",
+        "study_type": "开放标签随机III期试验",
+        "trial_id": "NCT04678791",
+        "doi": "10.1001/jamanetworkopen.2026.50258",
+        "notes": "strong评价针对已发表试验及敏感性分析，不代表药物获益已确证。"
+      }
+    },
+    {
+      "title": "儿童腰穿镇静：小型随机试验比较鼻内右美托咪定与口服水合氯醛",
+      "summary": "70名拟接受腰穿的儿童被随机分成两组。论文摘要报告鼻内右美托咪定组镇静成功率较高、程序性疼痛评分较低；这是在医疗监督下的操作镇静研究。",
+      "why_it_matters": "小样本难以排除罕见的不良反应，不能外推为普通儿童家庭镇静或个人用药建议。临床方案仍需专业评估及监测。",
+      "category": "MEDICINE",
+      "tags": [
+        "儿科",
+        "镇静",
+        "随机试验",
+        "腰穿"
+      ],
+      "source_name": "Clinical Pediatrics",
+      "source_url": "https://journals.sagepub.com/doi/10.1177/00099228261519141",
+      "image_url": null,
+      "published_at": null,
+      "evidence": "moderate",
+      "extra": {
+        "publication_date": "2026-12-23",
+        "study_type": "小样本随机临床试验",
+        "notes": "核实公开摘要；全文访问受限。"
+      }
+    },
+    {
+      "title": "中科院声学所BiVoC：混合精度的二值神经声码器",
+      "summary": "研究者以1 bit权重与激活降低计算密集部分的理论开销，同时保留精度敏感模块的全精度计算，结合频谱信息的解析恢复与学习估计。与直接二值化的HiFiGAN、Vocos等对照，作者报告频谱及相位重建更接近全精度质量。",
+      "why_it_matters": "对语音合成、端侧音频与编解码有启发；理论开销降低不等同于任何手机硬件上的实际加速，需要检查算子实现和真实延迟。",
+      "category": "TECH",
+      "tags": [
+        "Audio AI",
+        "端侧",
+        "量化",
+        "语音合成"
+      ],
+      "source_name": "中国科学院",
+      "source_url": "https://www.cas.cn/syky/202612/t20261223_5127066.shtml",
+      "image_url": null,
+      "published_at": null,
+      "evidence": "moderate",
+      "extra": {
+        "publication_date": "2026-12-24",
+        "paper_venue": "IEEE Transactions on Audio, Speech and Language Processing"
+      }
+    },
+    {
+      "title": "脉冲分组退火改善钙钛矿太阳能组件放大损耗",
+      "summary": "研究团队通过调节脉冲间短暂的热弛豫，将0.06平方厘米、效率22.96%的实验电池放大到10.2平方厘米单片组件，孔径面积效率达到21.51%。报告称电池至组件效率相对损耗6.3%。",
+      "why_it_matters": "相比小面积效率纪录，放大过程中材料均匀性与热控制更接近工程问题；当前仍是实验室尺寸，商业量产良率、长期稳定性及成本需另证。",
+      "category": "TECH",
+      "tags": [
+        "光伏",
+        "钙钛矿",
+        "制造",
+        "材料"
+      ],
+      "source_name": "中国科学院",
+      "source_url": "https://english.cas.cn/newsroom/research-news/202612/t20261223_1252577.shtml",
+      "image_url": null,
+      "published_at": null,
+      "evidence": "moderate",
+      "extra": {
+        "publication_date": "2026-12-24",
+        "notes": "机构通报的实验结果；不是量产电池数据。"
+      }
+    },
+    {
+      "title": "5纳米金颗粒有序超晶格实现更均匀的局部电磁增强",
+      "summary": "合肥物质院团队将直径约5纳米的金颗粒排成有序二维单层，间距约0.8纳米。实验显示较无序单层具有更强、更连续的等离激元响应，拉曼光谱测量也支持更均匀增强；论文12月21日发表于Nano Letters。",
+      "why_it_matters": "传统金属纳米结构的增强主要集中在热点。扩大可用增强区域，有助于探索传感及催化一致性，但器件规模稳定性还需验证。",
+      "category": "TECH",
+      "tags": [
+        "纳米材料",
+        "光子学",
+        "传感",
+        "拉曼"
+      ],
+      "source_name": "中国科学院",
+      "source_url": "https://english.cas.cn/newsroom/research-news/202612/t20261225_1252875.shtml",
+      "image_url": null,
+      "published_at": null,
+      "evidence": "moderate",
+      "extra": {
+        "publication_date": "2026-12-25",
+        "paper_date": "2026-12-21",
+        "paper_venue": "Nano Letters"
+      }
+    },
+    {
+      "title": "证监会披露与央行、国资委、金融监管总局交流稳市改革",
+      "summary": "12月25日证监会通报与三个部门开展资本市场工作交流。方向包括继续优化中央汇金类平准基金功能，推动用好结构性货币政策工具，完善保险、年金入市与长周期考核，并推动国有上市公司发挥分红回购示范作用。",
+      "why_it_matters": "应区分长钱入市制度、稳市工具与实际资金操作。这是协调工作的官方通报，不是已承诺的具体买入规模。",
+      "category": "CHINA",
+      "tags": [
+        "资本市场",
+        "证监会",
+        "中长期资金",
+        "稳市"
+      ],
+      "source_name": "中国证监会",
+      "source_url": "https://www.csrc.gov.cn/csrc/c100028/c7680206/content.shtml",
+      "image_url": null,
+      "published_at": null,
+      "evidence": "strong",
+      "extra": {
+        "publication_date": "2026-12-25"
+      }
+    },
+    {
+      "title": "全国财政工作会议：2027年强调扩大支出与提高财政资金效率",
+      "summary": "财政部12月25日通报，全国财政工作会议部署2027年十方面任务：适当提高财政支出、强化内需及重点工程、推动科技与产业融合、加强地方化债与基层保障。强调财政金融协同及资金使用效益。",
+      "why_it_matters": "2027年的投资和消费需求观察应从政策方向进一步跟踪预算、地方债额度及实际下达资金，不能把会议措辞直接当作已完成投资。",
+      "category": "MACRO",
+      "tags": [
+        "财政政策",
+        "内需",
+        "地方债",
+        "2027"
+      ],
+      "source_name": "财政部",
+      "source_url": "https://www.mof.gov.cn/zhengwuxinxi/caizhengxinwen/202612/t20261225_4007323.htm",
+      "image_url": null,
+      "published_at": null,
+      "evidence": "strong",
+      "extra": {
+        "publication_date": "2026-12-25"
+      }
+    },
+    {
+      "title": "日本11月企业服务价格同比3.7%，国际运输拖低总增速",
+      "summary": "日本央行概况显示，11月服务生产者价格同比3.7%，10月为4.2%；剔除国际运输的指数同比3.2%，与上月持平。总指数环比下降0.1%，剔除国际运输后环比上涨0.2%。",
+      "why_it_matters": "总指数降温并不等于国内服务成本压力同步消退。日本利率正常化仍需结合工资、消费价格与经济数据观察。",
+      "category": "MACRO",
+      "tags": [
+        "日本",
+        "服务价格",
+        "SPPI",
+        "通胀"
+      ],
+      "source_name": "日本银行",
+      "source_url": "https://www.boj.or.jp/en/statistics/pi/cspi_release/sppi2611.pdf",
+      "image_url": null,
+      "published_at": "2026-12-24T08:50:00+09:00",
+      "evidence": "strong",
+      "extra": {
+        "publication_date": "2026-12-24",
+        "release_type": "初值",
+        "period": "2026-11"
+      }
+    },
+    {
+      "title": "东京区部12月核心CPI初值同比3.1%",
+      "summary": "日本总务省统计局12月25日公布，东京区部12月中旬CPI初值同比3.1%；剔除生鲜食品同比3.1%（11月2.8%），进一步剔除能源后同比2.6%（11月2.5%）。",
+      "why_it_matters": "东京是日本全国通胀的先行线索而非全国值；与企业服务价格数据的分化提示不同价格传导渠道，不能独立推断日本央行的下一步决定。",
+      "category": "MACRO",
+      "tags": [
+        "日本",
+        "东京",
+        "CPI",
+        "通胀"
+      ],
+      "source_name": "日本总务省统计局",
+      "source_url": "https://www.stat.go.jp/data/cpi/sokuhou/tsuki/index-t.html",
+      "image_url": null,
+      "published_at": null,
+      "evidence": "strong",
+      "extra": {
+        "publication_date": "2026-12-25",
+        "primary_pdf": "https://www.stat.go.jp/data/cpi/sokuhou/tsuki/pdf/kubu.pdf",
+        "release_type": "12月中旬速報",
+        "region": "东京区部"
+      }
+    }
+  ]
+}
