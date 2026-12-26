@@ -2,6 +2,7 @@ import { changedTopic, describeTopic, HttpError, requestClaim, resultPacket } fr
 import { acknowledgeProbe, dispatchEvents, eventStatement, handleMcp, sameSecret } from './events.mjs';
 import { RadarStore } from './store.mjs';
 import { publishReport } from './publication.mjs';
+import { verifiedSession, issueSession, clearSession } from './session.mjs';
 
 const headers = { 'Cache-Control': 'no-store', 'X-Content-Type-Options': 'nosniff', 'Referrer-Policy': 'no-referrer' };
 const uuid = '[a-f0-9-]{36}';
@@ -40,11 +41,18 @@ export async function readJson(request) {
 async function authorize(request, env, runner = false) {
   const authorization = request.headers.get('Authorization');
   if (await sameSecret(authorization, env.ADMIN_TOKEN && 'Bearer ' + env.ADMIN_TOKEN)) return;
+  if (await verifiedSession(request, env.ADMIN_TOKEN)) return;
   if (runner && await sameSecret(authorization, env.RUNNER_TOKEN && 'Bearer ' + env.RUNNER_TOKEN)) return;
   throw new HttpError(401, '请提供管理口令或任务凭据');
 }
 
 const tools = [
+  {
+    name: 'radar_overview',
+    description: '查看到期研究数量与待补充背景的话题数量，查看队列时不领取任务。',
+    inputSchema: { type: 'object', properties: {}, additionalProperties: false },
+    annotations: { readOnlyHint: true, openWorldHint: false },
+  },
   {
     name: 'radar_claim',
     description: '领取到期话题。对 research.requested，请用事件 ID 作为 request_key，附上事件的 topic_id，limit 为 1。',
@@ -89,6 +97,20 @@ async function route(request, env, context, options) {
     return new Response(asset.body, { status: asset.status, statusText: asset.statusText, headers: assetHeaders });
   }
   const store = new RadarStore(env.DB, options.clock);
+  if (path === '/api/session') {
+    const response = json({ ok: true });
+    if (method === 'DELETE') {
+      if (request.headers.get('Origin') !== url.origin) throw new HttpError(403, '请从研究室退出');
+      response.headers.set('Set-Cookie', clearSession(request));
+      return response;
+    }
+    if (method !== 'POST' || !(await sameSecret(request.headers.get('Authorization'), env.ADMIN_TOKEN && 'Bearer ' + env.ADMIN_TOKEN))) {
+      throw new HttpError(401, '口令不正确，请重新输入');
+    }
+    const body = await readJson(request);
+    response.headers.set('Set-Cookie', await issueSession(request, env.ADMIN_TOKEN, body?.remember === true));
+    return response;
+  }
   async function saveResults(input) {
     const report = await store.results(resultPacket(input));
     return {
@@ -102,6 +124,7 @@ async function route(request, env, context, options) {
     return handleMcp(request, env, {
       ...options, readJson, tools,
       callTool(name, args) {
+        if (name === 'radar_overview') return store.overview();
         if (name === 'radar_claim') return store.claim(requestClaim(args));
         if (name === 'radar_results') return saveResults(args);
         if (name === 'radar_probe_ack') return acknowledgeProbe(env.DB, args.event_id);
@@ -111,14 +134,30 @@ async function route(request, env, context, options) {
   }
   const isTask = path === '/api/tasks/claim' || path === '/api/tasks/results';
   await authorize(request, env, isTask);
-  if (path === '/api/topics' && method === 'GET') return json({ topics: await store.topics() });
+  if (path === '/api/topics' && method === 'GET') {
+    return json({ topics: await store.topics(), publishing: Boolean(env.PUBLIC_REPORTS_REPO && env.GITHUB_TOKEN) });
+  }
+  if (path === '/api/capture' && method === 'POST') {
+    const saved = await store.capture(describeTopic(await readJson(request)));
+    if (!saved.existing && saved.mode !== 'favorite') dispatch(env, context);
+    return json(saved, saved.existing ? 200 : 201);
+  }
+  if (path === '/api/status' && method === 'GET') {
+    const row = await env.DB.prepare("SELECT count(*) AS active FROM mcp_subscriptions WHERE name = 'research.requested' AND expires_at > ?")
+      .bind(new Date().toISOString()).first();
+    return json({ events: Boolean(env.MCP_CALLBACK_ORIGINS && env.RUNNER_TOKEN && row.active), publishing: Boolean(env.GITHUB_TOKEN && env.PUBLIC_REPORTS_REPO) });
+  }
   if (path === '/api/topics' && method === 'POST') {
     const saved = await store.add(describeTopic(await readJson(request)));
     dispatch(env, context);
     return json(saved, 201);
   }
   const topic = path.match(new RegExp('^/api/topics/(' + uuid + ')$'));
+  const prepare = path.match(new RegExp('^/api/topics/(' + uuid + ')/brief$'));
+  if (prepare && method === 'POST') return json(await store.prepare(prepare[1]));
   if (topic && method === 'GET') return json(await store.topic(topic[1]));
+  const read = path.match(new RegExp('^/api/topics/(' + uuid + ')/read$'));
+  if (read && method === 'POST') return json(await store.markRead(read[1], (await readJson(request)).through));
   if (topic && method === 'PATCH') {
     const saved = await store.change(topic[1], changedTopic(await readJson(request)));
     dispatch(env, context);

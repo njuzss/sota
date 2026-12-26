@@ -30,7 +30,7 @@ const selectDue = [
   '    SELECT data_json FROM findings WHERE topic_id = t.id ORDER BY recorded_at DESC LIMIT 5',
   '  )))',
   ') FROM topics t',
-  "WHERE t.status = ?2 AND t.mode != 'favorite' AND t.next_check_at <= ?3",
+  "WHERE t.status = ?2 AND t.mode != 'favorite' AND (t.next_check_at <= ?3 OR ?8 = 1)",
   '  AND (?4 = ?5 OR t.kind = ?4) AND (?7 = ?5 OR t.id = ?7)',
   '  AND EXISTS (SELECT 1 FROM batches WHERE id = ?1)',
   '  AND NOT EXISTS (SELECT 1 FROM batch_topics bt',
@@ -62,7 +62,7 @@ const updateState = [
   'UPDATE topics SET last_attempt_at = ?1, next_check_at = ?2, last_outcome = ?3, note = ?4,',
   '  last_success_at = CASE WHEN ?5 THEN ?1 ELSE last_success_at END,',
   "  status = CASE WHEN ?5 AND mode = 'research' THEN 'paused' ELSE status END,",
-  '  state_json = CASE WHEN ?5 THEN ?6 ELSE state_json END',
+  "  state_json = CASE WHEN ?5 AND json_extract(?6, '$.assessment') != '' THEN ?6 ELSE state_json END",
   'WHERE id = ?7 AND EXISTS (SELECT 1 FROM checks WHERE receipt = ?8 AND batch_id = ?9 AND topic_id = ?7)',
 ].join(' ');
 
@@ -95,9 +95,28 @@ export class RadarStore {
   async topics() {
     const { results } = await this.stmt(
       'SELECT id, title, intent, seed_url, seed_summary, kind, status, mode, priority, revision, ' +
-      'next_check_at, last_success_at, last_outcome, note FROM topics ORDER BY status, priority DESC, created_at DESC',
+      'next_check_at, last_success_at, last_attempt_at, created_at, updated_at, last_outcome, note, ' +
+      'json_extract(state_json, \'$.assessment\') AS assessment, ' +
+      '(SELECT count(*) FROM findings WHERE topic_id = topics.id) AS finding_count, ' +
+      '(SELECT max(recorded_at) FROM findings WHERE topic_id = topics.id) AS latest_finding, ' +
+      '(SELECT read_through FROM read_markers WHERE topic_id = topics.id) AS read_through, ' +
+      'EXISTS (SELECT 1 FROM batch_topics bt JOIN batches b ON b.id = bt.batch_id ' +
+      'LEFT JOIN checks c ON c.batch_id = b.id AND c.topic_id = bt.topic_id ' +
+      'WHERE bt.topic_id = topics.id AND bt.revision = topics.revision AND b.expires_at > ? AND c.topic_id IS NULL) AS claimed ' +
+      'FROM topics ORDER BY priority DESC, COALESCE(latest_finding,updated_at) DESC, id', iso(this.clock()),
     ).all();
     return results;
+  }
+
+  async overview() {
+    const now = iso(this.clock());
+    const work = (await this.topics()).filter(t => t.status === 'active' && t.mode !== 'favorite');
+    return {
+      active: work.length,
+      due: work.filter(t => t.next_check_at <= now && !t.claimed).length,
+      claimed: work.filter(t => t.claimed).length,
+      needs_context: work.filter(t => t.last_outcome === 'needs_context').length,
+    };
   }
 
   async topic(id) {
@@ -136,6 +155,40 @@ export class RadarStore {
     return { id, revision: 1 };
   }
 
+  async markRead(id, through) {
+    if (typeof through !== 'string') throw new HttpError(400, '需要指定进展时间');
+    const result = await this.stmt(
+      'INSERT INTO read_markers (topic_id, read_through) SELECT topic_id, recorded_at FROM findings ' +
+      'WHERE topic_id = ? AND recorded_at = ? LIMIT 1 ' +
+      'ON CONFLICT (topic_id) DO UPDATE SET read_through = max(read_through, excluded.read_through)', id, through,
+    ).run();
+    if (!result.meta.changes) throw new HttpError(404, '进展不存在');
+    return { id, through };
+  }
+
+  async capture(topic) {
+    // One transaction covers the lookup, insertion and event, even across tabs.
+    const now = iso(this.clock());
+    const id = crypto.randomUUID();
+    const match = "status != 'archived' AND ((?1 != '' AND seed_url = ?1) OR (?1 = '' AND seed_url = '' AND title = ?2))";
+    const [promotion, , , result] = await this.db.batch([
+      this.stmt(
+        "UPDATE topics SET mode=?3, status='active', intent=COALESCE(NULLIF(?4,''),intent), " +
+        'revision=revision+1, updated_at=?5, next_check_at=?5 ' +
+        "WHERE id=(SELECT id FROM topics WHERE " + match + " ORDER BY created_at DESC LIMIT 1) AND mode='favorite' AND ?3!='favorite'",
+        topic.seed_url, topic.title, topic.mode, topic.intent, now),
+      this.stmt('INSERT INTO topics (seed_url, title, id, intent, seed_summary, kind, mode, priority, status, created_at, updated_at, next_check_at) ' +
+        "SELECT ?1, ?2, ?3, ?4, ?5, ?6, ?7, ?8, 'active', ?9, ?9, ?9 WHERE NOT EXISTS (SELECT 1 FROM topics WHERE " + match + ')',
+        topic.seed_url, topic.title, id, topic.intent, topic.seed_summary, topic.kind, topic.mode, topic.priority, now),
+      this.stmt("INSERT OR IGNORE INTO radar_events (id, name, topic_id, created_at) SELECT 'capture-' || id || '-' || revision, 'research.requested', id, ?3 " +
+        "FROM topics WHERE " + match + " AND mode!='favorite' AND updated_at=?3 AND (id=?4 OR revision>1) ORDER BY created_at DESC LIMIT 1",
+        topic.seed_url, topic.title, now, id),
+      this.stmt('SELECT id, mode, revision FROM topics WHERE ' + match + ' ORDER BY created_at DESC LIMIT 1', topic.seed_url, topic.title),
+    ]);
+    const saved = result.results[0];
+    return { ...saved, existing: saved.id !== id && !promotion.meta.changes };
+  }
+
   async change(id, topic) {
     const timestamp = this.clock();
     const now = iso(timestamp);
@@ -157,13 +210,13 @@ export class RadarStore {
     return { id, revision: topic.revision + 1 };
   }
 
-  async claim(request) {
+  async claim(request, manual = false) {
     const now = this.clock();
     const timestamp = iso(now);
     const id = crypto.randomUUID();
     const [, , header, topics] = await this.db.batch([
       this.stmt(newBatch, id, request.request_key, timestamp, iso(now + 2 * hour)),
-      this.stmt(selectDue, id, 'active', timestamp, request.kind, '', request.limit, request.topic_id ?? ''),
+      this.stmt(selectDue, id, 'active', timestamp, request.kind, '', request.limit, request.topic_id ?? '', Number(manual)),
       this.stmt('SELECT id, claimed_at, expires_at FROM batches WHERE request_key = ?', request.request_key),
       this.stmt(
         'SELECT bt.input_json FROM batch_topics bt JOIN batches b ON b.id = bt.batch_id ' +
@@ -171,6 +224,21 @@ export class RadarStore {
       ),
     ]);
     return parseBatch(header.results[0], topics.results);
+  }
+
+  async prepare(id) {
+    const now = iso(this.clock());
+    const open = await this.stmt(
+      'SELECT b.id, b.claimed_at, b.expires_at, bt.input_json FROM batches b ' +
+      'JOIN batch_topics bt ON bt.batch_id = b.id JOIN topics t ON t.id = bt.topic_id ' +
+      'LEFT JOIN checks c ON c.topic_id = t.id AND c.batch_id = b.id ' +
+      "WHERE t.id = ? AND t.revision = bt.revision AND b.request_key LIKE 'desk-%' AND b.request_key NOT LIKE 'desk-batch-%' " +
+      "AND t.status = 'active' AND b.expires_at > ? AND c.topic_id IS NULL ORDER BY b.claimed_at DESC LIMIT 1", id, now,
+    ).first();
+    if (open) return parseBatch(open, [open]);
+    const batch = await this.claim({ request_key: 'desk-' + crypto.randomUUID(), topic_id: id, limit: 1, kind: '' }, true);
+    if (!batch.topics.length) throw new HttpError(409, '这个话题已有任务在查证，或已暂停。请刷新查看状态。');
+    return batch;
   }
 
   async results(packet) {

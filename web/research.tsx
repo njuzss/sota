@@ -1,4 +1,6 @@
-import { useEffect, useState } from "react";
+import { useEffect, useRef, useState } from "react";
+import { api } from "./publication-client";
+import type { PublishedDay } from "../src/contracts";
 import { Link, useSearchParams } from "react-router-dom";
 import type {
   ResearchEntry,
@@ -24,38 +26,250 @@ function radarOrigin() {
   return null;
 }
 
-export function ResearchActions({
-  title,
-  url,
-  summary,
-}: {
-  title: string;
-  url: string | null;
-  summary: string;
-}) {
-  const origin = radarOrigin();
-  if (!origin) return null;
-  const seed = new URLSearchParams({
-    title,
-    url: url ?? "",
-    summary: summary.slice(0, 1000),
-  });
-  const actions = { favorite: "收藏", research: "研究一次", track: "追踪后续" };
+type Mode = "favorite" | "track" | "research";
+type Seed = { title: string; url: string | null; summary: string };
+type Receipt = { mode: Mode; existing: boolean; id: string };
+const actionNames = {
+  favorite: "收藏",
+  track: "追踪后续",
+  research: "研究一次",
+};
+const savedNames = {
+  favorite: "已收藏",
+  track: "已追踪",
+  research: "已提交研究",
+};
+
+function ActionIcon({ mode }: { mode: Mode }) {
+  const paths = {
+    favorite: "M6 4q0-1 1-1h10q1 0 1 1v17l-6-4-6 4z",
+    track: "M19 6a9 9 0 1 1-5-3M16 9a5 5 0 1 1-5-2M12 12l9-9",
+    research: "M9 3h6M10 3v6l-6 10q-1 2 2 2h12q3 0 2-2L14 9V3M7 14h10",
+  };
   return (
-    <span className="research-actions">
-      {Object.entries(actions).map(([action, label]) => (
-        <a
-          key={action}
-          href={origin + "/?action=" + action + "#" + seed.toString()}
-          rel="noreferrer"
-        >
-          {label}
-        </a>
-      ))}
-    </span>
+    <svg
+      width="16"
+      height="16"
+      viewBox="0 0 24 24"
+      stroke="currentColor"
+      strokeWidth="1.7"
+      strokeLinecap="round"
+      strokeLinejoin="round"
+      fill="none"
+      aria-hidden="true"
+    >
+      <path d={paths[mode]} />
+    </svg>
   );
 }
 
+export function ResearchActions({ title, url, summary }: Seed) {
+  const origin = radarOrigin();
+  const [receipt, setReceipt] = useState<Receipt>();
+  const [waiting, setWaiting] = useState(false);
+  const [mode, setMode] = useState<Mode>("track");
+  const sheet = useRef<HTMLDialogElement>(null);
+  const stop = useRef<() => void>(() => {});
+  useEffect(() => () => stop.current(), []);
+  if (!origin) return null;
+  function send(action: Mode, intent = "") {
+    if (!origin || waiting) return;
+    const nonce = crypto.randomUUID();
+    const seed = new URLSearchParams({
+      title,
+      url: url ?? "",
+      summary: summary.slice(0, 1000),
+      intent,
+      nonce,
+    });
+    const href = origin + "/?action=" + action + "#" + seed;
+    sheet.current?.close();
+    const child = window.open(href, "_blank", "popup,width=980,height=720");
+    if (!child) {
+      location.assign(href);
+      return;
+    }
+    setWaiting(true);
+    let timer: number;
+    const receive = (event: MessageEvent) => {
+      if (
+        event.origin !== origin ||
+        event.source !== child ||
+        event.data?.nonce !== nonce
+      )
+        return;
+      if (event.data.type === "sota:ready")
+        child.postMessage({ type: "sota:confirm", nonce }, origin);
+      if (
+        event.data.type === "sota:saved" &&
+        idPattern.test(event.data.id) &&
+        Object.hasOwn(actionNames, event.data.mode)
+      ) {
+        setReceipt(event.data);
+        stop.current();
+      }
+    };
+    window.addEventListener("message", receive);
+    timer = window.setInterval(() => {
+      if (child.closed) stop.current();
+    }, 700);
+    stop.current = () => {
+      clearInterval(timer);
+      window.removeEventListener("message", receive);
+      setWaiting(false);
+    };
+  }
+  function launch(action: Mode) {
+    if (action === "favorite") {
+      send(action);
+      return;
+    }
+    setMode(action);
+    sheet.current?.showModal();
+  }
+  return (
+    <div className="story-actions">
+      {(["favorite", "research", "track"] as Mode[]).map((action) =>
+        receipt?.mode === action ? (
+          <a
+            key={action}
+            href={origin + "/?topic=" + receipt.id}
+            className="captured"
+          >
+            <ActionIcon mode={action} />
+            {savedNames[action]}
+          </a>
+        ) : (
+          <button
+            type="button"
+            key={action}
+            onClick={() => launch(action)}
+            disabled={waiting}
+          >
+            <ActionIcon mode={action} />
+            {actionNames[action]}
+          </button>
+        ),
+      )}
+      {waiting && <span role="status">正在连接研究室…</span>}
+      {receipt && (
+        <div className="receipt" role="status">
+          {receipt.existing
+            ? "这条线索已保存，可打开修改关注方式。"
+            : "已保存到我的研究室。"}{" "}
+          <a href={origin + "/?topic=" + receipt.id}>查看话题</a>
+        </div>
+      )}
+      <dialog
+        ref={sheet}
+        className="story-dialog"
+        aria-label={actionNames[mode]}
+      >
+        <form
+          onSubmit={(e) => {
+            e.preventDefault();
+            send(
+              mode,
+              String(new FormData(e.currentTarget).get("question") || ""),
+            );
+          }}
+        >
+          <h2>{actionNames[mode]}</h2>
+          <p>{title}</p>
+          <label>
+            你想知道什么？
+            <textarea
+              name="question"
+              maxLength={2000}
+              rows={3}
+              placeholder={
+                mode === "track"
+                  ? "例如，有没有正式结论或新的独立证据？"
+                  : "例如，有哪些实际用法，需要什么授权？"
+              }
+            />
+          </label>
+          <small>
+            {mode === "track"
+              ? "保存到研究室，方便持续比较后续证据。"
+              : "保存到待研究清单，完成一轮查证后自动暂停。"}
+          </small>
+          <footer>
+            <button
+              type="button"
+              className="secondary"
+              onClick={() => sheet.current?.close()}
+            >
+              取消
+            </button>
+            <button type="submit">
+              {mode === "track" ? "加入追踪" : "保存研究问题"}
+            </button>
+          </footer>
+        </form>
+      </dialog>
+    </div>
+  );
+}
+
+function Discover() {
+  const [day, setDay] = useState<PublishedDay>();
+  const [error, setError] = useState(false);
+  useEffect(() => {
+    const controller = new AbortController();
+    api<PublishedDay>("/api/day/latest", { signal: controller.signal })
+      .then(setDay)
+      .catch(() => {
+        if (!controller.signal.aborted) setError(true);
+      });
+    return () => controller.abort();
+  }, []);
+  if (error)
+    return (
+      <p>
+        当前没有可读的日报，<Link to="/archive">前往合订本</Link>。
+      </p>
+    );
+  if (!day) return <p role="status">正在读取本期线索…</p>;
+  const items = [
+    ...(day.reports.frontier?.items ?? []).slice(0, 2),
+    ...(day.reports.trending?.items ?? []).slice(0, 2),
+  ];
+  if (!items.length)
+    return (
+      <p>
+        <Link to="/archive">从合订本选择关注的话题</Link>
+      </p>
+    );
+  return (
+    <section className="research-leads">
+      <div className="leads-head">
+        <h2>本期线索</h2>
+        <Link to={"/day/" + day.date}>读整期 · {day.date}</Link>
+      </div>
+      <div className="lead-grid">
+        {items.map((item) => (
+          <article key={item.id}>
+            <span>{item.category}</span>
+            <h3>
+              <Link to={"/day/" + day.date + "#item-" + item.id}>
+                {item.title}
+              </Link>
+            </h3>
+            <p>{item.summary}</p>
+            {!day.demo && (
+              <ResearchActions
+                title={item.title}
+                url={item.source_url}
+                summary={item.summary}
+              />
+            )}
+          </article>
+        ))}
+      </div>
+    </section>
+  );
+}
 export function ResearchPage() {
   const [params] = useSearchParams();
   const id = params.get("id");
@@ -98,47 +312,60 @@ export function ResearchPage() {
   const data = active?.data;
   return (
     <section className="research-page">
-      <header>
-        <h1>{data && "body" in data ? data.title : "话题研究"}</h1>
-        {id && <Link to="/research">查看全部报告</Link>}
-        {origin && (
-          <a href={origin} rel="noreferrer">
-            管理我的关注 ↗
-          </a>
-        )}
-      </header>
+      {id ? (
+        <Link className="research-back" to="/research">
+          全部研究报告
+        </Link>
+      ) : (
+        <header className="research-intro">
+          <div>
+            <h1>话题研究</h1>
+            <p>从本期线索开始，或回到研究室查看你关注的后续。</p>
+          </div>
+          {origin && (
+            <a className="research-home" rel="noreferrer" href={origin}>
+              我的研究室
+            </a>
+          )}
+        </header>
+      )}
       {!active && <p role="status">正在读取研究报告…</p>}
       {active?.error && <p role="alert">{active.error}</p>}
-      {data &&
-        "reports" in data &&
-        (data.reports.length ? (
-          <ul className="research-list">
-            {data.reports.map((report) => (
-              <li key={report.job_id}>
-                <time dateTime={report.published_at}>
-                  {time.format(new Date(report.published_at))}
-                </time>
-                <h2>
-                  <Link to={"/research/?id=" + report.job_id}>
-                    {report.title}
-                  </Link>
-                </h2>
-                <p>{report.summary}</p>
-              </li>
-            ))}
-          </ul>
-        ) : (
-          <p>暂无已发布的研究报告。</p>
-        ))}
+      {data && "reports" in data && (
+        <>
+          {data.reports.length > 0 && (
+            <>
+              <h2>公开报告</h2>
+              <ul className="research-list">
+                {data.reports.map((report) => (
+                  <li key={report.job_id}>
+                    <time dateTime={report.published_at}>
+                      {time.format(new Date(report.published_at))}
+                    </time>
+                    <h3>
+                      <Link to={"/research/?id=" + report.job_id}>
+                        {report.title}
+                      </Link>
+                    </h3>
+                    <p>{report.summary}</p>
+                  </li>
+                ))}
+              </ul>
+            </>
+          )}
+          <Discover />
+        </>
+      )}
       {data && "body" in data && (
         <article className="research-report">
           <time dateTime={data.published_at}>
             {time.format(new Date(data.published_at))}
           </time>
-          <p>{data.summary}</p>
+          <h1>{data.title}</h1>
+          <p className="lead-summary">{data.summary}</p>
           <div className="research-body">{data.body}</div>
           <h2>证据来源</h2>
-          <ul>
+          <ol>
             {data.sources.map((source, index) => (
               <li key={source.url + index}>
                 <a href={source.url} target="_blank" rel="noopener noreferrer">
@@ -146,7 +373,12 @@ export function ResearchPage() {
                 </a>
               </li>
             ))}
-          </ul>
+          </ol>
+          <ResearchActions
+            title={data.title}
+            url={location.href}
+            summary={data.summary}
+          />
         </article>
       )}
     </section>

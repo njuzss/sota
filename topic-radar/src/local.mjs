@@ -6,12 +6,14 @@ import { handleRequest } from './server.mjs';
 
 const port = Number(process.env.TOPIC_RADAR_PORT ?? 8789);
 const data = new URL('../data/', import.meta.url);
-mkdirSync(data, { recursive: true, mode: 0o700 });
+if (!process.env.TOPIC_RADAR_DB) mkdirSync(data, { recursive: true, mode: 0o700 });
 const types = new Map([['/', ['index.html', 'text/html']], ['/ui.js', ['ui.js', 'text/javascript']], ['/style.css', ['style.css', 'text/css']]]);
+types.set('/illustration.js', ['illustration.js', 'text/javascript']);
+types.set('/research.js', ['research.js', 'text/javascript']);
 const env = {
   ...process.env,
   ADMIN_TOKEN: process.env.ADMIN_TOKEN || 'local-radar',
-  DB: openDatabase(new URL('radar.sqlite', data)),
+  DB: openDatabase(process.env.TOPIC_RADAR_DB || new URL('radar.sqlite', data)),
   ASSETS: {
     async fetch(request) {
       const asset = types.get(new URL(request.url).pathname);
@@ -32,7 +34,7 @@ const server = createServer(async (req, res) => {
       return;
     }
     const payload = ['GET', 'HEAD'].includes(req.method) ? {} : { body: Readable.toWeb(req), duplex: 'half' };
-    const request = new Request(path, { method: req.method, headers: req.headers, ...payload });
+    const request = new Request(new URL(path.pathname + path.search, 'http://' + req.headers.host), { method: req.method, headers: req.headers, ...payload });
     const response = await handleRequest(request, env, { waitUntil(pending) { void pending; } });
     res.writeHead(response.status, Object.fromEntries(response.headers));
     if (response.body) Readable.fromWeb(response.body).pipe(res);

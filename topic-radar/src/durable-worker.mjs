@@ -1,9 +1,10 @@
 import { DurableObject } from 'cloudflare:workers';
 import firstMigration from '../migrations/0001.sql';
 import eventMigration from '../migrations/0002-events.sql';
+import readingMigration from '../migrations/0003-reading.sql';
 import worker from './server.mjs';
 
-const migrations = [firstMigration, eventMigration];
+const migrations = [firstMigration, eventMigration, readingMigration];
 
 class Statement {
   constructor(database, query, bindings = []) {

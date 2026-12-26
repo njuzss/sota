@@ -410,13 +410,13 @@ function Item({
           <span>{item.source_name || "来源未提供"}</span>
         )}
         {trending && <ProjectAction item={item} />}
-        <ResearchActions title={item.title} url={item.source_url} summary={item.summary} />
         {item.published_at && (
           <time dateTime={item.published_at}>
             {timeLabel(item.published_at)}
           </time>
         )}
       </div>
+      <ResearchActions title={item.title} url={item.source_url} summary={item.summary} />
       <div className="tags">
         {item.tags.map((tag) => (
           <Link key={tag} to={`/search?q=${encodeURIComponent(tag)}`}>
