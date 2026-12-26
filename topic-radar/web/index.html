@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="referrer" content="no-referrer">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'">
+  <title>SOTA 话题研究</title>
+  <link rel="stylesheet" href="./style.css">
+  <script type="module" src="./ui.js"></script>
+</head>
+<body>
+  <header>
+    <div><span>SOTA</span><h1>话题研究</h1></div>
+    <form id="login"><label>管理口令 <input id="token" type="password" required autocomplete="current-password"></label><button>连接</button></form>
+  </header>
+  <main>
+    <p id="notice" role="status" aria-live="polite"></p>
+    <section class="layout">
+      <aside><h2>关注清单</h2><div id="topics"></div><button id="new" type="button" class="secondary">新增话题</button></aside>
+      <article>
+        <h2 id="topic-heading">新增话题</h2>
+        <form id="editor">
+          <label>标题<input name="title" maxlength="200" required></label>
+          <label>想知道什么<textarea name="intent" maxlength="2000" rows="3"></textarea></label>
+          <label>原始线索<input name="seed_url" type="url" maxlength="2048"></label>
+          <label>线索摘要<textarea name="seed_summary" maxlength="4000" rows="2"></textarea></label>
+          <div class="choices">
+            <label>操作<select name="mode"><option value="track">持续追踪</option><option value="research">研究一次</option><option value="favorite">收藏</option></select></label>
+            <label>类型<select name="kind"><option value="other">其他</option><option value="event">事件</option><option value="research">研究方向</option><option value="project">项目</option></select></label>
+            <label>状态<select name="status"><option value="active">启用</option><option value="paused">暂停</option><option value="archived">归档</option></select></label>
+            <label>优先级<select name="priority"><option value="0">普通</option><option value="1">高</option><option value="2">置顶</option></select></label>
+          </div>
+          <button>保存</button>
+        </form>
+        <div id="detail" hidden><h2>已确认的状态</h2><div id="state"></div><h2>进展</h2><div id="timeline"></div></div>
+      </article>
+    </section>
+    <section class="tools">
+      <h2>任务与发布</h2>
+      <div class="actions">
+        <button id="claim" class="secondary">下载到期批次</button>
+        <button id="template" class="secondary">生成公开报告草稿</button>
+        <button id="probe" class="secondary">发送 Dot 测试事件</button>
+        <button id="probe-status" class="secondary" hidden>刷新回执</button>
+      </div>
+      <p id="probe-info" role="status"></p>
+      <form id="import"><label>研究结果或公开报告 JSON<textarea id="packet" rows="7" required spellcheck="false"></textarea></label>
+        <button name="action" value="import">导入私有结果</button>
+        <button name="action" value="published" class="secondary">发布至公开 SOTA</button>
+      </form>
+    </section>
+  </main>
+</body>
+</html>

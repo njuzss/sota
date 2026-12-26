@@ -77,6 +77,10 @@ npm run migrate -- --source /Users/zss/ai/docs/personal-hot --out data/reports -
 
 AIHOT 仅为旧版展示思路参考；未引入采集/模型流水线、PostgreSQL、队列或后台服务。旧 njuzss/ai、原始 Drive/本地源稿及既有任务保持不变，可回退。docs/V1_REQUIREMENTS.md 仅为历史参考，当前正式链路以本仓库 REQUIREMENTS.md 为准。
 
+## 话题研究
+
+[话题研究后端](topic-radar/README.md) 管理收藏、单次研究和持续追踪。后端独立部署为 Cloudflare Worker，SOTA 的 `/research/` 页面读取发布到 `data/research/` 的公开报告。
+
 ## 热门项目黑名单
 
 在热门项目卡片点击「不再推荐」，第一次操作时输入管理员口令。云端确认后，同一项目的卡片提供「撤销不再推荐」。「热门项目 → 项目黑名单」可查看列表、同步 GitHub 最新状态或恢复推荐。偏好影响后续选题，已出版的日报仍可按原文阅读。

@@ -1,0 +1,21 @@
+name = "sota-topic-radar"
+main = "src/server.mjs"
+compatibility_date = "2026-12-03"
+workers_dev = true
+preview_urls = false
+
+[assets]
+directory = "./web"
+binding = "ASSETS"
+run_worker_first = true
+
+[triggers]
+crons = ["*/5 * * * *"]
+
+[[d1_databases]]
+binding = "DB"
+database_name = "sota-topic-radar"
+database_id = "00000000-0000-0000-0000-000000000000"
+
+[dev]
+ip = "127.0.0.1"

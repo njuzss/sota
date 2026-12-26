@@ -1,0 +1,10 @@
+{
+  "name": "topic-radar",
+  "private": true,
+  "type": "module",
+  "engines": { "node": ">=24" },
+  "scripts": {
+    "start": "node src/local.mjs",
+    "test": "node --test"
+  }
+}
