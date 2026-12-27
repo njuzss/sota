@@ -1,0 +1,259 @@
+{
+  "schema_version": 1,
+  "channel": "frontier",
+  "date": "2026-12-27",
+  "generated_at": "2026-12-27T00:02:36.247Z",
+  "title": "每日前沿简报",
+  "summary": "周末政策资讯以工信和全国数据工作会议的2027年部署最值得关注；外汇管理与中美经贸安排也有明确实施节点。AI研究侧关注通信开销与循环架构的有限实验。医疗方面，风湿科书面病例随机试验提醒需要区分诊断速度和准确率；其他结果集中于报告结构化和药品监管。",
+  "items": [
+    {
+      "title": "2027年工信工作部署：工业可信数据空间和智能体互联网成为方向",
+      "summary": "12月25日至26日全国工信工作会议提出十项重点任务，其中包括推进人工智能与制造结合、建设高质量数据集、培育智能体互联网。会议同时提出零碳算力设施，以及针对光伏、锂电池的产能调控。",
+      "why_it_matters": "国内工业AI的下一阶段不仅是部署模型，更涉及数据、软件和业务间的互操作。会议是工作部署，具体资金和实施日期仍需看后续文件。",
+      "category": "CHINA",
+      "tags": [
+        "工信部",
+        "工业AI",
+        "产业政策"
+      ],
+      "source_name": "工业和信息化部",
+      "source_url": "https://www.miit.gov.cn/xwfb/bldhd/art/2026/art_1743ee71b5ad410f94f4322bb7f7f4eb.html",
+      "image_url": null,
+      "published_at": null,
+      "evidence": "strong",
+      "extra": {
+        "source_date": "2026-12-26"
+      }
+    },
+    {
+      "title": "全国数据工作会议明确2027年九方面任务",
+      "summary": "国家数据局公布2027年重点方向，包括推进公共数据资源授权运营、建设一体化数据市场、制定数据基础设施建设行动计划，并继续推进行业高质量数据集。会议12月25日召开，26日官网发布。",
+      "why_it_matters": "关注后续制度如何明确数据使用权、授权责任与质量评价；不把年度部署直接理解成已经开放的数据资源。",
+      "category": "CHINA",
+      "tags": [
+        "数据要素",
+        "公共数据",
+        "数据基础设施"
+      ],
+      "source_name": "国家发展改革委",
+      "source_url": "https://www.ndrc.gov.cn/fzggw/wld/zsj/zyhd/202612/t20261226_1410825.html",
+      "image_url": null,
+      "published_at": null,
+      "evidence": "strong",
+      "extra": {
+        "source_date": "2026-12-26"
+      }
+    },
+    {
+      "title": "外汇局发布经常项目外汇管理便利化新规",
+      "summary": "通知提出在全国推广跨境贸易高水平开放外汇收支便利化业务，并调整企业贸易信贷报告管理。还涉及跨境再保险等净额结算范围；通知一般自2027年2月1日起实施，其中第二条实施时间另行公告。",
+      "why_it_matters": "对跨境结算机构而言，新的业务范围、报告义务和差异化实施日期需要逐项核对。",
+      "category": "MACRO",
+      "tags": [
+        "外汇",
+        "跨境结算",
+        "金融监管"
+      ],
+      "source_name": "国家外汇管理局",
+      "source_url": "https://www.safe.gov.cn/safe/2026/1223/28292.html",
+      "image_url": null,
+      "published_at": null,
+      "evidence": "strong",
+      "extra": {
+        "source_date": "2026-12-23"
+      }
+    },
+    {
+      "title": "中美同意延长吉隆坡经贸磋商相关安排六个月",
+      "summary": "商务部12月24日公布，双方同意将原定2027年1月10日到期的相关安排延长至7月10日。延长对象为2025年吉隆坡磋商所确认的相关安排。",
+      "why_it_matters": "对贸易政策预期是一项明确的日期更新，但不代表所有关税或出口限制均被取消。",
+      "category": "MACRO",
+      "tags": [
+        "贸易政策",
+        "中美经贸",
+        "商务部"
+      ],
+      "source_name": "商务部",
+      "source_url": "https://www.mofcom.gov.cn/syxwfb/art/2026/art_8d531b1eee53428a96bc0f47f3cb428d.html",
+      "image_url": null,
+      "published_at": null,
+      "evidence": "strong",
+      "extra": {
+        "source_date": "2026-12-24"
+      }
+    },
+    {
+      "title": "ELPAC：减少多智能体间冗长消息的研究",
+      "summary": "论文研究通信文本长度、接收端处理负担及解码效率三个维度，尝试在不修改模型权重的情况下学习可读通信格式。作者在五类任务和多种模型配置中报告较低的输出成本，未经过独立复现。",
+      "why_it_matters": "在多智能体系统里，不仅要统计模型自己的生成长度，还要计入后续代理阅读和执行消息的成本。",
+      "category": "AI",
+      "tags": [
+        "多智能体",
+        "通信效率",
+        "推理成本"
+      ],
+      "source_name": "arXiv",
+      "source_url": "https://arxiv.org/abs/2612.39676",
+      "image_url": null,
+      "published_at": "2026-12-23T18:26:43Z",
+      "evidence": "moderate",
+      "extra": {
+        "source_date": "2026-12-23"
+      }
+    },
+    {
+      "title": "Polyphase 循环语言模型试验不同内部状态的联合预测",
+      "summary": "作者将同一个循环模型内部状态附近的多种估计用于预测，在1.4亿至13亿参数的实验中，相比同等参数与训练数据的Parcae基线获得较低验证损失。该工作仍为预印本，未验证到大规模商用模型。",
+      "why_it_matters": "有助于研究循环深度是否真正改善学习效率，不能用小模型的结果直接推断前沿模型训练收益。",
+      "category": "AI",
+      "tags": [
+        "循环网络",
+        "模型架构",
+        "预印本"
+      ],
+      "source_name": "arXiv",
+      "source_url": "https://arxiv.org/abs/2612.39608",
+      "image_url": null,
+      "published_at": "2026-12-23T17:50:21Z",
+      "evidence": "moderate",
+      "extra": {
+        "source_date": "2026-12-23"
+      }
+    },
+    {
+      "title": "研究探索将确定性算法写入循环 Transformer 权重",
+      "summary": "研究者对比由模型写入循环网络的确定性算法与常规梯度训练所获得的结果。论文报告在特定迷宫基准上表现显著不同，仍是限定任务的实验，不代表通用推理已被解决。",
+      "why_it_matters": "对理解梯度训练能否找到已知解、以及架构表达能力与实际学得能力之间的差异很有启发。",
+      "category": "AI",
+      "tags": [
+        "Transformer",
+        "算法推理",
+        "模型可解释性"
+      ],
+      "source_name": "arXiv",
+      "source_url": "https://arxiv.org/abs/2612.41432",
+      "image_url": null,
+      "published_at": "2026-12-24T18:56:31Z",
+      "evidence": "moderate",
+      "extra": {
+        "source_date": "2026-12-24"
+      }
+    },
+    {
+      "title": "风湿科随机诊断研究：AI缩短答题时间但未提高准确率",
+      "summary": "82名医生参与多中心、开放标签书面病例试验，使用AI辅助组与常规资源组首选诊断准确率提升幅度没有显著差异；有AI的病例处理平均用时较短。该实验并非真实患者随机试验。",
+      "why_it_matters": "在评估临床辅助系统时应分别衡量速度、准确率和医生对错误答案的警觉程度。",
+      "category": "MEDICINE",
+      "tags": [
+        "风湿病学",
+        "临床决策",
+        "随机试验"
+      ],
+      "source_name": "RMD Open",
+      "source_url": "https://doi.org/10.1136/rmdopen-2026-007591",
+      "image_url": null,
+      "published_at": null,
+      "evidence": "moderate",
+      "extra": {
+        "source_date": "2026-12-24",
+        "preprint_url": "https://www.medrxiv.org/content/10.64898/2026.08.29.26361715v1"
+      }
+    },
+    {
+      "title": "四中心CT文字报告研究：结构化工作流提高肝脏影像分级一致性",
+      "summary": "研究使用四中心1236份增强CT报告，以人工标注为参考。在内部测试中，GPT-5的LI-RADS分类准确率由79.3%增至90.5%；DeepSeek-V3.2由51.3%增至71.5%。",
+      "why_it_matters": "该成果是对既有报告文字进行分级，不是根据原始影像诊断；结果不应替代专业阅片。",
+      "category": "MEDICINE",
+      "tags": [
+        "影像报告",
+        "LI-RADS",
+        "多中心研究"
+      ],
+      "source_name": "npj Digital Medicine",
+      "source_url": "https://www.nature.com/articles/s41746-026-03607-0",
+      "image_url": null,
+      "published_at": null,
+      "evidence": "moderate",
+      "extra": {
+        "source_date": "2026-12-23"
+      }
+    },
+    {
+      "title": "FDA批准首个艾司氯胺酮鼻喷仿制版本",
+      "summary": "FDA于12月21日批准首个Spravato仿制版本。原有适应证及医疗场所监督、风险管理和分发要求仍适用。",
+      "why_it_matters": "仿制产品获批并不意味着患者可以脱离医疗监督使用，也不等于有新的临床疗效结论。",
+      "category": "MEDICINE",
+      "tags": [
+        "FDA",
+        "抑郁症",
+        "药品监管"
+      ],
+      "source_name": "FDA",
+      "source_url": "https://www.fda.gov/drugs/drug-alerts-and-statements/fda-approves-generic-nasal-spray-treatment-resistant-depression-be-administered-only-healthcare",
+      "image_url": null,
+      "published_at": null,
+      "evidence": "strong",
+      "extra": {
+        "source_date": "2026-12-21"
+      }
+    },
+    {
+      "title": "国内团队报告兼顾打印稳定和细胞微环境的新生物墨水",
+      "summary": "深圳先进院团队开发新材料并报告在挤出打印后五分钟形状保持率为89%，对照为51.6%。材料还在七日细胞培养中进行初步评价。",
+      "why_it_matters": "是一项生物材料实验，涉及打印精度与培养环境的取舍；距离器官功能验证和临床应用仍有长路。",
+      "category": "TECH",
+      "tags": [
+        "生物材料",
+        "体外实验",
+        "3D打印"
+      ],
+      "source_name": "中国科学院",
+      "source_url": "https://english.cas.cn/newsroom/research-news/202612/t20261225_1252876.shtml",
+      "image_url": null,
+      "published_at": null,
+      "evidence": "moderate",
+      "extra": {
+        "source_date": "2026-12-25"
+      }
+    },
+    {
+      "title": "马里兰大学团队探索氟化碳电池化学反应的可逆性",
+      "summary": "团队与SLAC合作在实验室研究通常难以充电的氟化碳电极，报告了新的可逆反应路径。成果发表于Nature Materials。",
+      "why_it_matters": "一次电池体系转向可充电有基础研究意义，但不能据此判断商业电芯的能量密度、循环寿命和制造成本。",
+      "category": "TECH",
+      "tags": [
+        "电池",
+        "材料科学",
+        "能源"
+      ],
+      "source_name": "University of Maryland",
+      "source_url": "https://mechatronics.umd.edu/news/story/maryland-engineers-make-a-singleuse-battery-chemistry-rechargeable",
+      "image_url": null,
+      "published_at": null,
+      "evidence": "moderate",
+      "extra": {
+        "source_date": "2026-12-21"
+      }
+    },
+    {
+      "title": "OR-Tools再受GitHub关注：组合优化仍是智能体之外的重要工具",
+      "summary": "12月26日的GitHub Trending第三方快照收录Google的OR-Tools。官方项目提供约束规划及线性、组合优化等能力，适用于资源分配、排班和路径等问题。",
+      "why_it_matters": "对有严格约束的企业任务，可以让优化器计算可行方案，再由智能体负责需求提取与说明。趋势记录不代表新版本发布。",
+      "category": "OPEN_SOURCE",
+      "tags": [
+        "约束规划",
+        "排班",
+        "开源"
+      ],
+      "source_name": "Google OR-Tools",
+      "source_url": "https://github.com/google/or-tools",
+      "image_url": null,
+      "published_at": null,
+      "evidence": "moderate",
+      "extra": {
+        "source_date": "2026-12-26",
+        "trend_signal_url": "https://trend.ondo.sh/github/2026-12-26/en.html"
+      }
+    }
+  ]
+}
