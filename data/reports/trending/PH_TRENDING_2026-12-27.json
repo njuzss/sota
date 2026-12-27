@@ -1,0 +1,397 @@
+{
+  "schema_version": 1,
+  "channel": "trending",
+  "date": "2026-12-27",
+  "generated_at": "2026-12-27T00:02:09.697Z",
+  "title": "Daily Trending Projects",
+  "summary": "今天突出的是面向 agent 的底层创作、浏览器和多端工作界面：Bloodshot、Blood Browser、Alma 分别把影片制作、网页运行和会话管理变成可编程工作流。GitHub 日榜同时出现评估平台、设计系统与文档解析工具；Show HN 的家庭触屏和像素游戏提供实用的非纯 AI 热点。所有榜单增量按原榜单窗口标记；仅有四舍五入星数时精确字段留空，HN 分数不代表 GitHub 星数。",
+  "top_picks": [
+    "anomalyco/bloodshot",
+    "yetone/alma",
+    "context-dot-dev/blood-browser"
+  ],
+  "items": [
+    {
+      "title": "anomalyco/bloodshot",
+      "summary": "用 Blood 代码编排镜头、3D 造型、物理材质、特效、合成和时间线的影片制作工具。官方提供 Apple Silicon 与 Linux x64 CLI。",
+      "why_it_matters": "让 coding agent 直接操作可重复渲染的影片工程，可尝试产品演示动画、三维场景预演和短片；README 明确仍是 0.1.0，接口未稳定。不等同于真人视频生成模型。",
+      "category": "Creative tools",
+      "tags": [
+        "代码生成视频",
+        "3D",
+        "Metal",
+        "CLI",
+        "Mac"
+      ],
+      "source_name": "GitHub",
+      "source_url": "https://github.com/anomalyco/bloodshot",
+      "image_url": null,
+      "published_at": null,
+      "evidence": "moderate",
+      "extra": {
+        "repo": "anomalyco/bloodshot",
+        "github_stars": null,
+        "stars_growth": null,
+        "trend_signal": "GitNova 将其列为显著 Breakout；原仓显示约 2.9k stars（四舍五入），尚无精确整数。",
+        "language": "Blood",
+        "recommendation_type": "new_discovery",
+        "last_recommended_at": null,
+        "repeat_reason": null,
+        "trend_url": "https://gitnova.dev/en/"
+      }
+    },
+    {
+      "title": "yetone/alma",
+      "summary": "跨桌面及手机的智能体界面，通过 herdr 将 Claude Code、Codex、pi 等会话转为可交互聊天；还内置独立 agent、MCP、浏览器与本地记忆。",
+      "why_it_matters": "尤其适合多任务并发、跨设备查看会话和响应审批的研究；安卓客户端与 iOS 测试版提供实际落地路径。安装前应验证远程连接和权限边界。",
+      "category": "AI Agent",
+      "tags": [
+        "Codex",
+        "macOS",
+        "Android",
+        "远程控制",
+        "MCP"
+      ],
+      "source_name": "GitHub",
+      "source_url": "https://github.com/yetone/alma",
+      "image_url": null,
+      "published_at": null,
+      "evidence": "moderate",
+      "extra": {
+        "repo": "yetone/alma",
+        "github_stars": null,
+        "stars_growth": null,
+        "trend_signal": "GitNova 强势 Breakout，GitHub 原仓约 6.1k stars。",
+        "language": null,
+        "recommendation_type": "new_discovery",
+        "last_recommended_at": null,
+        "repeat_reason": null,
+        "trend_url": "https://gitnova.dev/en/",
+        "official_url": "https://alma.now"
+      }
+    },
+    {
+      "title": "context-dot-dev/blood-browser",
+      "summary": "以 Blood 从头编写的无头浏览器，单一约 26 MB 文件，提供 HTML/Markdown、截图、PDF、MCP 及部分主流浏览器自动化协议。",
+      "why_it_matters": "研究低资源网页测试和采集场景尤其有意思；README 声称 Linux x64/ARM64、glibc 2.28+ 与 Apple Silicon 支持，旧环境可用性及复杂网站兼容需实测，不应替代完整 Chromium 或规避访问限制。",
+      "category": "Browser & automation",
+      "tags": [
+        "浏览器",
+        "MCP",
+        "Playwright",
+        "ARM64",
+        "CLI"
+      ],
+      "source_name": "GitHub",
+      "source_url": "https://github.com/context-dot-dev/blood-browser",
+      "image_url": null,
+      "published_at": null,
+      "evidence": "moderate",
+      "extra": {
+        "repo": "context-dot-dev/blood-browser",
+        "github_stars": null,
+        "stars_growth": null,
+        "trend_signal": "GitNova Breakout 榜；GitHub 原仓约 2.0k stars。",
+        "language": "Blood",
+        "recommendation_type": "new_discovery",
+        "last_recommended_at": null,
+        "repeat_reason": null,
+        "trend_url": "https://gitnova.dev/en/",
+        "official_url": "https://bloodbrowser.context.dev"
+      }
+    },
+    {
+      "title": "Bndrwe/bob",
+      "summary": "面向 coding agent 的轻量 3D 建模和渲染引擎，可用脚本构造几何体、校验闭合性，导出 GLB/STL/OBJ，并渲染图像和动画。",
+      "why_it_matters": "适合低成本制作玩具、家具、场景占位资产，反馈尺寸与几何缺陷让 agent 修正；Mac/Windows 构建按作者说明仍属实验。",
+      "category": "Creative tools",
+      "tags": [
+        "3D",
+        "CAD",
+        "MCP",
+        "GLB",
+        "渲染"
+      ],
+      "source_name": "GitHub",
+      "source_url": "https://github.com/Bndrwe/bob",
+      "image_url": null,
+      "published_at": null,
+      "evidence": "moderate",
+      "extra": {
+        "repo": "Bndrwe/bob",
+        "github_stars": null,
+        "stars_growth": "+198（2026-12-26 00:06–22:56 UTC，GitNova 观测）",
+        "trend_signal": "GitNova 有明确观测期的 +198 stars 记录；原仓约 4.3k stars，近期仍有关注。",
+        "language": "Rattle",
+        "recommendation_type": "new_discovery",
+        "last_recommended_at": null,
+        "repeat_reason": null,
+        "trend_url": "https://gitnova.dev/en/"
+      }
+    },
+    {
+      "title": "fursonek/smooth",
+      "summary": "Windows 11 的 Rust 桌面工具，重新设计任务栏、开始界面、系统快捷设置、窗口切换，并支持 AI 额度和部分 agent 状态提醒。",
+      "why_it_matters": "将桌面操作与多智能体工作状态整合，值得研究其窗口预览、快捷键和额度提醒的交互设计；系统外壳类软件先在测试机尝试。",
+      "category": "Desktop apps",
+      "tags": [
+        "Windows",
+        "Rust",
+        "桌面",
+        "任务栏",
+        "Agent 状态"
+      ],
+      "source_name": "GitHub",
+      "source_url": "https://github.com/fursonek/smooth",
+      "image_url": null,
+      "published_at": null,
+      "evidence": "moderate",
+      "extra": {
+        "repo": "fursonek/smooth",
+        "github_stars": null,
+        "stars_growth": null,
+        "trend_signal": "GitNova 列在 Strongest tremors 首位；原仓约 6.2k stars。",
+        "language": "Rust",
+        "recommendation_type": "new_discovery",
+        "last_recommended_at": null,
+        "repeat_reason": null,
+        "trend_url": "https://gitnova.dev/en/"
+      }
+    },
+    {
+      "title": "future-agi/future-agi",
+      "summary": "自托管的 AI 工程平台，整合 trace、评估、模拟用户、数据集、优化、网关和护栏。",
+      "why_it_matters": "相比只记录日志，核心价值是把失败 trace 转成测试场景并比较修改前后的行为；可参考其评估闭环设计，采集真实数据时仍应遵守授权和留存要求。",
+      "category": "AI engineering",
+      "tags": [
+        "Evals",
+        "Tracing",
+        "自托管",
+        "Agent",
+        "测试"
+      ],
+      "source_name": "GitHub",
+      "source_url": "https://github.com/future-agi/future-agi",
+      "image_url": null,
+      "published_at": null,
+      "evidence": "strong",
+      "extra": {
+        "repo": "future-agi/future-agi",
+        "github_stars": 6458,
+        "stars_growth": "+698（GitHub Trending 今日新增）",
+        "trend_signal": "GitHub Trending 日榜第 10 名。",
+        "language": "Python",
+        "recommendation_type": "new_discovery",
+        "last_recommended_at": null,
+        "repeat_reason": null,
+        "trend_url": "https://github.com/trending"
+      }
+    },
+    {
+      "title": "meta/astryx",
+      "summary": "Meta 开源的 React 19+ 设计系统，包含可访问组件、主题、深色模式、模板及 CLI，可按 CSS 变量定制；目前 Beta。",
+      "why_it_matters": "人和 agent 使用相同组件及设计规范，可减少生成界面的样式漂移，适合自研工具的统一组件库原型。",
+      "category": "UI & design",
+      "tags": [
+        "React",
+        "TypeScript",
+        "设计系统",
+        "Agent",
+        "前端"
+      ],
+      "source_name": "GitHub",
+      "source_url": "https://github.com/meta/astryx",
+      "image_url": null,
+      "published_at": null,
+      "evidence": "strong",
+      "extra": {
+        "repo": "meta/astryx",
+        "github_stars": 37818,
+        "stars_growth": "+230（GitHub Trending 今日新增）",
+        "trend_signal": "GitHub Trending 日榜第 12 名。",
+        "language": "TypeScript",
+        "recommendation_type": "new_discovery",
+        "last_recommended_at": null,
+        "repeat_reason": null,
+        "trend_url": "https://github.com/trending",
+        "official_url": "https://astryx.atmeta.com"
+      }
+    },
+    {
+      "title": "opendatalab/MinerU",
+      "summary": "将 PDF、扫描件及 Office 文档转成 Markdown/结构化 JSON 的本地文档解析工具；4.x 版本提供不同解析档位与独立 WebUI。",
+      "why_it_matters": "适合将复杂文档转换成 AI 可读内容，并核对表格、公式与原始页码；离线模型大小、架构、依赖仍需根据目标机器单独验证。",
+      "category": "Developer tools",
+      "tags": [
+        "PDF",
+        "OCR",
+        "文档解析",
+        "本地AI",
+        "Skill"
+      ],
+      "source_name": "GitHub",
+      "source_url": "https://github.com/opendatalab/MinerU",
+      "image_url": null,
+      "published_at": null,
+      "evidence": "strong",
+      "extra": {
+        "repo": "opendatalab/MinerU",
+        "github_stars": 86272,
+        "stars_growth": "+51（GitHub Trending 今日新增）",
+        "trend_signal": "GitHub Trending 日榜第 14 位；当前 README 强调 4.x 轻量模型与离线预览。",
+        "language": "Python",
+        "recommendation_type": "new_discovery",
+        "last_recommended_at": null,
+        "repeat_reason": null,
+        "trend_url": "https://github.com/trending"
+      }
+    },
+    {
+      "title": "agegr/pi-web",
+      "summary": "pi coding agent 的本地浏览器/桌面 UI，与 CLI 共享会话文件与配置，支持续聊、分支、历史跨会话引用、项目文件预览及 worktree 切换。",
+      "why_it_matters": "适合作为 agent 会话管理工具的参考，尤其是历史上下文引用、运行状态和直接预览 diff；不等同于原生 Codex 会话管理。",
+      "category": "AI Agent",
+      "tags": [
+        "CLI",
+        "Web UI",
+        "pi",
+        "会话管理",
+        "Git"
+      ],
+      "source_name": "GitHub",
+      "source_url": "https://github.com/agegr/pi-web",
+      "image_url": null,
+      "published_at": null,
+      "evidence": "strong",
+      "extra": {
+        "repo": "agegr/pi-web",
+        "github_stars": 9293,
+        "stars_growth": "+126（GitHub Trending 今日新增）",
+        "trend_signal": "GitHub Trending 日榜第 15 名。",
+        "language": "TypeScript",
+        "recommendation_type": "new_discovery",
+        "last_recommended_at": null,
+        "repeat_reason": null,
+        "trend_url": "https://github.com/trending"
+      }
+    },
+    {
+      "title": "Thysrael/Horizon",
+      "summary": "个人 AI 新闻雷达，聚合 RSS、GitHub Trending、HN、Reddit 等多个来源，以配置化编辑策略进行去重、评分和局部推送。",
+      "why_it_matters": "适合现有日报系统对照研究：支持发布 Markdown 和 GitHub Pages、可拆分 MCP 阶段，尤其值得借鉴主题去重、配额平衡和多渠道配置。",
+      "category": "Productivity",
+      "tags": [
+        "AI",
+        "信息聚合",
+        "GitHub Pages",
+        "RSS",
+        "MCP"
+      ],
+      "source_name": "GitHub",
+      "source_url": "https://github.com/Thysrael/Horizon",
+      "image_url": null,
+      "published_at": null,
+      "evidence": "strong",
+      "extra": {
+        "repo": "Thysrael/Horizon",
+        "github_stars": 19545,
+        "stars_growth": "+1295（GitHub Trending 今日新增）",
+        "trend_signal": "GitHub Trending 日榜第 1 名，持续上榜；GitNova 也观察到 Breakout。",
+        "language": "Python",
+        "recommendation_type": "continuing_hot",
+        "last_recommended_at": "2026-12-25",
+        "repeat_reason": "两天后登上 GitHub 日榜首位，持续新增关注；当前文档明确支持分阶段 MCP、独立编辑 profiles、GitHub Pages 发布，可直接对照现有日报链路。",
+        "trend_url": "https://github.com/trending"
+      }
+    },
+    {
+      "title": "MaxGramser/homeassistant_espscreen",
+      "summary": "Tessera：把支持的 ESP32 小屏变成 Home Assistant 可视化触控面板，在管理界面拖拽组件、部署固件并通过 Wi-Fi 更新。",
+      "why_it_matters": "适合做家庭低成本固定交互终端，如灯光、空调、计时器等。没有 Home Assistant 或不在支持板型列表时不建议直接买硬件。",
+      "category": "IoT & smart home",
+      "tags": [
+        "ESP32",
+        "Home Assistant",
+        "触摸屏",
+        "LVGL"
+      ],
+      "source_name": "GitHub",
+      "source_url": "https://github.com/MaxGramser/homeassistant_espscreen",
+      "image_url": null,
+      "published_at": null,
+      "evidence": "moderate",
+      "extra": {
+        "repo": "MaxGramser/homeassistant_espscreen",
+        "github_stars": null,
+        "stars_growth": null,
+        "trend_signal": "Show HN 220 points、63 条评论；原仓约 1.9k stars。",
+        "language": null,
+        "recommendation_type": "new_discovery",
+        "last_recommended_at": null,
+        "repeat_reason": null,
+        "trend_url": "https://news.ycombinator.com/item?id=51059526",
+        "official_url": "https://tessera-maxgramser.on-forge.com"
+      }
+    },
+    {
+      "title": "LegoFighter/pixelart-studio-engine",
+      "summary": "让现有 coding agent 经 MCP 编写 Lua 像素游戏，由 Rust 引擎运行、预览并打包 Linux、Windows 与 Web。",
+      "why_it_matters": "可快速验证简单互动游戏和像素角色原型；桌面 Mac 构建作者尚未实测，Mac 先使用浏览器版。",
+      "category": "Creative tools",
+      "tags": [
+        "像素画",
+        "游戏引擎",
+        "MCP",
+        "Lua",
+        "Rust"
+      ],
+      "source_name": "GitHub",
+      "source_url": "https://github.com/LegoFighter/pixelart-studio-engine",
+      "image_url": null,
+      "published_at": null,
+      "evidence": "moderate",
+      "extra": {
+        "repo": "LegoFighter/pixelart-studio-engine",
+        "github_stars": 135,
+        "stars_growth": null,
+        "trend_signal": "Show HN 95 points、58 条评论；官方项目页与仓库互相对应。",
+        "language": "Rust",
+        "recommendation_type": "new_discovery",
+        "last_recommended_at": null,
+        "repeat_reason": null,
+        "trend_url": "https://news.ycombinator.com/item?id=51048456",
+        "official_url": "https://pixelart.studio"
+      }
+    },
+    {
+      "title": "frizzoot/Scuro",
+      "summary": "在 Linux 上将 KVM microVM 管理、加密存储、网络访问策略与 CLI/TUI/MCP 组合成隔离工作环境。",
+      "why_it_matters": "关注 coding agent 运行时的隔离策略、临时构建测试和持久工作空间；需宿主 KVM，安全性和兼容性未经独立验证，仅适合探索。",
+      "category": "Developer tools",
+      "tags": [
+        "Linux",
+        "MicroVM",
+        "Sandbox",
+        "MCP",
+        "安全"
+      ],
+      "source_name": "GitHub",
+      "source_url": "https://github.com/frizzoot/Scuro",
+      "image_url": null,
+      "published_at": null,
+      "evidence": "weak",
+      "extra": {
+        "repo": "frizzoot/Scuro",
+        "github_stars": 16,
+        "stars_growth": null,
+        "trend_signal": "Show HN 8 points、2 条评论。项目尚小，属于早期技术观察而非大众爆款。",
+        "language": "Go",
+        "recommendation_type": "new_discovery",
+        "last_recommended_at": null,
+        "repeat_reason": null,
+        "trend_url": "https://news.ycombinator.com/item?id=51057430",
+        "official_url": "https://scuro.io"
+      }
+    }
+  ]
+}
