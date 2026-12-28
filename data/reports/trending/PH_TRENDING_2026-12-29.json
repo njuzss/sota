@@ -1,0 +1,394 @@
+{
+  "schema_version": 1,
+  "channel": "trending",
+  "date": "2026-12-29",
+  "generated_at": "2026-12-28T23:57:21.658Z",
+  "title": "Daily Trending Projects",
+  "summary": "今日 GitHub Trending 的新增关注集中于移动设备 Agent、AI 创意素材、文档解析和工程求解器；Show HN 则出现分轨模型、语音桌面 Agent、跨端运行时与相册创作工具。榜单新增星数为页面当时显示的 today 统计，不等同于精确滚动24小时增量；早期发布的社区票数仅作为试用观察信号。三项近7天重复项目因今日榜单强增长或具体功能方向复选。",
+  "top_picks": [
+    "facebookresearch/stem-fission",
+    "lusor-ai/lusor",
+    "opendatalab/MinerU"
+  ],
+  "items": [
+    {
+      "title": "facebookresearch/stem-fission",
+      "summary": "Meta新发布的音频分轨模型，能把本地音频拆成四类轨道，并提供人声去混响模型。",
+      "why_it_matters": "适合实验自有录音的分轨、混音与音频清理。小模型约4GB显存，大模型约7GB，官方推荐GPU；Mac实测尚待验证。",
+      "category": "AI音频 / 剪辑",
+      "tags": [
+        "音频分离",
+        "本地AI",
+        "Python"
+      ],
+      "source_name": "GitHub",
+      "source_url": "https://github.com/facebookresearch/stem-fission",
+      "image_url": null,
+      "published_at": null,
+      "evidence": "moderate",
+      "extra": {
+        "repo": "facebookresearch/stem-fission",
+        "github_stars": 29,
+        "stars_growth": null,
+        "trend_signal": "Show HN 21票、5条评论；官方仓库29星，属于刚启动的早期信号，非长期爆发。",
+        "language": "Python",
+        "official_url": "https://github.com/facebookresearch/stem-fission",
+        "recommendation_type": "new_discovery",
+        "last_recommended_at": null,
+        "repeat_reason": null,
+        "trend_evidence_url": "https://news.ycombinator.com/show"
+      }
+    },
+    {
+      "title": "lusor-ai/lusor",
+      "summary": "面向手机自动化的开源工具，可读取 Android/iOS 应用界面并以可复用的结构化方式操作设备；也有云端设备服务。",
+      "why_it_matters": "对跨手机与模拟器的应用测试有价值；本地 Android 支持 USB/Wi-Fi 调试，iOS 需要相应设备控制配置，应仅用于授权设备。",
+      "category": "移动端 Agent / 自动化",
+      "tags": [
+        "Android",
+        "iOS",
+        "CLI",
+        "Agent"
+      ],
+      "source_name": "GitHub",
+      "source_url": "https://github.com/lusor-ai/lusor",
+      "image_url": null,
+      "published_at": null,
+      "evidence": "strong",
+      "extra": {
+        "repo": "lusor-ai/lusor",
+        "github_stars": 2532,
+        "stars_growth": "+922（Trending 今日）",
+        "trend_signal": "GitHub Trending 今日榜新增922星。",
+        "language": "TypeScript",
+        "official_url": "https://github.com/lusor-ai/lusor",
+        "recommendation_type": "new_discovery",
+        "last_recommended_at": null,
+        "repeat_reason": null,
+        "trend_evidence_url": "https://github.com/trending"
+      }
+    },
+    {
+      "title": "opendatalab/MinerU",
+      "summary": "将 PDF、图片与 Office 文件转换为结构化数据和 Markdown。4.5 强化长宽页与扫描件校正，拆分可选 WebUI，提供多档解析和CLI/Skill。",
+      "why_it_matters": "适合离线文档、表格与公式抽取，以及带页码证据的长文处理；官方称 Basic 小模型包约400MB，实际兼容及精度需分设备验证。",
+      "category": "文档解析 / Agent Skill",
+      "tags": [
+        "OCR",
+        "PDF",
+        "Agent Skill",
+        "离线"
+      ],
+      "source_name": "GitHub",
+      "source_url": "https://github.com/opendatalab/MinerU",
+      "image_url": null,
+      "published_at": null,
+      "evidence": "strong",
+      "extra": {
+        "repo": "opendatalab/MinerU",
+        "github_stars": 88233,
+        "stars_growth": "+1076（Trending 今日）",
+        "trend_signal": "GitHub Trending 今日新增1076星；4.5改善本地小模型、预览和多语言索引。",
+        "language": "Python",
+        "official_url": "https://github.com/opendatalab/MinerU",
+        "recommendation_type": "repeat_trending",
+        "last_recommended_at": "2026-12-27",
+        "repeat_reason": "4.5 的文档校正和本地小模型优化，加上持续上榜。",
+        "trend_evidence_url": "https://github.com/trending"
+      }
+    },
+    {
+      "title": "anycua/kalino",
+      "summary": "跨平台桌面语音 Agent，能读屏、点击、输入并接受中途打断。12月28日发布0.2.2，增加 macOS 与 Linux 应用窗口。",
+      "why_it_matters": "对桌面辅助和可访问性有探索价值；需要显式授予屏幕与输入权限，接外部模型时屏幕信息可能发往该服务。",
+      "category": "桌面 Agent / 语音",
+      "tags": [
+        "macOS",
+        "Linux",
+        "Windows",
+        "语音",
+        "Computer Use"
+      ],
+      "source_name": "GitHub",
+      "source_url": "https://github.com/anycua/kalino",
+      "image_url": null,
+      "published_at": null,
+      "evidence": "moderate",
+      "extra": {
+        "repo": "anycua/kalino",
+        "github_stars": 240,
+        "stars_growth": null,
+        "trend_signal": "Show HN 4票；官方仓库240星、12月28日0.2.2发布。社区信号仍早期。",
+        "language": "Rust",
+        "official_url": "https://github.com/anycua/kalino",
+        "recommendation_type": "new_discovery",
+        "last_recommended_at": null,
+        "repeat_reason": null,
+        "trend_evidence_url": "https://news.ycombinator.com/show"
+      }
+    },
+    {
+      "title": "0x0funky/agent-sprite-forge",
+      "summary": "把文字或参考图变成游戏角色动画、精灵图、地图和可运行的小型2D游戏的工具技能组合。",
+      "why_it_matters": "可用于原创桌宠、角色动作素材和游戏美术原型；需审核生成帧的一致性与版权来源。",
+      "category": "创意工具 / Skills",
+      "tags": [
+        "游戏美术",
+        "桌宠",
+        "Codex",
+        "Skills"
+      ],
+      "source_name": "GitHub",
+      "source_url": "https://github.com/0x0funky/agent-sprite-forge",
+      "image_url": null,
+      "published_at": null,
+      "evidence": "strong",
+      "extra": {
+        "repo": "0x0funky/agent-sprite-forge",
+        "github_stars": 10617,
+        "stars_growth": "+1490（Trending 今日）",
+        "trend_signal": "GitHub Trending 今日新增1490星，作者文档提供多方向、整套动作和HTML游戏示例。",
+        "language": "Python",
+        "official_url": "https://github.com/0x0funky/agent-sprite-forge",
+        "recommendation_type": "repeat_trending",
+        "last_recommended_at": "2026-12-26",
+        "repeat_reason": "仍在今日榜强势增长，新增浏览器可玩游戏方向值得再次关注。",
+        "trend_evidence_url": "https://github.com/trending"
+      }
+    },
+    {
+      "title": "Thysrael/Horizon",
+      "summary": "个性化 AI 新闻简报引擎，可汇总 RSS、HN、Reddit 等来源，并按自定义评分及输出结构筛选与去重。",
+      "why_it_matters": "可参考其分主题评分、重复报道合并及发布流程。v2.1.0 已列出 Bluesky、Trending 和企业微信方向。",
+      "category": "信息聚合 / Agent",
+      "tags": [
+        "RSS",
+        "GitHub Trending",
+        "新闻雷达",
+        "AI"
+      ],
+      "source_name": "GitHub",
+      "source_url": "https://github.com/Thysrael/Horizon",
+      "image_url": null,
+      "published_at": null,
+      "evidence": "strong",
+      "extra": {
+        "repo": "Thysrael/Horizon",
+        "github_stars": 22565,
+        "stars_growth": "+1851（Trending 今日）",
+        "trend_signal": "GitHub Trending 今日新增1851星；README列出v2.1.0扩充来源及发布渠道。",
+        "language": "Python",
+        "official_url": "https://github.com/Thysrael/Horizon",
+        "recommendation_type": "repeat_trending",
+        "last_recommended_at": "2026-12-27",
+        "repeat_reason": "持续高增量上榜，v2.1.0 的来源和配送扩展有具体价值。",
+        "trend_evidence_url": "https://github.com/trending"
+      }
+    },
+    {
+      "title": "NVIDIA/warp",
+      "summary": "Python 编写数值内核、即时编译到CPU/GPU的仿真和机器学习框架，含几何、物理等组件并支持自动微分。",
+      "why_it_matters": "适合粒子、物理动画、几何处理等研发原型。CUDA环境优势明显，不应默认苹果GPU可用。",
+      "category": "GPU / 仿真",
+      "tags": [
+        "GPU",
+        "仿真",
+        "自动微分",
+        "Python"
+      ],
+      "source_name": "GitHub",
+      "source_url": "https://github.com/NVIDIA/warp",
+      "image_url": null,
+      "published_at": null,
+      "evidence": "strong",
+      "extra": {
+        "repo": "NVIDIA/warp",
+        "github_stars": 8645,
+        "stars_growth": "+680（Trending 今日）",
+        "trend_signal": "GitHub Trending 今日新增680星；成熟的GPU计算项目持续获得关注。",
+        "language": "Python",
+        "official_url": "https://github.com/NVIDIA/warp",
+        "recommendation_type": "new_discovery",
+        "last_recommended_at": null,
+        "repeat_reason": null,
+        "trend_evidence_url": "https://github.com/trending"
+      }
+    },
+    {
+      "title": "thisnick/agent-wechat",
+      "summary": "第三方开源微信客户端项目，把桌面界面、CLI、HTTP/WebSocket 和 Agent 插件共用一个后端。",
+      "why_it_matters": "适合研究通讯软件与 Agent 交互接口设计；非腾讯官方客户端，兼容性、隐私与账号条款风险须独立验证，不建议用主账号试验。",
+      "category": "通讯 / Agent 工具",
+      "tags": [
+        "微信",
+        "Rust",
+        "桌面",
+        "CLI"
+      ],
+      "source_name": "GitHub",
+      "source_url": "https://github.com/thisnick/agent-wechat",
+      "image_url": null,
+      "published_at": null,
+      "evidence": "strong",
+      "extra": {
+        "repo": "thisnick/agent-wechat",
+        "github_stars": 3413,
+        "stars_growth": "+873（Trending 今日）",
+        "trend_signal": "GitHub Trending 今日新增873星，README描述多个操作入口。",
+        "language": "Rust",
+        "official_url": "https://github.com/thisnick/agent-wechat",
+        "recommendation_type": "new_discovery",
+        "last_recommended_at": null,
+        "repeat_reason": null,
+        "trend_evidence_url": "https://github.com/trending"
+      }
+    },
+    {
+      "title": "google/or-tools",
+      "summary": "Google 开源组合优化工具，包括约束规划、线性规划、路径、背包和图优化，提供 Python、Java 等接口。",
+      "why_it_matters": "当排程、资源分配需要可重复且可验证的结果时，求解器比让大模型凭感觉给方案更可靠。",
+      "category": "开发者工具 / 优化",
+      "tags": [
+        "约束规划",
+        "CP-SAT",
+        "Java",
+        "Python"
+      ],
+      "source_name": "GitHub",
+      "source_url": "https://github.com/google/or-tools",
+      "image_url": null,
+      "published_at": null,
+      "evidence": "strong",
+      "extra": {
+        "repo": "google/or-tools",
+        "github_stars": 16483,
+        "stars_growth": "+604（Trending 今日）",
+        "trend_signal": "GitHub Trending 今日新增604星。成熟项目重新进入热榜，未把上榜等同于新版本。",
+        "language": "C++",
+        "official_url": "https://github.com/google/or-tools",
+        "recommendation_type": "new_discovery",
+        "last_recommended_at": null,
+        "repeat_reason": null,
+        "trend_evidence_url": "https://github.com/trending"
+      }
+    },
+    {
+      "title": "botgarten/denkink",
+      "summary": "Mac 和 Android 上的无限画布，支持手绘形状整理、深度缩放、点对点协作和 Agent 在共享画布上写卡片。",
+      "why_it_matters": "可试作思维梳理、分镜和设计讨论。作者明确为早期个人项目，macOS版本未公证且Android测试有限。",
+      "category": "生产力 / 创意协作",
+      "tags": [
+        "无限画布",
+        "macOS",
+        "Android",
+        "MCP"
+      ],
+      "source_name": "GitHub",
+      "source_url": "https://github.com/botgarten/denkink",
+      "image_url": null,
+      "published_at": null,
+      "evidence": "weak",
+      "extra": {
+        "repo": "botgarten/denkink",
+        "github_stars": 0,
+        "stars_growth": null,
+        "trend_signal": "Show HN 刚获2票，仓库0星；以交互新颖性入选，不是热门爆发。",
+        "language": "Rust",
+        "official_url": "https://denkink.app/",
+        "recommendation_type": "new_discovery",
+        "last_recommended_at": null,
+        "repeat_reason": null,
+        "trend_evidence_url": "https://news.ycombinator.com/show"
+      }
+    },
+    {
+      "title": "Outfit",
+      "summary": "将 Ruby 运行时打包成多平台分发，作者发布的1.0包含Ruby 4.1和日构建，涵盖桌面与移动设备。",
+      "why_it_matters": "适合探索统一跨平台开发运行时，尤其是手机端本地脚本工具；历史Linux发行版和ABI支持须实际检查。",
+      "category": "语言工具链 / 移动端",
+      "tags": [
+        "Ruby",
+        "ARM64",
+        "iOS",
+        "Android",
+        "运行时"
+      ],
+      "source_name": "官方文档",
+      "source_url": "https://outfit.setdef.com/docs/latest/docs/reference/releases_md.html",
+      "image_url": null,
+      "published_at": null,
+      "evidence": "moderate",
+      "extra": {
+        "repo": null,
+        "github_stars": null,
+        "stars_growth": null,
+        "trend_signal": "Show HN 50票、11条评论；作者发布文章和官方构建文档可查。",
+        "language": null,
+        "official_url": "https://outfit.setdef.com/docs/latest/docs/reference/releases_md.html",
+        "recommendation_type": "new_discovery",
+        "last_recommended_at": null,
+        "repeat_reason": null,
+        "trend_evidence_url": "https://news.ycombinator.com/show"
+      }
+    },
+    {
+      "title": "Rewind Film",
+      "summary": "iPhone应用自动从相册找年度、旅行和节日片段，生成回顾视频、故事和路线地图；支持换素材。",
+      "why_it_matters": "适合获取家庭视频的题材线索和粗剪灵感。开发者称照片在设备上分析，但应用商店列出部分追踪与分析数据，隐私声明需区分。",
+      "category": "相册 / 创意应用",
+      "tags": [
+        "iPhone",
+        "相册",
+        "自动剪辑",
+        "年终回顾"
+      ],
+      "source_name": "Apple App Store",
+      "source_url": "https://apps.apple.com/us/app/rewind-film/id6828028461",
+      "image_url": null,
+      "published_at": null,
+      "evidence": "weak",
+      "extra": {
+        "repo": null,
+        "github_stars": null,
+        "stars_growth": null,
+        "trend_signal": "Show HN 3票、4条评论；App Store列出近期1.1.7更新。早期产品观察。",
+        "language": null,
+        "official_url": "https://apps.apple.com/us/app/rewind-film/id6828028461",
+        "recommendation_type": "new_discovery",
+        "last_recommended_at": null,
+        "repeat_reason": null,
+        "trend_evidence_url": "https://news.ycombinator.com/show"
+      }
+    },
+    {
+      "title": "alfanick/FreeRDP",
+      "summary": "Console RDP 在已有Linux图形会话上提供RDP访问，另有实验性的浏览器共享客户端，支持X11和部分Wayland桌面。",
+      "why_it_matters": "可在授权个人设备上评估跨平台远程桌面能力，需要可信网络与端点权限检查；Web版本不代表完整原生 RDP 功能。",
+      "category": "远程桌面 / Linux",
+      "tags": [
+        "Linux",
+        "RDP",
+        "浏览器",
+        "X11",
+        "Wayland"
+      ],
+      "source_name": "GitHub",
+      "source_url": "https://github.com/alfanick/FreeRDP",
+      "image_url": null,
+      "published_at": null,
+      "evidence": "weak",
+      "extra": {
+        "repo": "alfanick/FreeRDP",
+        "github_stars": 0,
+        "stars_growth": null,
+        "trend_signal": "Show HN 6票；官方项目将Web客户端标明为实验性临时共享功能。",
+        "language": "C",
+        "official_url": "https://alfanick.github.io/FreeRDP/Web/",
+        "recommendation_type": "new_discovery",
+        "last_recommended_at": null,
+        "repeat_reason": null,
+        "trend_evidence_url": "https://news.ycombinator.com/show"
+      }
+    }
+  ]
+}
