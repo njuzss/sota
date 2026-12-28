@@ -1,0 +1,267 @@
+{
+  "schema_version": 1,
+  "channel": "frontier",
+  "date": "2026-12-28",
+  "generated_at": "2026-12-28T00:07:06.005Z",
+  "title": "每日前沿简报",
+  "summary": "周末最值得关注的宏观数据来自中国工业利润与日本就业；年末政策进一步细化民企、消费和科技贸易的制度方向。AI研究中，自改Harness的留出任务验证、科研引文幻觉以及科学仿真成本值得关注；医学证据强调区分关联、随机试验二次分析与早期基础研究。",
+  "items": [
+    {
+      "title": "中国规上工业利润1—11月增长14.8%，11月单月增4.9%",
+      "summary": "国家统计局12月27日披露，前11月规上工业企业利润达74548.5亿元，同比增14.8%；11月单月增4.9%。计算机、通信及其他电子设备制造业利润约翻倍，而汽车制造业下降28.5%。",
+      "why_it_matters": "利润改善并非均匀分布，电子制造与资源品的强势和汽车等行业压力并存；不能将累计增速视为11月边际增速。",
+      "category": "MACRO",
+      "tags": [
+        "中国经济",
+        "工业利润",
+        "产业分化"
+      ],
+      "source_name": "国家统计局",
+      "source_url": "https://www.stats.gov.cn/sj/zxfb/202612/t20261227_1966160.html",
+      "image_url": null,
+      "published_at": null,
+      "evidence": "strong",
+      "extra": {
+        "source_date": "2026-12-27",
+        "source_notes": "同期解读：https://www.stats.gov.cn/sj/sjjd/202612/t20261227_1966159.html"
+      }
+    },
+    {
+      "title": "七部门推出30项民营经济法治支持措施",
+      "summary": "发改委等七部门联合发文，将民营经济促进法细化为公平竞争、涉企执法、权益保护、投资融资等七方面的30项重点举措。文件强调规范强制措施、改善融资信息机制以及支持民间投资项目落地。",
+      "why_it_matters": "后续应观察执行和反馈闭环，尤其是跨地区执法、投标准入、融资成本透明度。",
+      "category": "CHINA",
+      "tags": [
+        "民营经济",
+        "融资",
+        "法治"
+      ],
+      "source_name": "国家发展改革委",
+      "source_url": "https://www.ndrc.gov.cn/xwdt/tzgg/202612/t20261223_1410811.html",
+      "image_url": null,
+      "published_at": null,
+      "evidence": "strong",
+      "extra": {
+        "source_date": "2026-12-24",
+        "source_notes": "发改委12月24日发布解读：https://www.ndrc.gov.cn/xxgk/jd/jd/202612/t20261224_1410814.html。通知落款日期与公开发布日期不同。"
+      }
+    },
+    {
+      "title": "商务部回应美国拟签署出口管制现代化法案",
+      "summary": "12月25日商务部就美方拟签署《2026年出口管制现代化法案》回应，正式表达反对并称将采取反制。此回应是相较国会此前通过法案的新进展；尚不能据此确认具体行政规则已经生效。",
+      "why_it_matters": "半导体、通用计算与AI跨境研发合作面临政策不确定性，后续应跟踪美国实际生效文本、执行安排及中方具体措施。",
+      "category": "CHINA",
+      "tags": [
+        "出口管制",
+        "半导体",
+        "AI产业"
+      ],
+      "source_name": "商务部",
+      "source_url": "https://www.mofcom.gov.cn/syxwfb/art/2026/art_9c02d085f8f9496fbd75a9a66b6f3790.html",
+      "image_url": null,
+      "published_at": null,
+      "evidence": "strong",
+      "extra": {
+        "source_date": "2026-12-25",
+        "source_notes": "商务部公开回应可核实；不将其视为美方法案完整内容或实施证明。"
+      }
+    },
+    {
+      "title": "2027年消费品以旧换新实施机制将进一步优化",
+      "summary": "商务部12月24日例行发布会称，2026年以旧换新带动的相关商品销售超过2.4万亿元、惠及超过3亿人次，2027年进一步优化政策实施机制。未来仍将推动智能产品应用、汽车消费和服务消费扩容。",
+      "why_it_matters": "政策方向有助于规划消费产业和家庭大件购置，但下一年的具体补贴品类、金额与领取时间仍需等待正式细则。",
+      "category": "MACRO",
+      "tags": [
+        "内需",
+        "以旧换新",
+        "消费"
+      ],
+      "source_name": "商务部",
+      "source_url": "https://www.mofcom.gov.cn/xwfbzt/2026/swbzklxxwfbh2026n12y24r/index.html",
+      "image_url": null,
+      "published_at": null,
+      "evidence": "strong",
+      "extra": {
+        "source_date": "2026-12-24"
+      }
+    },
+    {
+      "title": "日本11月季调失业率升至2.5%",
+      "summary": "日本统计局12月25日发布的劳动力调查显示，11月完全失业率经季节调整为2.5%，比前月增加0.1个百分点。未季调失业人数168万，较去年同期减少3万人。",
+      "why_it_matters": "劳动力市场边际变化是评估日本工资、消费与货币政策的重要参考，但单月变化不能直接预测利率决策。",
+      "category": "MACRO",
+      "tags": [
+        "日本",
+        "就业",
+        "经济"
+      ],
+      "source_name": "日本统计局",
+      "source_url": "https://www.stat.go.jp/info/mail/pdf/20261225_no1931.pdf",
+      "image_url": null,
+      "published_at": null,
+      "evidence": "strong",
+      "extra": {
+        "source_date": "2026-12-25"
+      }
+    },
+    {
+      "title": "RSIBench：智能体自改 Harness 的效果要用未见任务检验",
+      "summary": "研究保持模型参数不变，让七种模型迭代改写 Pi harness，并在100项任务上评估，包括软件工程、终端和科学。Claude Opus 5在留出任务上的总提升为8.33个百分点；GPT-5.5总体仅增0.55个百分点，科学留出任务反而下降8.33个百分点。",
+      "why_it_matters": "这是对递归自改智能体的实证约束：训练轨迹上的成功不等于通用改善。用独立任务、成本和回归检查才能区分真正改进与过拟合。",
+      "category": "AI",
+      "tags": [
+        "Agent",
+        "Harness",
+        "Benchmark",
+        "自改进"
+      ],
+      "source_name": "arXiv",
+      "source_url": "https://arxiv.org/abs/2612.41450",
+      "image_url": null,
+      "published_at": null,
+      "evidence": "moderate",
+      "extra": {
+        "source_date": "2026-12-24",
+        "notes": "预印本；七个模型、100个任务，特定实验协议。与此前 RSI-Galaxy 的框架演化文章不同，此处重点是留出任务评测。"
+      }
+    },
+    {
+      "title": "Nature：AI虚构文献已进入正式科研记录",
+      "summary": "论文分析多数据库的大规模论文引文，估计仅2025年四个研究库就出现约128193条虚构引文。研究团队报告，在可追踪的预印本样本中近半虚构引文通过期刊审查，且有些已被后续论文继续引用。",
+      "why_it_matters": "科研Agent不能仅校验引用格式，应核验题名、作者、DOI与原文内容；文献审查本身也存在传播风险。数量是研究估计，非覆盖全部科研文献的事实计数。",
+      "category": "AI",
+      "tags": [
+        "学术诚信",
+        "幻觉",
+        "引用核验"
+      ],
+      "source_name": "Nature",
+      "source_url": "https://www.nature.com/articles/s41586-026-11457-9",
+      "image_url": null,
+      "published_at": null,
+      "evidence": "moderate",
+      "extra": {
+        "source_date": "2026-12-23",
+        "source_notes": "作者所在机构原始研究解读：https://newsroom.haas.berkeley.edu/fake-citations-are-spreading-through-academic-research-and-peer-review-misses-nearly-half-of-them/。出版页搜索索引可核实，正文打开受限。"
+      }
+    },
+    {
+      "title": "工业流体仿真基础模型的规模规律：数据也很昂贵",
+      "summary": "Nature Machine Intelligence论文把计算流体力学任务拆解为稳态、时间平均和高保真瞬态等类型，建立同时考虑仿真数据生成与训练成本的规模模型。不同物理和保真度要求会改变成本瓶颈。",
+      "why_it_matters": "科学AI的可扩展性不能简单套用语言模型的训练成本；应同时衡量数据生成、验证、存储及实际部署条件。",
+      "category": "AI",
+      "tags": [
+        "科学AI",
+        "CFD",
+        "Scaling"
+      ],
+      "source_name": "Nature Machine Intelligence",
+      "source_url": "https://www.nature.com/articles/s42256-026-01342-5",
+      "image_url": null,
+      "published_at": null,
+      "evidence": "moderate",
+      "extra": {
+        "source_date": "2026-12-21",
+        "source_notes": "作者说明与分析代码入口：https://neilashton.co.uk/work/；期刊正文打开受限，依据公开摘要和作者说明。"
+      }
+    },
+    {
+      "title": "忆阻器芯片展示完全片上学习与规划",
+      "summary": "Nature论文提出在忆阻器芯片内完成认知地图学习与规划，在抽象图、汉诺塔和迷宫实验中检验系统。作者报告可学习图结构并在相关任务中取得接近最优的规划结果。",
+      "why_it_matters": "这种低功耗学习路线对资源受限的边缘计算和可穿戴设备具有研究价值；现有证据仍是受控任务，不代表真实复杂场景已成熟。",
+      "category": "TECH",
+      "tags": [
+        "忆阻器",
+        "存算一体",
+        "边缘AI"
+      ],
+      "source_name": "Nature",
+      "source_url": "https://www.nature.com/articles/s41586-026-11456-w",
+      "image_url": null,
+      "published_at": null,
+      "evidence": "moderate",
+      "extra": {
+        "source_date": "2026-12-23",
+        "source_notes": "期刊公开摘要及索引可核实，正文打开受限。"
+      }
+    },
+    {
+      "title": "GLP-1与酒精使用障碍：观察到关联，但因果证据不足",
+      "summary": "JAMA Network Open比较2692名酒精使用障碍合并2型糖尿病的成人。GLP-1类药物与急性饮酒相关急诊或住院风险降低有关（RR 0.65，95%CI 0.42–0.96），而酒精归因疾病结局不显著；敏感性分析提示结果可能受适应证选择混杂。",
+      "why_it_matters": "这是一项观察性比较而非随机试验。它提示可能值得开展临床研究，但不支持自行把GLP-1类药物替代现有酒精使用障碍治疗。",
+      "category": "MEDICINE",
+      "tags": [
+        "GLP-1",
+        "酒精使用障碍",
+        "真实世界研究"
+      ],
+      "source_name": "JAMA Network Open",
+      "source_url": "https://cdn.jamanetwork.com/article-minimal/2858384",
+      "image_url": null,
+      "published_at": null,
+      "evidence": "moderate",
+      "extra": {
+        "source_date": "2026-12-23"
+      }
+    },
+    {
+      "title": "DAN-RSV随机试验二次分析：高风险成人可能获得更大绝对获益",
+      "summary": "研究纳入511535名可进行意向性分析的成人，其中40901人有动脉粥样硬化性心血管病。RSV疫苗相对有效性未发现显著的组间异质性，但高风险组因基础事件风险较高，预防一次全因心肺住院所需接种人数为239，对照的无ASCVD组为762。",
+      "why_it_matters": "疫苗优先顺序应同时看相对效力与基线风险；心血管终点属于探索性分析，成人研究不能直接外推给儿童。",
+      "category": "MEDICINE",
+      "tags": [
+        "RSV",
+        "疫苗",
+        "随机试验二次分析"
+      ],
+      "source_name": "JAMA Network Open",
+      "source_url": "https://cdn.jamanetwork.com/article-minimal/2858388",
+      "image_url": null,
+      "published_at": null,
+      "evidence": "moderate",
+      "extra": {
+        "source_date": "2026-12-23"
+      }
+    },
+    {
+      "title": "口腔癌前病变的T细胞免疫特征与后续恶变相关",
+      "summary": "Nature研究比较发生与未发生恶变的口腔上皮异常增生标本，发现T细胞浸润及干扰素相关免疫特征与恶性转化风险存在关联。部分配对标本支持从癌前阶段追踪免疫变化。",
+      "why_it_matters": "为早期风险分层及预防干预提供研究方向，不过仍需前瞻性独立验证，尚非临床常规筛查标准。",
+      "category": "MEDICINE",
+      "tags": [
+        "癌前病变",
+        "T细胞",
+        "肿瘤免疫"
+      ],
+      "source_name": "Nature",
+      "source_url": "https://www.nature.com/articles/s41586-026-11460-0",
+      "image_url": null,
+      "published_at": null,
+      "evidence": "moderate",
+      "extra": {
+        "source_date": "2026-12-23",
+        "source_notes": "依据期刊公开索引与研究摘要；正文打开受限。"
+      }
+    },
+    {
+      "title": "分子印迹纳米受体选择性识别Aβ42蛋白",
+      "summary": "Advanced Materials研究将分子印迹用于合成纳米受体，在蛋白竞争环境下选择性识别Aβ42。材料设计针对病理蛋白的空间结构及结合能力。",
+      "why_it_matters": "为阿尔茨海默病相关异常蛋白的识别和调控带来早期材料研究线索。不能据此推断人体治疗有效性，仍需要独立临床验证。",
+      "category": "MEDICINE",
+      "tags": [
+        "阿尔茨海默病",
+        "纳米材料",
+        "基础研究"
+      ],
+      "source_name": "Advanced Materials",
+      "source_url": "https://acrjournals.onlinelibrary.wiley.com/doi/10.1002/adma.76243",
+      "image_url": null,
+      "published_at": null,
+      "evidence": "weak",
+      "extra": {
+        "source_date": "2026-12-26",
+        "source_notes": "出版商搜索公开摘要可核实，正文打开受限；前临床材料研究。"
+      }
+    }
+  ]
+}
