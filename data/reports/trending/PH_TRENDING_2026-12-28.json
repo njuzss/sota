@@ -1,0 +1,376 @@
+{
+  "schema_version": 1,
+  "channel": "trending",
+  "date": "2026-12-28",
+  "generated_at": "2026-12-28T00:04:05.963Z",
+  "title": "Daily Trending Projects",
+  "summary": "今天值得关注的是可复现的创意制作工具和本地、跨设备智能体工作流：从代码化视频、3D/2D资产制作到旧手机状态面板。热度以12月27日榜单和当前Show HN快照为依据，早期项目明确标注。",
+  "top_picks": [
+    "heygen-com/hyperframes",
+    "ersinkoc/phonebox",
+    "wrong-nebula/sculta"
+  ],
+  "items": [
+    {
+      "title": "heygen-com/hyperframes",
+      "summary": "代码化视频剪辑与动画：HTML/CSS/JS 加素材，渲染确定性的 MP4，可通过 Codex、CLI 或 Studio 修改。",
+      "why_it_matters": "适合需要反复精修镜头、字幕、节奏的项目；相较一次性生成视频，保留可编辑时间轴和可复现渲染。",
+      "category": "创意视频",
+      "tags": [
+        "AI Video",
+        "HTML",
+        "CLI",
+        "Codex"
+      ],
+      "source_name": "GitHub",
+      "source_url": "https://github.com/heygen-com/hyperframes",
+      "image_url": null,
+      "published_at": null,
+      "evidence": "moderate",
+      "extra": {
+        "repo": "heygen-com/hyperframes",
+        "github_stars": 114899,
+        "stars_growth": "+582（12月27日UTC约23小时）",
+        "trend_signal": "GitNova 12月27日持续增长；GitHub 趋势归档 TypeScript 栏亦收录。",
+        "language": "TypeScript",
+        "trend_source_url": "https://gitnova.dev/en/",
+        "recommendation_type": "新发现",
+        "last_recommended_at": null,
+        "repeat_reason": null
+      }
+    },
+    {
+      "title": "ersinkoc/phonebox",
+      "summary": "把旧 Android 手机变成桌面控制面板，展示电脑状态、AI 编码用量和会话、音乐等，可 USB 或 Wi-Fi 连接。",
+      "why_it_matters": "能把闲置手机转化为独立状态屏，减少菜单栏拥挤；官方提供本地配对和可视化布局，不必依赖云。",
+      "category": "桌面效率",
+      "tags": [
+        "Android",
+        "macOS",
+        "Windows",
+        "Linux",
+        "Dashboard"
+      ],
+      "source_name": "GitHub",
+      "source_url": "https://github.com/ersinkoc/phonebox",
+      "image_url": null,
+      "published_at": null,
+      "evidence": "moderate",
+      "extra": {
+        "repo": "ersinkoc/phonebox",
+        "github_stars": null,
+        "stars_growth": "+266（12月27日UTC约23小时）",
+        "trend_signal": "GitNova 12月27日持续增长。",
+        "language": "JavaScript",
+        "trend_source_url": "https://gitnova.dev/en/",
+        "recommendation_type": "新发现",
+        "last_recommended_at": null,
+        "repeat_reason": null
+      }
+    },
+    {
+      "title": "wrong-nebula/sculta",
+      "summary": "小型 Rust 三维建模引擎，提供 CLI、MCP 与几何建模、GLB/STEP/3MF 导出。",
+      "why_it_matters": "可以用脚本或智能体生成可编辑的几何资产，值得对照无界面 Blender 工作流测试；复杂材质和动画不是已验证替代范围。",
+      "category": "3D创作",
+      "tags": [
+        "Rust",
+        "CAD",
+        "MCP",
+        "3D"
+      ],
+      "source_name": "GitHub",
+      "source_url": "https://github.com/wrong-nebula/sculta",
+      "image_url": null,
+      "published_at": null,
+      "evidence": "moderate",
+      "extra": {
+        "repo": "wrong-nebula/sculta",
+        "github_stars": null,
+        "stars_growth": "+810（12月27日UTC约23小时）",
+        "trend_signal": "GitNova 12月27日持续增长。",
+        "language": "Rust",
+        "trend_source_url": "https://gitnova.dev/en/",
+        "recommendation_type": "新发现",
+        "last_recommended_at": null,
+        "repeat_reason": null
+      }
+    },
+    {
+      "title": "debpalash/VoiceStudio",
+      "summary": "本地语音工作台，整合文字转语音、转录、配音、声音设计及有声内容制作。",
+      "why_it_matters": "对离线音频剪辑与字幕流程有吸引力；具体模型硬件要求和音色授权需分别核查。",
+      "category": "创意音频",
+      "tags": [
+        "TTS",
+        "ASR",
+        "Local AI",
+        "Dubbing"
+      ],
+      "source_name": "GitHub",
+      "source_url": "https://github.com/debpalash/VoiceStudio",
+      "image_url": null,
+      "published_at": null,
+      "evidence": "moderate",
+      "extra": {
+        "repo": "debpalash/VoiceStudio",
+        "github_stars": null,
+        "stars_growth": "+462（12月27日UTC约23小时）",
+        "trend_signal": "GitNova 12月27日持续增长。",
+        "language": "Python",
+        "trend_source_url": "https://gitnova.dev/en/",
+        "recommendation_type": "新发现",
+        "last_recommended_at": null,
+        "repeat_reason": null
+      }
+    },
+    {
+      "title": "deepseek-ai/deepseek-harness",
+      "summary": "DeepSeek 开源的智能体运行框架，基于 Cordis 插件架构并提供本地 Web UI。",
+      "why_it_matters": "对研究智能体工具、会话和技能的可扩展架构有价值；不是模型权重或现成企业私有交付。",
+      "category": "AI Agent",
+      "tags": [
+        "Agent Harness",
+        "Plugins",
+        "TypeScript"
+      ],
+      "source_name": "GitHub",
+      "source_url": "https://github.com/deepseek-ai/deepseek-harness",
+      "image_url": null,
+      "published_at": null,
+      "evidence": "moderate",
+      "extra": {
+        "repo": "deepseek-ai/deepseek-harness",
+        "github_stars": null,
+        "stars_growth": "+430（12月27日UTC约23小时）",
+        "trend_signal": "GitNova 12月27日持续增长。",
+        "language": "TypeScript",
+        "trend_source_url": "https://gitnova.dev/en/",
+        "recommendation_type": "新发现",
+        "last_recommended_at": null,
+        "repeat_reason": null
+      }
+    },
+    {
+      "title": "Niko1221/Strata",
+      "summary": "面向消费级电脑的大模型本地推理工具，官方介绍支持 Windows、Linux、Mac 和多种硬件。",
+      "why_it_matters": "可作为大模型低成本本地运行的实验方案；模型实际速度、内存、量化质量及各平台兼容性仍需实测。",
+      "category": "本地AI",
+      "tags": [
+        "Inference",
+        "MoE",
+        "Local AI"
+      ],
+      "source_name": "GitHub",
+      "source_url": "https://github.com/Niko1221/Strata",
+      "image_url": null,
+      "published_at": null,
+      "evidence": "moderate",
+      "extra": {
+        "repo": "Niko1221/Strata",
+        "github_stars": null,
+        "stars_growth": "+598（12月27日UTC约23小时）",
+        "trend_signal": "GitNova 12月27日持续增长。",
+        "language": "C++",
+        "trend_source_url": "https://gitnova.dev/en/",
+        "recommendation_type": "新发现",
+        "last_recommended_at": null,
+        "repeat_reason": null
+      }
+    },
+    {
+      "title": "LodyAI/Lody",
+      "summary": "桌面及移动端统一管理多个编码智能体，支持 Git worktree 并行和本地优先的会话同步。",
+      "why_it_matters": "可与单一编码工具对照，重点观察多项目切换、跨设备进度和团队协作体验。",
+      "category": "开发者工具",
+      "tags": [
+        "Codex",
+        "Claude Code",
+        "ACP",
+        "Worktree"
+      ],
+      "source_name": "GitHub",
+      "source_url": "https://github.com/LodyAI/Lody",
+      "image_url": null,
+      "published_at": null,
+      "evidence": "moderate",
+      "extra": {
+        "repo": "LodyAI/Lody",
+        "github_stars": 2225,
+        "stars_growth": "+19（12月27日归档榜单）",
+        "trend_signal": "12月27日 GitHub Trending TypeScript 归档收录。",
+        "language": "TypeScript",
+        "trend_source_url": "https://github.com/jastfan/github-trending/blob/main/archives/2026-12/2026-12-27.md",
+        "recommendation_type": "新发现",
+        "last_recommended_at": null,
+        "repeat_reason": null
+      }
+    },
+    {
+      "title": "jaisurya-dev-art/rigby2d",
+      "summary": "带 MCP 服务的开源二维骨骼动画编辑器，支持分层 PSD 自动绑定、网格、IK、口型和多个引擎的导出。",
+      "why_it_matters": "适合制作可复用的角色动作、桌面宠物或短动画，比单张图逐帧生成更便于维护动作一致性。",
+      "category": "动画创作",
+      "tags": [
+        "2D Animation",
+        "MCP",
+        "PSD",
+        "GameDev"
+      ],
+      "source_name": "GitHub",
+      "source_url": "https://github.com/jaisurya-dev-art/rigby2d",
+      "image_url": null,
+      "published_at": null,
+      "evidence": "moderate",
+      "extra": {
+        "repo": "jaisurya-dev-art/rigby2d",
+        "github_stars": 775,
+        "stars_growth": "+37（12月27日归档榜单）",
+        "trend_signal": "12月27日 GitHub Trending JavaScript 归档收录，早期信号。",
+        "language": "JavaScript",
+        "trend_source_url": "https://github.com/jastfan/github-trending/blob/main/archives/2026-12/2026-12-27.md",
+        "recommendation_type": "新发现",
+        "last_recommended_at": null,
+        "repeat_reason": null
+      }
+    },
+    {
+      "title": "stablyai/orca",
+      "summary": "面向多智能体的开发工作台，可复用订阅，在独立 worktree 或远程环境进行并行开发，支持移动端协作。",
+      "why_it_matters": "继续观察跨机器任务接力、差异审查与远程执行是否足以减少手动管理。",
+      "category": "开发者工具",
+      "tags": [
+        "Agent IDE",
+        "Codex",
+        "Worktree",
+        "Remote"
+      ],
+      "source_name": "GitHub",
+      "source_url": "https://github.com/stablyai/orca",
+      "image_url": null,
+      "published_at": null,
+      "evidence": "moderate",
+      "extra": {
+        "repo": "stablyai/orca",
+        "github_stars": null,
+        "stars_growth": "+1741（12月27日UTC约23小时）",
+        "trend_signal": "GitNova 12月27日持续增长，周榜仍居前。",
+        "language": "TypeScript",
+        "trend_source_url": "https://gitnova.dev/en/",
+        "recommendation_type": "持续热门",
+        "last_recommended_at": "2026-12-25",
+        "repeat_reason": "12月27日仍有约1741星净增长，并在周榜保持热度；值得继续观察远程和移动端使用能力。"
+      }
+    },
+    {
+      "title": "VoltAgent/awesome-design-md",
+      "summary": "为编码智能体提供各类产品设计系统的 DESIGN.md 参考文件。",
+      "why_it_matters": "适合作为界面设计规范的起点：先提炼色彩、间距、文字和组件规则，再独立创作，避免直接复制品牌设计。",
+      "category": "设计与技能",
+      "tags": [
+        "DESIGN.md",
+        "UI",
+        "Agent Skills"
+      ],
+      "source_name": "GitHub",
+      "source_url": "https://github.com/VoltAgent/awesome-design-md",
+      "image_url": null,
+      "published_at": null,
+      "evidence": "moderate",
+      "extra": {
+        "repo": "VoltAgent/awesome-design-md",
+        "github_stars": null,
+        "stars_growth": "+470（12月27日UTC约23小时）",
+        "trend_signal": "GitNova 12月27日持续增长。",
+        "language": null,
+        "trend_source_url": "https://gitnova.dev/en/",
+        "recommendation_type": "新发现",
+        "last_recommended_at": null,
+        "repeat_reason": null
+      }
+    },
+    {
+      "title": "mattpocock/skills",
+      "summary": "面向工程实践的组合式技能集合，覆盖需求澄清、领域语言、决策记录与测试驱动。",
+      "why_it_matters": "适用于给现有编码工作流补充小而明确的工程步骤，而非强制套用庞大流程。",
+      "category": "Agent Skills",
+      "tags": [
+        "Codex",
+        "TDD",
+        "ADR",
+        "Engineering"
+      ],
+      "source_name": "GitHub",
+      "source_url": "https://github.com/mattpocock/skills",
+      "image_url": null,
+      "published_at": null,
+      "evidence": "moderate",
+      "extra": {
+        "repo": "mattpocock/skills",
+        "github_stars": null,
+        "stars_growth": "+532（12月27日UTC约23小时）",
+        "trend_signal": "GitNova 12月27日持续增长。",
+        "language": "Shell",
+        "trend_source_url": "https://gitnova.dev/en/",
+        "recommendation_type": "新发现",
+        "last_recommended_at": null,
+        "repeat_reason": null
+      }
+    },
+    {
+      "title": "OakVideoEditorCommunity/oak-editor",
+      "summary": "基于 Olive 的跨平台专业剪辑器，项目介绍支持 OpenFX、色彩管理、代理剪辑及时间轴交换。",
+      "why_it_matters": "值得关注开源剪辑器与主流编辑软件的项目互通；目前新仓库关注量很低，不宜直接替代稳定生产工具。",
+      "category": "视频剪辑",
+      "tags": [
+        "macOS",
+        "Windows",
+        "Linux",
+        "OpenTimelineIO"
+      ],
+      "source_name": "GitHub",
+      "source_url": "https://github.com/OakVideoEditorCommunity/oak-editor",
+      "image_url": null,
+      "published_at": null,
+      "evidence": "weak",
+      "extra": {
+        "repo": "OakVideoEditorCommunity/oak-editor",
+        "github_stars": 14,
+        "stars_growth": null,
+        "trend_signal": "Show HN 发布约8小时，4分；早期试用信号而非大热。",
+        "language": null,
+        "trend_source_url": "https://news.ycombinator.com/show",
+        "recommendation_type": "新发现",
+        "last_recommended_at": null,
+        "repeat_reason": null
+      }
+    },
+    {
+      "title": "zhengnanli/round-gauge",
+      "summary": "基于 ESP32-S3 圆形 AMOLED 的仪表小项目，可从蓝牙 OBD 适配器获取车辆数据并显示离线地图。",
+      "why_it_matters": "展示低成本嵌入式界面、离线地图及多样化仪表布局的结合，适合在安全的桌面演示环境探索。",
+      "category": "硬件与创意",
+      "tags": [
+        "ESP32",
+        "LVGL",
+        "Offline Maps"
+      ],
+      "source_name": "GitHub",
+      "source_url": "https://github.com/zhengnanli/round-gauge",
+      "image_url": null,
+      "published_at": null,
+      "evidence": "weak",
+      "extra": {
+        "repo": "zhengnanli/round-gauge",
+        "github_stars": 94,
+        "stars_growth": null,
+        "trend_signal": "Show HN 约21小时68分、30评论，具有相对明确的讨论信号。",
+        "language": null,
+        "trend_source_url": "https://news.ycombinator.com/show",
+        "recommendation_type": "新发现",
+        "last_recommended_at": null,
+        "repeat_reason": null
+      }
+    }
+  ]
+}
