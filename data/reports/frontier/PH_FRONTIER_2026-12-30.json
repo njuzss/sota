@@ -1,0 +1,280 @@
+{
+  "schema_version": 1,
+  "channel": "frontier",
+  "date": "2026-12-30",
+  "generated_at": "2026-12-30T00:01:27.135Z",
+  "title": "每日前沿简报",
+  "summary": "2027年扩内需政策从总体方向进入具体品类与贴息执行规则，美国房价数据和长鑫存储名单调整值得跟踪。AI方面，Codex Cloud把iOS交互原型预览带到浏览器；编码修复、证据回溯、Skill动态加载及子Agent安全出现新研究。医疗方面重点区分真实世界研究、随机试验公告及历史队列模拟的证据边界。",
+  "items": [
+    {
+      "title": "四类贷款财政贴息延至2027年底，经办机构及服务业范围扩大",
+      "summary": "财政部等六部门12月29日公开财金〔2026〕165号，自2027年1月1日起执行。中小微、设备更新、服务业和个人消费贷款贴息续至2027年底，符合条件的个人消费最长享受一年贴息；中央财政另计划向国家融资担保基金注资100亿元。",
+      "why_it_matters": "主要增量在适用范围、银行办理流程和信用担保，而非无条件降低所有贷款利率。消费、民营企业及设备更新投资的受益程度仍取决于资格和执行细则。",
+      "category": "MACRO",
+      "tags": [
+        "财政政策",
+        "贷款贴息",
+        "消费",
+        "民营经济"
+      ],
+      "source_name": "财政部等六部门",
+      "source_url": "https://m.mof.gov.cn/czxw/202612/t20261229_4007619.htm",
+      "image_url": null,
+      "published_at": null,
+      "evidence": "strong",
+      "extra": {
+        "source_date": "2026-12-29"
+      }
+    },
+    {
+      "title": "2027年国补正式文件出台：聚焦家庭安全、清洁机器人和新能源车",
+      "summary": "发改委、财政部12月29日发布设备更新和消费品以旧换新正式通知，明确支持新能源乘用车和皮卡、家庭清洁机器人、燃气安全节能及卫生间改造等，同时延续工业设备升级、住宅电梯和医疗养老设备更新支持。",
+      "why_it_matters": "此前仅公布优化方向，这次明确了品类和实施机制。消费补贴的具体金额和申领方式应以附件及当地细则为准，不能将上一年度所有品类的旧标准直接沿用。",
+      "category": "CHINA",
+      "tags": [
+        "国补",
+        "家居",
+        "新能源车",
+        "设备更新"
+      ],
+      "source_name": "国家发展改革委、财政部",
+      "source_url": "https://www.ndrc.gov.cn/xxgk/zcfb/tz/202612/t20261229_1410918.html",
+      "image_url": null,
+      "published_at": null,
+      "evidence": "strong",
+      "extra": {
+        "source_date": "2026-12-29",
+        "additional_source": "https://gbdy.ndrc.gov.cn/gbdyzcjd/202612/t20261229_1410924.html"
+      }
+    },
+    {
+      "title": "美国国防部决定将长鑫存储移出1260H名单",
+      "summary": "美国《联邦公报》预公开文件显示，国防部决定依据8月18日法院裁决，把长鑫存储从6月10日公布的1260H名单中删除；通知签署于12月23日，12月28日公开并计划12月29日正式刊登。国防部仍保留基于其他理由重新列入的权利。",
+      "why_it_matters": "这是特定名单的法律程序变化，不代表美国先进存储设备出口管制、其他采购限制或芯片法案已经放松。需分别核对各项法规与许可，避免把除名等同于供应链解禁。",
+      "category": "CHINA",
+      "tags": [
+        "长鑫存储",
+        "半导体",
+        "出口管制",
+        "1260H"
+      ],
+      "source_name": "美国国防部／Federal Register",
+      "source_url": "https://public-inspection.federalregister.gov/2026-26493.pdf",
+      "image_url": null,
+      "published_at": null,
+      "evidence": "strong",
+      "extra": {
+        "source_date": "2026-12-28",
+        "notes": "正式刊登页面暂未能独立打开；以已公开的签署文件为依据。"
+      }
+    },
+    {
+      "title": "美国10月房价两套指数均显示同比降速，FHFA环比下降0.6%",
+      "summary": "FHFA于12月29日公布10月全国房价季调环比下降0.6%，同比上升1.5%；Case-Shiller全国指数同比增长1.9%，低于9月2.1%，实际房价已连续17个月下跌。两套指数样本和方法不同，Case-Shiller季调环比仍小幅为正。",
+      "why_it_matters": "融资成本高企、房价增速落后于通胀，反映住房市场的购买力压力。不可据此判断所有城市都在下跌或推导下一次美联储决议。",
+      "category": "MACRO",
+      "tags": [
+        "美国",
+        "房地产",
+        "利率",
+        "通胀"
+      ],
+      "source_name": "FHFA",
+      "source_url": "https://www.fhfa.gov/reports/house-price-index/2026/12",
+      "image_url": null,
+      "published_at": null,
+      "evidence": "strong",
+      "extra": {
+        "source_date": "2026-12-29",
+        "additional_source": "https://press.spglobal.com/2026-12-29-S-P-Cotality-Case-Shiller-Index-Reports-Annual-Gain-in-October-2026"
+      }
+    },
+    {
+      "title": "Codex Cloud支持直接在浏览器交互预览iPhone和iPad应用",
+      "summary": "OpenAI官方帮助文档确认，具有Codex Cloud权限的Plus、Pro和Business用户可在对话旁试用应用预览，手机上可通过同账号私有链接打开；支持SwiftUI的部分布局能力。Android与Apple Watch预览尚不支持，正式构建、签名和安装原生应用仍需要Mac和Xcode。",
+      "why_it_matters": "这把iOS原型验证前移到云端，适合先验证界面和交互，再交由本地工程构建。但浏览器预览不等于完整iOS运行环境，不应替代真机测试。",
+      "category": "AI",
+      "tags": [
+        "Codex",
+        "SwiftUI",
+        "云端开发",
+        "移动应用"
+      ],
+      "source_name": "OpenAI Help Center",
+      "source_url": "https://help.openai.com/en/articles/20001545-using-codex-cloud",
+      "image_url": null,
+      "published_at": null,
+      "evidence": "strong",
+      "extra": {
+        "source_date": "2026-12-29",
+        "notes": "官方文档未给出独立的功能公告时间；12月28日媒体报道上线。"
+      }
+    },
+    {
+      "title": "TETHER：长程搜索Agent让原始证据与当前判断保持关联",
+      "summary": "作者指出上下文压缩可能保留答案却丢失支持证据，换候选假设时旧判断也可能污染新判断。TETHER保存可回溯的证据位置，并将验证状态绑定候选对象；在DeepSeek-V4.1-Flash实验中，BrowseComp-Plus准确率较最强对照高32.99个百分点。",
+      "why_it_matters": "对长期研究和资料审计，保存来源、原文范围和候选判断，比仅保存一段摘要更有价值。结果来自作者选择的模型及基准，尚需独立复现。",
+      "category": "AI",
+      "tags": [
+        "Agent",
+        "长程搜索",
+        "证据回溯",
+        "上下文"
+      ],
+      "source_name": "arXiv 预印本",
+      "source_url": "https://arxiv.org/abs/2612.44278",
+      "image_url": null,
+      "published_at": "2026-12-28T05:34:07Z",
+      "evidence": "moderate",
+      "extra": {
+        "source_date": "2026-12-28"
+      }
+    },
+    {
+      "title": "SWE-Xplorer：迭代树搜索使编码Agent更有效地使用额外推理预算",
+      "summary": "该框架多轮探索可能的修复路径，合并相同代码状态的经验，并在终局选择候选补丁。在SWE-bench Verified上使用gpt-5-mini时，从3轮增加到5轮后通过率由54.6%升至61.4%，既有SWE-Search对照只由54.2%升至54.8%。",
+      "why_it_matters": "为困难代码修复提供区别于单纯提高思考等级的计算分配方式。不过基准、模型和成本口径均由研究设定，不能视作企业真实项目的普遍收益。",
+      "category": "AI",
+      "tags": [
+        "编码Agent",
+        "树搜索",
+        "SWE-bench",
+        "推理预算"
+      ],
+      "source_name": "arXiv 预印本",
+      "source_url": "https://arxiv.org/abs/2612.44936",
+      "image_url": null,
+      "published_at": "2026-12-28T14:40:08Z",
+      "evidence": "moderate",
+      "extra": {
+        "source_date": "2026-12-28",
+        "project": "https://mahirlabibdihan.github.io/SWE-Xplorer/"
+      }
+    },
+    {
+      "title": "SkillMonitor：在任务执行途中判断何时该加载Skill",
+      "summary": "研究从失败轨迹提取可复用技能，以0.6B交叉编码器预测某一任务步骤是否适用，再由模型复核。在Qwen3.5-9B与DeepSeek-V4-Flash的四组基准中，较渐进式披露方案任务完成率的相对提升分别为9.4%和3.1%。",
+      "why_it_matters": "当企业技能库扩张时，任务相关的动态加载可能减少上下文噪音和无谓调用。它仍需要适当的技能权限和真实性验证，性能数据不能外推到任意模型。",
+      "category": "AI",
+      "tags": [
+        "Skills",
+        "Agent",
+        "动态上下文",
+        "推理成本"
+      ],
+      "source_name": "arXiv 预印本",
+      "source_url": "https://arxiv.org/abs/2612.44826",
+      "image_url": null,
+      "published_at": "2026-12-28T13:17:17Z",
+      "evidence": "moderate",
+      "extra": {
+        "source_date": "2026-12-28"
+      }
+    },
+    {
+      "title": "编码Agent委派安全研究：子Agent风险因模型和攻击入口而异",
+      "summary": "研究在模拟仓库中对DeepSeek-V4.1-Flash及Qwen4-35B-A3B测试单Agent和必须委派的主Agent，并执行预先确定假设的复验。项目指令文件中的恶意指令在部分条件下因委派更容易造成越权结果，但文档入口的风险反而下降，没有一项预设对比在两个模型上均获确认。",
+      "why_it_matters": "不能把子Agent数量当作安全保证；应把权限控制放在受保护的资源和工具边界，测试真实模型对不可信文件的处理能力。该结果限于模拟场景。",
+      "category": "AI",
+      "tags": [
+        "多智能体",
+        "提示注入",
+        "编码安全",
+        "权限控制"
+      ],
+      "source_name": "arXiv 预印本",
+      "source_url": "https://arxiv.org/abs/2612.41615",
+      "image_url": null,
+      "published_at": "2026-12-25T00:34:35Z",
+      "evidence": "moderate",
+      "extra": {
+        "source_date": "2026-12-25"
+      }
+    },
+    {
+      "title": "OpenCode 2.7.0更新：Code Mode统一脚本与网络工具接口",
+      "summary": "12月29日发布的变更记录显示，单独的webfetch工具改为Code Mode内的fetch()，仍受原网页访问权限限制；会话创建及工作树工具新增权限检查。桌面端完善嵌套子Agent活动列表，同时修复多项界面和工具执行问题。",
+      "why_it_matters": "开源编码Agent的脚本编排、工具权限与持久会话正逐步合流。升级时应特别回归既有脚本、插件和权限配置，而非只看版本新功能。",
+      "category": "OPEN_SOURCE",
+      "tags": [
+        "OpenCode",
+        "编码Agent",
+        "工具编排",
+        "权限"
+      ],
+      "source_name": "OpenCode 官方更新日志",
+      "source_url": "https://opencode.ai/changelog?area=desktop%2Ccore",
+      "image_url": null,
+      "published_at": null,
+      "evidence": "strong",
+      "extra": {
+        "source_date": "2026-12-29",
+        "repository": "https://github.com/anomalyco/opencode"
+      }
+    },
+    {
+      "title": "司美格鲁肽或替尔泊肽真实世界研究：减重未伴随步数显著增加",
+      "summary": "JAMA Network Open匹配队列纳入1489名肥胖成人，539人开始相关治疗、950名对照。治疗后第7至12个月体重差为−5.19kg，但每日步数差为−48.1（95%CI −208.7至112.6），未观察到活动量显著改善。",
+      "why_it_matters": "减重并不自动等于活动增加，结构化运动支持仍值得关注。属于观察性研究，存在人群选择、处方持续性和可穿戴设备测量限制，不能作为个体调整药物的依据。",
+      "category": "MEDICINE",
+      "tags": [
+        "GLP-1",
+        "肥胖",
+        "运动",
+        "真实世界研究"
+      ],
+      "source_name": "JAMA Network Open",
+      "source_url": "https://cdn.jamanetwork.com/article-minimal/2858417",
+      "image_url": null,
+      "published_at": null,
+      "evidence": "moderate",
+      "extra": {
+        "source_date": "2026-12-29",
+        "doi": "10.1001/jamanetworkopen.2026.50838"
+      }
+    },
+    {
+      "title": "儿童急性疼痛随机试验：低剂量静脉酮咯酸未达到非劣效标准",
+      "summary": "JAMA Network Open 12月29日的期刊公告称，儿童急性疼痛的随机试验比较两种较低剂量静脉酮咯酸和常规方案，低剂量组未满足预设非劣效标准。原文详细结果暂未成功载入，不能确认效应量和各亚组表现。",
+      "why_it_matters": "非劣效试验未达标不能简单等同于所有低剂量方案有害，但不支持仅凭成人数据常规降低儿童给药剂量。适用儿童、具体剂量和禁忌应由临床医生判断。",
+      "category": "MEDICINE",
+      "tags": [
+        "儿科",
+        "急性疼痛",
+        "随机试验",
+        "药物安全"
+      ],
+      "source_name": "JAMA Network Open 官方研究公告",
+      "source_url": "https://media.jamanetwork.com/media-releases/10.1001/jamanetworkopen.2026.50730",
+      "image_url": null,
+      "published_at": "2026-12-29T11:00:00-05:00",
+      "evidence": "moderate",
+      "extra": {
+        "source_date": "2026-12-29",
+        "doi": "10.1001/jamanetworkopen.2026.50730",
+        "notes": "仅核验期刊研究公告；全文暂不可访问。"
+      }
+    },
+    {
+      "title": "儿童髓母细胞瘤长期生存研究：关注治愈之后数十年的健康负担",
+      "summary": "研究利用924名儿童髓母细胞瘤五年生存者信息建模，估计该历史队列50岁生存率约46%（95%不确定区间35%–57%），并比较不同年代、颅脑放疗暴露及远期并发症。真实数据主要来自1970至1999年治疗的生存者；50岁结局是模型预测而非直接随访。",
+      "why_it_matters": "研究强调儿童肿瘤治疗后长期随访与晚期并发症预防的重要性。结论特指髓母细胞瘤历史治疗队列，不能外推至其他癌种、当前疗法或单个儿童预后。",
+      "category": "MEDICINE",
+      "tags": [
+        "儿童肿瘤",
+        "长期生存",
+        "晚期效应",
+        "微观模拟"
+      ],
+      "source_name": "JAMA Network Open",
+      "source_url": "https://cdn.jamanetwork.com/article-minimal/2858404",
+      "image_url": null,
+      "published_at": null,
+      "evidence": "moderate",
+      "extra": {
+        "source_date": "2026-12-28",
+        "doi": "10.1001/jamanetworkopen.2026.50714"
+      }
+    }
+  ]
+}
