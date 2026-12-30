@@ -1,0 +1,363 @@
+{
+  "schema_version": 1,
+  "channel": "trending",
+  "date": "2026-12-30",
+  "generated_at": "2026-12-30T00:04:41.466Z",
+  "title": "Daily Trending Projects",
+  "summary": "今日热门项目聚焦开源GPU创作引擎、超小型端侧语音、编码Agent的视觉质量审计和本地工作流工具。Show HN出现多项有意思的早期工程实验，包括视频片段验证、GPU编译器、对话归档和浏览器Kubernetes；不将少量投票误报为成熟爆款。保留两个具有真实持续上榜信号的项目，其余为本周日报尚未推荐的方向。",
+  "top_picks": [
+    "shinyobjectz/raea",
+    "kantiai/kanti-tts",
+    "pbakaus/impeccable"
+  ],
+  "items": [
+    {
+      "title": "shinyobjectz/raea",
+      "summary": "Render Anything Engine：以React/TypeScript表达视频、动态图形、3D及游戏，由Rust/Bevy引擎调用本机GPU渲染，提供CLI和面向编码Agent的技能。",
+      "why_it_matters": "适合探索把镜头、时间线与交互动效变成可复用代码，尤其是需要在本地反复迭代的创作项目。作者明确提示处于实验发布阶段，Linux/Windows仍可能不稳定。",
+      "category": "CREATIVE",
+      "tags": [
+        "视频",
+        "3D",
+        "GPU渲染",
+        "Agent"
+      ],
+      "source_name": "GitHub",
+      "source_url": "https://github.com/shinyobjectz/raea",
+      "image_url": null,
+      "published_at": null,
+      "evidence": null,
+      "extra": {
+        "repo": "shinyobjectz/raea",
+        "github_stars": 7747,
+        "stars_growth": "+295（Trending 今日）",
+        "trend_signal": "GitHub Trending当日榜第5，新增295星；官方README有代码式合成与跨平台说明。",
+        "language": "TypeScript",
+        "official_url": "https://raea.io/",
+        "recommendation_type": "new_discovery",
+        "last_recommended_at": null,
+        "repeat_reason": null,
+        "trend_evidence_url": "https://github.com/trending"
+      }
+    },
+    {
+      "title": "kantiai/kanti-tts",
+      "summary": "Kanti Tiny是包含语音模型、字典、规则和C99引擎的254KB英语端侧TTS，支持24kHz输出和浏览器本地试用。",
+      "why_it_matters": "非常适合小型嵌入式设备、低资源语音提示及离线实验。ESP32-C3实测合成仍慢于实时约6倍，目前仅单一英语音色，不是高自然度多语言配音替代品。",
+      "category": "AI",
+      "tags": [
+        "TTS",
+        "嵌入式",
+        "离线",
+        "WebAssembly"
+      ],
+      "source_name": "GitHub",
+      "source_url": "https://github.com/kantiai/kanti-tts",
+      "image_url": null,
+      "published_at": null,
+      "evidence": null,
+      "extra": {
+        "repo": "kantiai/kanti-tts",
+        "github_stars": 137,
+        "stars_growth": null,
+        "trend_signal": "Show HN 快照211票、77条评论；仓库137星，强社区试用信号。",
+        "language": "C",
+        "official_url": "https://kantiai.com/",
+        "recommendation_type": "new_discovery",
+        "last_recommended_at": null,
+        "repeat_reason": null,
+        "trend_evidence_url": "https://news.ycombinator.com/item?id=51104266"
+      }
+    },
+    {
+      "title": "pbakaus/impeccable",
+      "summary": "面向编码Agent的UI设计技能集合，可对界面进行设计批评、质量审查和精修，并支持Codex CLI、Claude Code等工具。",
+      "why_it_matters": "不是再塞一套万能模板，适合把设计评审流程放进现有项目，检查视觉层级、布局和常见AI生成界面问题。应按项目设计语言适配，不盲目执行全部建议。",
+      "category": "SKILLS",
+      "tags": [
+        "UI",
+        "设计审计",
+        "Codex",
+        "前端"
+      ],
+      "source_name": "GitHub",
+      "source_url": "https://github.com/pbakaus/impeccable",
+      "image_url": null,
+      "published_at": null,
+      "evidence": null,
+      "extra": {
+        "repo": "pbakaus/impeccable",
+        "github_stars": 132986,
+        "stars_growth": "+561（Trending 今日）",
+        "trend_signal": "GitHub Trending当日榜新增561星；官方列出多个编码Agent兼容。",
+        "language": "Rust",
+        "official_url": "https://impeccable.style/",
+        "recommendation_type": "new_discovery",
+        "last_recommended_at": null,
+        "repeat_reason": null,
+        "trend_evidence_url": "https://github.com/trending"
+      }
+    },
+    {
+      "title": "jadeqwang/proofsheet",
+      "summary": "开源Agent视频编辑工具箱：从节奏/字幕时间、3D分镜参考、图像和视频模型协作，到画面质量检查、候选片段评审页面。",
+      "why_it_matters": "有价值的不只是自动生成视频，而是把难镜头、停帧、口型漂移和剪辑决策变成可验证步骤。为现有自有素材剪辑提供流程参考；部分生成步骤依赖外部模型及其费用。",
+      "category": "CREATIVE",
+      "tags": [
+        "视频编辑",
+        "分镜",
+        "质量检查",
+        "Agent"
+      ],
+      "source_name": "GitHub",
+      "source_url": "https://github.com/jadeqwang/proofsheet",
+      "image_url": null,
+      "published_at": null,
+      "evidence": null,
+      "extra": {
+        "repo": "jadeqwang/proofsheet",
+        "github_stars": 3,
+        "stars_growth": null,
+        "trend_signal": "Show HN 5票、仓库3星，尚属早期试用项目，凭工作流创意入选。",
+        "language": null,
+        "official_url": "https://proofsheet.cc/",
+        "recommendation_type": "new_discovery",
+        "last_recommended_at": null,
+        "repeat_reason": null,
+        "trend_evidence_url": "https://news.ycombinator.com/item?id=51109091"
+      }
+    },
+    {
+      "title": "kklemon/gpucc",
+      "summary": "实验性C99/GNU-C编译器将从预处理、语法分析、IR到x86-64机器码与ELF目标文件生成的流程放在NVIDIA GPU。",
+      "why_it_matters": "展示传统串行编译器工作如何映射到大规模并行硬件。更适合阅读架构和做小规模实验，不能把项目自报基准等同于生产替代GCC/Clang的可用性。",
+      "category": "DEV_TOOLS",
+      "tags": [
+        "CUDA",
+        "编译器",
+        "C",
+        "GPU"
+      ],
+      "source_name": "GitHub",
+      "source_url": "https://github.com/kklemon/gpucc",
+      "image_url": null,
+      "published_at": null,
+      "evidence": null,
+      "extra": {
+        "repo": "kklemon/gpucc",
+        "github_stars": 604,
+        "stars_growth": null,
+        "trend_signal": "Show HN 107票、61条评论，原仓库604星，技术讨论明显。",
+        "language": "CUDA",
+        "official_url": "https://github.com/kklemon/gpucc",
+        "recommendation_type": "new_discovery",
+        "last_recommended_at": null,
+        "repeat_reason": null,
+        "trend_evidence_url": "https://news.ycombinator.com/item?id=51079151"
+      }
+    },
+    {
+      "title": "ameesme/fiche",
+      "summary": "自托管AI聊天与编码Agent会话归档工具，支持多种导出格式，采用Python标准库、SQLite全文搜索和原生JavaScript。",
+      "why_it_matters": "对经常横跨ChatGPT、Codex等工具的人有实际价值：统一全文搜索而不是依赖客户端逐个打开。仓库刚发布且无登录机制，仅适合本机或受控私网，用脱敏样例验证导入。",
+      "category": "PRODUCTIVITY",
+      "tags": [
+        "会话归档",
+        "SQLite",
+        "全文搜索",
+        "本地"
+      ],
+      "source_name": "GitHub",
+      "source_url": "https://github.com/ameesme/fiche",
+      "image_url": null,
+      "published_at": null,
+      "evidence": null,
+      "extra": {
+        "repo": "ameesme/fiche",
+        "github_stars": 0,
+        "stars_growth": null,
+        "trend_signal": "Show HN 3票、1条评论，官方仓库0星；属于早期值得观察而非已爆发。",
+        "language": null,
+        "official_url": "https://github.com/ameesme/fiche",
+        "recommendation_type": "new_discovery",
+        "last_recommended_at": null,
+        "repeat_reason": null,
+        "trend_evidence_url": "https://news.ycombinator.com/item?id=51108949"
+      }
+    },
+    {
+      "title": "michidk/browsernetes",
+      "summary": "WebAssembly Kubernetes沙盒：浏览器标签页内运行Linux节点和k3s，可增加工作节点、部署工作负载，并通过关闭节点观察故障。",
+      "why_it_matters": "不搭建整套虚拟机就能演示调度、节点故障等概念，适合培训和验证浏览器端系统工程思路；不等于生产级Kubernetes运行环境。",
+      "category": "DEV_TOOLS",
+      "tags": [
+        "Kubernetes",
+        "WASM",
+        "模拟",
+        "浏览器"
+      ],
+      "source_name": "GitHub",
+      "source_url": "https://github.com/michidk/browsernetes",
+      "image_url": null,
+      "published_at": null,
+      "evidence": null,
+      "extra": {
+        "repo": "michidk/browsernetes",
+        "github_stars": 2,
+        "stars_growth": null,
+        "trend_signal": "Show HN 4票、仓库2星，技术新颖但仍为实验性质。",
+        "language": null,
+        "official_url": "https://github.com/michidk/browsernetes",
+        "recommendation_type": "new_discovery",
+        "last_recommended_at": null,
+        "repeat_reason": null,
+        "trend_evidence_url": "https://news.ycombinator.com/item?id=51104627"
+      }
+    },
+    {
+      "title": "moglearn/pronunciada",
+      "summary": "可本地部署的31MB发音评分模型，覆盖35种语言，可结合录音和对照文本对音素、单词与句子进行评分。",
+      "why_it_matters": "有潜力用于离线语言学习和口语反馈，减少上传录音的需要。项目自报准确率与运行速度应在不同口音、年龄及设备上独立验证，尤其不宜把成人基准直接用于儿童发音诊断。",
+      "category": "AI",
+      "tags": [
+        "语音",
+        "发音评测",
+        "ONNX",
+        "离线"
+      ],
+      "source_name": "GitHub",
+      "source_url": "https://github.com/moglearn/pronunciada",
+      "image_url": null,
+      "published_at": null,
+      "evidence": null,
+      "extra": {
+        "repo": "moglearn/pronunciada",
+        "github_stars": 112,
+        "stars_growth": null,
+        "trend_signal": "Show HN 3票、1条评论，官方仓库112星；主要基于端侧多语种实际价值入选。",
+        "language": null,
+        "official_url": "https://pronunciada.dev/",
+        "recommendation_type": "new_discovery",
+        "last_recommended_at": null,
+        "repeat_reason": null,
+        "trend_evidence_url": "https://news.ycombinator.com/item?id=51105902"
+      }
+    },
+    {
+      "title": "Melbourne Now",
+      "summary": "免费浏览器三维城市地图，使用公开交通、地形和建筑数据展示墨尔本实时有轨电车、火车、巴士，并提供车辆跟随与街道视角。",
+      "why_it_matters": "把开放数据与三维叙事结合得很直观，可借鉴到数字孪生、展览和空间交互项目。它是在线演示产品，未确认源代码开放，不应标成开源。",
+      "category": "CREATIVE",
+      "tags": [
+        "3D地图",
+        "实时数据",
+        "城市交通",
+        "互动"
+      ],
+      "source_name": "项目官网",
+      "source_url": "https://melb.now/",
+      "image_url": null,
+      "published_at": null,
+      "evidence": null,
+      "extra": {
+        "repo": null,
+        "github_stars": null,
+        "stars_growth": null,
+        "trend_signal": "Show HN 56票、30条评论，具体可交互的公开产品。",
+        "language": null,
+        "official_url": "https://melb.now/",
+        "recommendation_type": "new_discovery",
+        "last_recommended_at": null,
+        "repeat_reason": null,
+        "trend_evidence_url": "https://news.ycombinator.com/item?id=51099219"
+      }
+    },
+    {
+      "title": "infiniflow/ragflow",
+      "summary": "Agent原生知识检索系统，支持复杂文档解析、知识编译、结构化产物和多步证据检索，已于11月6日发布1.0.0。",
+      "why_it_matters": "比简单向量检索更值得研究的是文档如何组织成可复用知识结构，尤其Wiki、索引、时间线和技能；私有环境落地需要另测资源、架构与依赖。",
+      "category": "AI",
+      "tags": [
+        "RAG",
+        "知识库",
+        "文档解析",
+        "Agent"
+      ],
+      "source_name": "GitHub",
+      "source_url": "https://github.com/infiniflow/ragflow",
+      "image_url": null,
+      "published_at": null,
+      "evidence": null,
+      "extra": {
+        "repo": "infiniflow/ragflow",
+        "github_stars": 96653,
+        "stars_growth": "+280（Trending 今日）",
+        "trend_signal": "GitHub Trending当日榜新增280星，成熟项目重新受到关注；不冒称今日发布新版本。",
+        "language": "Go",
+        "official_url": "https://ragflow.io/",
+        "recommendation_type": "new_discovery",
+        "last_recommended_at": null,
+        "repeat_reason": null,
+        "trend_evidence_url": "https://github.com/trending"
+      }
+    },
+    {
+      "title": "mattpocock/skills",
+      "summary": "强调真实工程实践的可组合Agent技能库，包括测试驱动、问题诊断、需求规格和架构改进。",
+      "why_it_matters": "技能可以小步引入现有研发流程，以验证反馈替代长篇通用约束，适合复核其中可移植的工程方法。",
+      "category": "SKILLS",
+      "tags": [
+        "TDD",
+        "调试",
+        "需求",
+        "架构"
+      ],
+      "source_name": "GitHub",
+      "source_url": "https://github.com/mattpocock/skills",
+      "image_url": null,
+      "published_at": null,
+      "evidence": null,
+      "extra": {
+        "repo": "mattpocock/skills",
+        "github_stars": 360760,
+        "stars_growth": "+1134（Trending 今日）",
+        "trend_signal": "GitHub Trending当日榜新增1134星；源码README明确列出TDD、诊断与架构技能。",
+        "language": "Shell",
+        "official_url": "https://github.com/mattpocock/skills",
+        "recommendation_type": "repeat_trending",
+        "last_recommended_at": "2026-12-28",
+        "repeat_reason": "持续强势上榜；本次重点在测试反馈与分阶段诊断，不重复泛泛推荐整体技能库。",
+        "trend_evidence_url": "https://github.com/trending"
+      }
+    },
+    {
+      "title": "0x0funky/agent-sprite-forge",
+      "summary": "从文本需求生成二维游戏角色、动作、地图及浏览器可玩游戏的Agent技能。",
+      "why_it_matters": "持续热度值得观察，同时可在原创桌面宠物、2D动画的合法素材中探索其动作序列与浏览器预览流程，注意生成资产的授权和一致性。",
+      "category": "CREATIVE",
+      "tags": [
+        "游戏美术",
+        "Sprite",
+        "动画",
+        "Agent"
+      ],
+      "source_name": "GitHub",
+      "source_url": "https://github.com/0x0funky/agent-sprite-forge",
+      "image_url": null,
+      "published_at": null,
+      "evidence": null,
+      "extra": {
+        "repo": "0x0funky/agent-sprite-forge",
+        "github_stars": 12964,
+        "stars_growth": "+2086（Trending 今日）",
+        "trend_signal": "GitHub Trending当日榜第1、今日新增2086星；较昨日已核实快照10617星持续增长。",
+        "language": "Python",
+        "official_url": "https://github.com/0x0funky/agent-sprite-forge",
+        "recommendation_type": "repeat_trending",
+        "last_recommended_at": "2026-12-29",
+        "repeat_reason": "虽然昨日已选，榜首与显著新增长仍构成持续热度；不把此前已有功能误称为今日更新。",
+        "trend_evidence_url": "https://github.com/trending"
+      }
+    }
+  ]
+}
