@@ -1,0 +1,257 @@
+{
+  "schema_version": 1,
+  "channel": "frontier",
+  "date": "2026-12-31",
+  "generated_at": "2026-12-31T00:04:15.776Z",
+  "title": "每日前沿简报",
+  "summary": "年末模型更新值得关注的是图像反复编辑和本地多模态交互，智能体研究则提醒评价偏差与成本口径不能忽略。临床研究侧聚焦家庭干预、冠脉介入随访和丙肝治疗后的肿瘤风险，均需严格区分主要终点与观察性关联。宏观方面，美联储会议纪要提供紧缩讨论细节；国内人工智能基础立法进入初次审议。",
+  "items": [
+    {
+      "title": "通义千问上线 Qwen-Image-3.5：统一图像生成与编辑",
+      "summary": "12月30日，阿里云模型服务更新列出Qwen-Image-3.5，支持文生图、图像编辑和最多10张参考图，并支持区域选择等交互。厂商侧称推理速度与连续编辑一致性有所改善。",
+      "why_it_matters": "连续迭代的视觉创作更关心保留主体身份与局部细节；这些仍需用实际素材测试，而非仅依据发布演示。",
+      "category": "AI",
+      "tags": [
+        "图像生成",
+        "图像编辑",
+        "Qwen"
+      ],
+      "source_name": "阿里云百炼",
+      "source_url": "https://www.alibabacloud.com/help/en/model-studio/newly-released-models",
+      "image_url": null,
+      "published_at": null,
+      "evidence": "strong",
+      "extra": {
+        "source_date": "2026-12-30"
+      }
+    },
+    {
+      "title": "MiniCPM-o 5.5 开放权重并发布桌面本地运行入口",
+      "summary": "OpenBMB于12月29日公开MiniCPM-o 5.5权重，30日发布Apple Silicon Mac的一键本地运行入口。项目推荐32GB统一内存运行指定量化版本，模型支持持续视听输入与实时交互。",
+      "why_it_matters": "适合观察本地多模态助理是否能减少网络依赖；推荐硬件规格不代表所有设备或场景均达到同等性能。",
+      "category": "OPEN_SOURCE",
+      "tags": [
+        "OpenBMB",
+        "多模态",
+        "本地模型"
+      ],
+      "source_name": "OpenBMB CPM-o Desktop",
+      "source_url": "https://github.com/OpenBMB/CPM-o-Desktop",
+      "image_url": null,
+      "published_at": null,
+      "evidence": "strong",
+      "extra": {
+        "source_date": "2026-12-30"
+      }
+    },
+    {
+      "title": "批量LLM评审的分数会受到其他候选文本长度影响",
+      "summary": "香港理工大学相关研究发现，待评文本逐字相同，但同一批次内其他答案变长时，其绝对评分会下降。论文在五个模型家族的11个评审模型和四个公开数据集上测试这种偏差，并报告RewardBench结果排序会变化。",
+      "why_it_matters": "多个候选共用上下文虽节省成本，但会引入跨候选污染；应将分数稳定性作为评价质量的一部分。",
+      "category": "AI",
+      "tags": [
+        "LLM评审",
+        "评测偏差",
+        "基准"
+      ],
+      "source_name": "arXiv",
+      "source_url": "https://arxiv.org/abs/2612.42635",
+      "image_url": null,
+      "published_at": "2026-12-26T08:33:40Z",
+      "evidence": "moderate",
+      "extra": {
+        "source_date": "2026-12-26"
+      }
+    },
+    {
+      "title": "RAG与Agent记忆评测需要同预算、核答案和测无检索基线",
+      "summary": "ProvGauge论文提出检查无检索能否答题、评分误差与相同预算对照。作者报告在LoCoMo部分样本中，是否将构建记忆的token算入预算可以改变相对排名；答案审核仍可能出现大量误报。",
+      "why_it_matters": "企业知识库不应只看单一准确率，还应标明构建、存储、查询的成本和评测答案质量。",
+      "category": "AI",
+      "tags": [
+        "RAG",
+        "记忆",
+        "公平评测"
+      ],
+      "source_name": "arXiv",
+      "source_url": "https://arxiv.org/abs/2612.43880",
+      "image_url": null,
+      "published_at": "2026-12-27T19:00:09Z",
+      "evidence": "moderate",
+      "extra": {
+        "source_date": "2026-12-27"
+      }
+    },
+    {
+      "title": "智能体成本研究：本地优先的收益取决于失败可见性和硬件所有权",
+      "summary": "斯坦福相关预印本对18个模型层级测量完成任务的费用与能耗，比较本地优先与多个替代策略。在TerminalBench V2.1，作者报告75.1%的任务保留在笔记本端且成功率为86.3%，但GAIA和Terminal-Bench 4.0未重现同样优势。",
+      "why_it_matters": "对企业选型，需把失败是否可检测、设备自有还是租用、以及完成任务的综合费用列入比较；作者实验并非普适成本承诺。",
+      "category": "AI",
+      "tags": [
+        "本地推理",
+        "成本评估",
+        "Agent"
+      ],
+      "source_name": "arXiv",
+      "source_url": "https://arxiv.org/abs/2612.42955",
+      "image_url": null,
+      "published_at": "2026-12-26T17:47:36Z",
+      "evidence": "moderate",
+      "extra": {
+        "source_date": "2026-12-26"
+      }
+    },
+    {
+      "title": "家庭干预试验：精神病高风险青年主要阳性症状终点未改善更多",
+      "summary": "七中心随机试验纳入198名12—25岁精神病临床高风险青年。六个月家庭干预未比强化常规照护多改善阳性症状，但阴性症状和心理社会功能的次要结果较好；随访保留率也需要纳入判断。",
+      "why_it_matters": "主要终点阴性与次要结果有改善可以同时成立，后者不能被表述为预防精神病发作已获证实。",
+      "category": "MEDICINE",
+      "tags": [
+        "精神医学",
+        "随机试验",
+        "家庭干预"
+      ],
+      "source_name": "JAMA Psychiatry",
+      "source_url": "https://jamanetwork.com/journals/jamapsychiatry/fullarticle/2858337",
+      "image_url": null,
+      "published_at": null,
+      "evidence": "strong",
+      "extra": {
+        "source_date": "2026-12-30"
+      }
+    },
+    {
+      "title": "FLAVOUR II 两年随访：造影衍生FFR与血管内超声指导PCI临床结局无显著差异",
+      "summary": "这项随机试验的预设二次分析涵盖1839人，造影衍生FFR组与IVUS组的两年主要终点发生率分别为12.7%和12.0%（HR 1.06，95% CI 0.82–1.38）。前组累积接受血运重建的比例较低。",
+      "why_it_matters": "差异未达显著并不证明两种方法在任何患者中等效；还需结合手术适应证、病变特点及操作条件。",
+      "category": "MEDICINE",
+      "tags": [
+        "冠心病",
+        "随机试验",
+        "PCI"
+      ],
+      "source_name": "JAMA Cardiology",
+      "source_url": "https://jamanetwork.com/journals/jamacardiology/fullarticle/2858515",
+      "image_url": null,
+      "published_at": null,
+      "evidence": "strong",
+      "extra": {
+        "source_date": "2026-12-30"
+      }
+    },
+    {
+      "title": "丙肝直接抗病毒治疗与较低胰腺癌风险相关",
+      "summary": "JAMA Oncology队列研究纳入178579名慢性丙肝患者，分析1094例新发胰腺导管腺癌；调整混杂因素后，接受直接抗病毒治疗者的相对风险低约16%。样本大部分为男性。",
+      "why_it_matters": "相对风险与绝对风险并不相同；观察性关联不能证实药物具有预防胰腺癌的直接作用，也不应改变药品适应证。",
+      "category": "MEDICINE",
+      "tags": [
+        "慢性丙肝",
+        "癌症风险",
+        "队列研究"
+      ],
+      "source_name": "JAMA Oncology",
+      "source_url": "https://doi.org/10.1001/jamaoncol.2026.5513",
+      "image_url": null,
+      "published_at": null,
+      "evidence": "moderate",
+      "extra": {
+        "source_date": "2026-12-30"
+      }
+    },
+    {
+      "title": "美联储公布12月会议纪要：多数与会者认为基线情况下仍需加息",
+      "summary": "12月30日发布的FOMC纪要显示，12月8日至9日会议全体委员同意将政策利率目标区间提高25个基点至4%—4.25%。几乎所有与会者认为，若各自基线前景成立，后续进一步提高区间很可能合适。",
+      "why_it_matters": "这是对既往会议时点的记录，并非预先承诺下一次加息；应结合后续通胀数据和就业变化观察。",
+      "category": "MACRO",
+      "tags": [
+        "美联储",
+        "利率",
+        "通胀"
+      ],
+      "source_name": "Federal Reserve",
+      "source_url": "https://www.federalreserve.gov/monetarypolicy/fomcminutes20261209.htm",
+      "image_url": null,
+      "published_at": null,
+      "evidence": "strong",
+      "extra": {
+        "source_date": "2026-12-30"
+      }
+    },
+    {
+      "title": "日本内阁府12月经济报告维持温和复苏判断",
+      "summary": "报告称日本经济整体正在温和复苏，工业生产总体回升，并提示外部局势及金融资本市场波动风险。预期就业收入改善与政策效果有助于支撑复苏。",
+      "why_it_matters": "经济复苏程度和通胀压力可能并不同步；政府经济判断也不等于央行下一次的利率决策。",
+      "category": "MACRO",
+      "tags": [
+        "日本",
+        "宏观经济",
+        "内阁府"
+      ],
+      "source_name": "日本内阁府",
+      "source_url": "https://www5.cao.go.jp/keizai3/getsurei-e/2026dec.html",
+      "image_url": null,
+      "published_at": null,
+      "evidence": "strong",
+      "extra": {
+        "source_date": "2026-12-30"
+      }
+    },
+    {
+      "title": "人工智能法草案提请全国人大常委会初次审议",
+      "summary": "12月28日，全国人大常委会会议初次审议人工智能法草案。新华社通报草案共6章81条，涵盖产业促进、治理及国际合作，提出分级分类治理机制及针对关键人工智能的特别规定。",
+      "why_it_matters": "对技术和合规团队，这意味着基础性立法进入审议阶段；草案尚非现行法律，具体义务以后续正式文本为准。",
+      "category": "CHINA",
+      "tags": [
+        "人工智能法",
+        "AI治理",
+        "立法"
+      ],
+      "source_name": "数字中国建设峰会（新华社）",
+      "source_url": "https://www.digitalchina.gov.cn/2026/xwzx/szkx/202612/t20261228_5409280.htm",
+      "image_url": null,
+      "published_at": null,
+      "evidence": "strong",
+      "extra": {
+        "source_date": "2026-12-28"
+      }
+    },
+    {
+      "title": "银河系外侧分子气体盘比内侧明显增厚",
+      "summary": "紫金山天文台团队依托“银河画卷”巡天，对银心距离约2—20千秒差距内43202个分子云统计分析。研究报告外盘气体层增厚，而分子云的视线速度弥散未随距离系统性增大。",
+      "why_it_matters": "该观测为银河系质量与星际介质的力学模型提供约束；磁场等非热因素只是可能解释，并非本次直接验证。",
+      "category": "TECH",
+      "tags": [
+        "天文",
+        "银河系",
+        "巡天"
+      ],
+      "source_name": "中国科学院紫金山天文台",
+      "source_url": "https://www.cas.cn/syky/202612/t20261229_5127550.shtml",
+      "image_url": null,
+      "published_at": null,
+      "evidence": "strong",
+      "extra": {
+        "source_date": "2026-12-30"
+      }
+    },
+    {
+      "title": "卫星观测追踪青藏高原夏季深对流系统的生命史",
+      "summary": "中科院团队利用2022—2024年夏季卫星与再分析数据识别并追踪5277个高原深对流系统。研究发现近半数系统持续不足两小时，且系统合并的持续时长与组织化程度相关。",
+      "why_it_matters": "可帮助理解复杂地形下局地暴雨和雷暴预警的难点；样本限定于特定区域和夏季。",
+      "category": "TECH",
+      "tags": [
+        "天气",
+        "青藏高原",
+        "卫星观测"
+      ],
+      "source_name": "中国科学院青藏高原研究所",
+      "source_url": "https://www.cas.cn/syky/202612/t20261228_5127468.shtml",
+      "image_url": null,
+      "published_at": null,
+      "evidence": "strong",
+      "extra": {
+        "source_date": "2026-12-30"
+      }
+    }
+  ]
+}
