@@ -1,0 +1,391 @@
+{
+  "schema_version": 1,
+  "channel": "trending",
+  "date": "2026-12-31",
+  "generated_at": "2026-12-31T00:03:16.125Z",
+  "title": "Daily Trending Projects",
+  "summary": "跨年热门项目呈现三条主线：本地语音与远程桌面、编码 Agent 的重构证明和组件复用、结构化可视化与创意资产。成熟项目持续增长，Show HN 上多项技术新颖但传播仍早期；优先关注 VoxCPM、Strict、Refactory 的具体使用边界和证据，避免只按榜单热度排序。",
+  "top_picks": [
+    "OpenBMB/VoxCPM",
+    "Strict",
+    "Refactory"
+  ],
+  "items": [
+    {
+      "title": "OpenBMB/VoxCPM",
+      "summary": "无离散语音 tokenizer 的开源多语种语音合成，VoxCPM2 支持 30 种语言、48kHz 输出、声音设计以及经授权的参考音频克隆。",
+      "why_it_matters": "对本地配音和视频旁白很实用；官方提供 llama.cpp-omni 的 Metal/CPU/GPU 路径，M4 Pro 自报 RTF 约1.76，M1 不应直接套用该指标。",
+      "category": "语音与创作",
+      "tags": [
+        "TTS",
+        "本地推理",
+        "多语种",
+        "Metal"
+      ],
+      "source_name": "GitHub",
+      "source_url": "https://github.com/OpenBMB/VoxCPM",
+      "image_url": null,
+      "published_at": null,
+      "evidence": "strong",
+      "extra": {
+        "repo": "OpenBMB/VoxCPM",
+        "github_stars": 46671,
+        "stars_growth": "+487（Trending 今日）",
+        "trend_signal": "GitHub Trending 第4、今日新增487星。VoxCPM2 和端侧 GGUF 方案均见官方文档。",
+        "language": "Python",
+        "official_url": "https://github.com/OpenBMB/VoxCPM",
+        "recommendation_type": "new_discovery",
+        "last_recommended_at": null,
+        "repeat_reason": null,
+        "trend_evidence_url": "https://github.com/trending"
+      }
+    },
+    {
+      "title": "Strict",
+      "summary": "面向 Apple Silicon 的 Tailscale 点对点远程桌面，用 ScreenCaptureKit 和 VideoToolbox 传输图像与声音，提供浏览器查看方式。",
+      "why_it_matters": "适合远程查看家中 Mac 或无头 Mac mini；官方说明 macOS 26+ 才满足双 Mac 原生方案要求，锁屏与 FileVault 启动阶段不可依靠它，不能直接替代系统屏幕共享。",
+      "category": "Mac 工具",
+      "tags": [
+        "macOS",
+        "远程桌面",
+        "Tailscale",
+        "HEVC"
+      ],
+      "source_name": "项目官网",
+      "source_url": "https://strict.ai/blog/peer-to-peer-mac-screen-sharing",
+      "image_url": null,
+      "published_at": null,
+      "evidence": "moderate",
+      "extra": {
+        "repo": null,
+        "github_stars": null,
+        "stars_growth": null,
+        "trend_signal": "Show HN榜 47票、24条评论；作者12月28日发布编码延迟与限制说明；不是实际独立性能测评。",
+        "language": null,
+        "official_url": "https://strict.ai/",
+        "recommendation_type": "new_discovery",
+        "last_recommended_at": null,
+        "repeat_reason": null,
+        "trend_evidence_url": "https://news.ycombinator.com/item?id=51122864"
+      }
+    },
+    {
+      "title": "Refactory",
+      "summary": "通过静态扫描定位 TypeScript 高复杂度函数，生成小范围简化 PR，对可抽取的纯逻辑使用 Lean 4 验证前后语义等价。",
+      "why_it_matters": "比单纯降低复杂度更值得关注的是将形式化证明与回归测试结合；实际 Recharts PR #8921 在12月30日合并，但 I/O、异步和框架层仍需要编译与测试，不代表整个系统被证明正确。",
+      "category": "代码质量",
+      "tags": [
+        "TypeScript",
+        "Lean4",
+        "重构",
+        "形式验证"
+      ],
+      "source_name": "项目官网",
+      "source_url": "https://refactory.uriv.me/",
+      "image_url": null,
+      "published_at": null,
+      "evidence": "moderate",
+      "extra": {
+        "repo": null,
+        "github_stars": null,
+        "stars_growth": null,
+        "trend_signal": "Show HN新帖仅2票，传播早期；独立核实已合并案例 https://github.com/recharts/recharts/pull/8921。",
+        "language": null,
+        "official_url": "https://refactory.uriv.me/",
+        "recommendation_type": "new_discovery",
+        "last_recommended_at": null,
+        "repeat_reason": null,
+        "trend_evidence_url": "https://news.ycombinator.com/item?id=51125453"
+      }
+    },
+    {
+      "title": "mishafyi/OpenDesign-MCP",
+      "summary": "为编码 Agent 提供检索已有 UI 组件并比较候选的 MCP，作者称索引约20万个组件，包括 Web 与 SwiftUI 资源。",
+      "why_it_matters": "不必每次从零造按钮、卡片和交互；有助于快速找成熟视觉参考，使用之前仍应核实每个组件的许可证、依赖和移动端支持。",
+      "category": "AI / UI 开发",
+      "tags": [
+        "MCP",
+        "组件库",
+        "SwiftUI",
+        "前端"
+      ],
+      "source_name": "GitHub",
+      "source_url": "https://github.com/mishafyi/OpenDesign-MCP",
+      "image_url": null,
+      "published_at": null,
+      "evidence": "moderate",
+      "extra": {
+        "repo": "mishafyi/OpenDesign-MCP",
+        "github_stars": 6,
+        "stars_growth": null,
+        "trend_signal": "Show HN 4票、仓库6星；新项目观察，不是已爆发。",
+        "language": null,
+        "official_url": "https://opendesign.myclaudeapp.com/",
+        "recommendation_type": "new_discovery",
+        "last_recommended_at": null,
+        "repeat_reason": null,
+        "trend_evidence_url": "https://news.ycombinator.com/item?id=51123786"
+      }
+    },
+    {
+      "title": "eisbaw/rustc-brr",
+      "summary": "Rust 编译器、Cargo 与构建包装器实验，通过跳过无效重编译及并行优化等方式缩短编译周期。",
+      "why_it_matters": "作者的20核 ARM 测试中，四个工程全量构建约2.3–3.9倍；已有约2.2万项测试对照，但 x86 未测、调试和 Clippy 有限制，适合隔离试验而非替代生产编译器。",
+      "category": "开发者工具",
+      "tags": [
+        "Rust",
+        "编译器",
+        "构建加速",
+        "ARM"
+      ],
+      "source_name": "GitHub",
+      "source_url": "https://github.com/eisbaw/rustc-brr",
+      "image_url": null,
+      "published_at": null,
+      "evidence": "moderate",
+      "extra": {
+        "repo": "eisbaw/rustc-brr",
+        "github_stars": 18,
+        "stars_growth": null,
+        "trend_signal": "Show HN 22票、13条评论；README 有原始 benchmark、方法与已知问题。",
+        "language": null,
+        "official_url": "https://github.com/eisbaw/rustc-brr",
+        "recommendation_type": "new_discovery",
+        "last_recommended_at": null,
+        "repeat_reason": null,
+        "trend_evidence_url": "https://news.ycombinator.com/item?id=51121230"
+      }
+    },
+    {
+      "title": "Windows 3.1 WebAssembly Demo",
+      "summary": "作者用编码模型辅助将 Windows 3.1 体验移植到 WebAssembly，提供浏览器交互演示，声称非传统整机模拟路线。",
+      "why_it_matters": "展示编码模型迁移历史软件的潜力；作者承认仍有缺边、社区指出兼容问题，不能据此认为完整 Win3.1 已可生产使用。",
+      "category": "实验性软件",
+      "tags": [
+        "WebAssembly",
+        "复古计算",
+        "兼容性",
+        "浏览器"
+      ],
+      "source_name": "项目官网",
+      "source_url": "https://john-leitch.github.io/win31.html",
+      "image_url": null,
+      "published_at": null,
+      "evidence": "moderate",
+      "extra": {
+        "repo": null,
+        "github_stars": null,
+        "stars_growth": null,
+        "trend_signal": "Show HN榜281票、120条评论；作者原帖和演示可查，技术完整性未独立验证。",
+        "language": null,
+        "official_url": "https://john-leitch.github.io/win31.html",
+        "recommendation_type": "new_discovery",
+        "last_recommended_at": null,
+        "repeat_reason": null,
+        "trend_evidence_url": "https://news.ycombinator.com/item?id=51104864"
+      }
+    },
+    {
+      "title": "Chip Supply Chain Map",
+      "summary": "交互式半导体贸易流向地图，覆盖2005—2026；按矿物、材料、设备、设计、晶圆、封测和终端七段展示。",
+      "why_it_matters": "是观察跨国芯片依赖的直观入口：地图自报889条流向、74个国家和地区，海关货物流与企业销售口径不同、不可加总，2026按各流向注明的连续12个月计算。",
+      "category": "可视化数据工具",
+      "tags": [
+        "半导体",
+        "数据可视化",
+        "供应链",
+        "交互地图"
+      ],
+      "source_name": "项目官网",
+      "source_url": "https://chipsrc.com/",
+      "image_url": null,
+      "published_at": null,
+      "evidence": "moderate",
+      "extra": {
+        "repo": null,
+        "github_stars": null,
+        "stars_growth": null,
+        "trend_signal": "Show HN 新帖5票；作者公开来源说明并逐流向列原始证据，实用价值高于当前传播量。",
+        "language": null,
+        "official_url": "https://chipsrc.com/",
+        "recommendation_type": "new_discovery",
+        "last_recommended_at": null,
+        "repeat_reason": null,
+        "trend_evidence_url": "https://news.ycombinator.com/item?id=51122498"
+      }
+    },
+    {
+      "title": "mowhry/git-orbit",
+      "summary": "根据公开可见的 GitHub 活跃记录生成动态像素风星球与卫星，支持 GitHub Actions 定期重绘。",
+      "why_it_matters": "比常见贡献热力图更有趣，可用于个人主页与创意数据视图；浏览器预览使用外部贡献API，隐私需自行判断。",
+      "category": "创意工具",
+      "tags": [
+        "GitHub Actions",
+        "像素艺术",
+        "个人主页"
+      ],
+      "source_name": "GitHub",
+      "source_url": "https://github.com/mowhry/git-orbit",
+      "image_url": null,
+      "published_at": null,
+      "evidence": "moderate",
+      "extra": {
+        "repo": "mowhry/git-orbit",
+        "github_stars": 0,
+        "stars_growth": null,
+        "trend_signal": "Show HN 7票、3评论；仓库0星，按创意价值入选而非增长爆发。",
+        "language": null,
+        "official_url": "https://mowhry.github.io/git-orbit/",
+        "recommendation_type": "new_discovery",
+        "last_recommended_at": null,
+        "repeat_reason": null,
+        "trend_evidence_url": "https://news.ycombinator.com/item?id=51120331"
+      }
+    },
+    {
+      "title": "obra/superpowers",
+      "summary": "将需求澄清、设计评审、实现计划、测试驱动及子任务审查整合成可用于多种编码 Agent 的技能方法库。",
+      "why_it_matters": "适合约束长时间自主开发，让任务先有验收目标和计划再写代码；安装前阅读自动调用范围，短任务无须全套流程。",
+      "category": "Agent Skills",
+      "tags": [
+        "Codex",
+        "TDD",
+        "软件工程",
+        "Skills"
+      ],
+      "source_name": "GitHub",
+      "source_url": "https://github.com/obra/superpowers",
+      "image_url": null,
+      "published_at": null,
+      "evidence": "moderate",
+      "extra": {
+        "repo": "obra/superpowers",
+        "github_stars": 346103,
+        "stars_growth": "+580（Trending 今日）",
+        "trend_signal": "GitHub Trending 今日新增580星；文档列出多种编码客户端，明确支持 Codex。",
+        "language": "Shell",
+        "official_url": "https://github.com/obra/superpowers",
+        "recommendation_type": "new_discovery",
+        "last_recommended_at": null,
+        "repeat_reason": null,
+        "trend_evidence_url": "https://github.com/trending"
+      }
+    },
+    {
+      "title": "coreyhaines31/marketingskills",
+      "summary": "以共享产品上下文串联营销研究、SEO、转化、定价、上线策划与分析等 Agent 技能。",
+      "why_it_matters": "为开源产品和个人工具从功能完成走向易理解、有用户反馈的产品提供流程样板；部分数据集成需单独授权。",
+      "category": "Agent Skills",
+      "tags": [
+        "产品",
+        "SEO",
+        "增长",
+        "Skills"
+      ],
+      "source_name": "GitHub",
+      "source_url": "https://github.com/coreyhaines31/marketingskills",
+      "image_url": null,
+      "published_at": null,
+      "evidence": "moderate",
+      "extra": {
+        "repo": "coreyhaines31/marketingskills",
+        "github_stars": 69905,
+        "stars_growth": "+409（Trending 今日）",
+        "trend_signal": "GitHub Trending 当日新增409星，官方列出可交叉引用的技能和上下文入口。",
+        "language": "JavaScript",
+        "official_url": "https://github.com/coreyhaines31/marketingskills",
+        "recommendation_type": "new_discovery",
+        "last_recommended_at": null,
+        "repeat_reason": null,
+        "trend_evidence_url": "https://github.com/trending"
+      }
+    },
+    {
+      "title": "NousResearch/hermes-agent",
+      "summary": "可运行于桌面、终端或服务器的开源个人 Agent，带持久记忆、技能、跨会话搜索、定时任务及消息网关。",
+      "why_it_matters": "长期助理可用它把复杂任务经验沉淀为技能；对照其他助理架构有价值，但需自行选模型服务、审查权限及记忆数据存储。",
+      "category": "AI / Agent",
+      "tags": [
+        "个人助理",
+        "记忆",
+        "定时任务",
+        "MCP"
+      ],
+      "source_name": "GitHub",
+      "source_url": "https://github.com/NousResearch/hermes-agent",
+      "image_url": null,
+      "published_at": null,
+      "evidence": "moderate",
+      "extra": {
+        "repo": "NousResearch/hermes-agent",
+        "github_stars": 278198,
+        "stars_growth": "+779（Trending 今日）",
+        "trend_signal": "GitHub Trending 当日新增779星；官方文档明确技能自改进、持久记忆与调度，非新发布声明。",
+        "language": "Python",
+        "official_url": "https://hermesagent.com/",
+        "recommendation_type": "new_discovery",
+        "last_recommended_at": null,
+        "repeat_reason": null,
+        "trend_evidence_url": "https://github.com/trending"
+      }
+    },
+    {
+      "title": "0x0funky/agent-sprite-forge",
+      "summary": "将 AI 生成图像、关键动作、多方向精灵和场景组合为可编辑的2D游戏资产及浏览器演示。",
+      "why_it_matters": "适合互动故事及2D桌面角色原型；项目和作者展示游戏的授权范围不同，应分别核实素材许可。",
+      "category": "创意开发",
+      "tags": [
+        "Game Assets",
+        "2D",
+        "Codex",
+        "Sprite"
+      ],
+      "source_name": "GitHub",
+      "source_url": "https://github.com/0x0funky/agent-sprite-forge",
+      "image_url": null,
+      "published_at": null,
+      "evidence": "strong",
+      "extra": {
+        "repo": "0x0funky/agent-sprite-forge",
+        "github_stars": 14735,
+        "stars_growth": "+2252（Trending 今日）",
+        "trend_signal": "GitHub Trending 第2、今日新增2252星，昨日快照12964星，继续明显增长。",
+        "language": "Python",
+        "official_url": "https://github.com/0x0funky/agent-sprite-forge",
+        "recommendation_type": "repeat_trending",
+        "last_recommended_at": "2026-12-30",
+        "repeat_reason": "连续上榜，新增长显著，且文档明确展示图层/动作组合与浏览器交互；不误称今天发布新功能。",
+        "trend_evidence_url": "https://github.com/trending"
+      }
+    },
+    {
+      "title": "opendatalab/MinerU",
+      "summary": "将 PDF、扫描件、Office、WPS等复杂文档转换成结构化结果并辅助按页查证。",
+      "why_it_matters": "4.5 Basic 模型包约400MB，作者提供本地 WPS/iWork 转换和离线预览；缺网环境仍需提前准备模型、兼容依赖和运行能力。",
+      "category": "文档工具",
+      "tags": [
+        "OCR",
+        "PDF",
+        "WPS",
+        "本地推理"
+      ],
+      "source_name": "GitHub",
+      "source_url": "https://github.com/opendatalab/MinerU",
+      "image_url": null,
+      "published_at": null,
+      "evidence": "moderate",
+      "extra": {
+        "repo": "opendatalab/MinerU",
+        "github_stars": 89686,
+        "stars_growth": "+487（Trending 今日）",
+        "trend_signal": "GitHub Trending 今日新增487星，较12月29日所记88233星仍增长；官方4.5新增文档类型与较轻解析。",
+        "language": "Python",
+        "official_url": "https://github.com/opendatalab/MinerU",
+        "recommendation_type": "repeat_trending",
+        "last_recommended_at": "2026-12-29",
+        "repeat_reason": "仍具稳定热度；本轮关注 WPS 原生格式和按页引用能力，而非简单重复 OCR。",
+        "trend_evidence_url": "https://github.com/trending"
+      }
+    }
+  ]
+}
