@@ -1,0 +1,305 @@
+{
+  "schema_version": 1,
+  "channel": "frontier",
+  "date": "2027-01-01",
+  "generated_at": "2027-01-01T00:07:00.904Z",
+  "title": "每日前沿简报",
+  "summary": "新年首期最值得关注的是 Agent 研发的可验证性：从 EviMap 反事实复测、自动规划器到元求解器，成果越来越依赖可执行验证与反馈，而非盲目增加生成次数。语音智能体迈向可打断的实时任务执行。中国12月PMI总产出改善但需求偏弱，美国初请小幅回升，中加贸易政策有新的正式调整。医学领域的真实队列与随机试验则提示区分主要终点、相关性和临床落地。",
+  "items": [
+    {
+      "title": "EviMap：智能体自改 Harness 时，不能把偶然成功当成修复",
+      "summary": "研究者复测 OfficeQA 的63个表面修复案例，其中23个在此前尝试中从未通过，但原版 Harness 经每例6次复测平均仍有31.9%的通过率。新的证据地图将任务历史和版本间变化分开，在 OfficeQA 与 BrowseComp-Plus 测试中比 Meta-Harness 基线分别提高6.3和8.6个百分点，AppWorld则相近。",
+      "why_it_matters": "自进化 Agent 的主要陷阱之一是将随机性误当成学习；应在修改前后进行重复测试、保留反例与回归证据，不宜只记录成功经验。",
+      "category": "AI",
+      "tags": [
+        "Agent",
+        "Harness",
+        "回归评测",
+        "自进化"
+      ],
+      "source_name": "arXiv",
+      "source_url": "https://arxiv.org/abs/2612.48915",
+      "image_url": null,
+      "published_at": "2026-12-30T17:25:50Z",
+      "evidence": "moderate",
+      "extra": {
+        "study_type": "预印本，作者实验",
+        "notes": "比较的是每种方法三次搜索的均值，尚无独立复现。"
+      }
+    },
+    {
+      "title": "让通用编码 Agent 从零研究规划器：需要验证，而非只有生成",
+      "summary": "三种人机协作流程分别构建分层任务、最优代价和敏捷经典规划器，耗时76至123个活跃开发小时。作者报告三款规划器在近9000个基准任务上超越此前参考方案；177个最终组件中仅6个引入新思想，自动验证发现了未显式报错的正确性问题。",
+      "why_it_matters": "说明带领域提示、标准评测和可执行验证的工程研究可以显著受益于 Agent；但大量成果仍来自既有方法的重组，而非全自主科学发明。",
+      "category": "AI",
+      "tags": [
+        "自动化科研",
+        "规划算法",
+        "Agent",
+        "验证"
+      ],
+      "source_name": "arXiv",
+      "source_url": "https://arxiv.org/abs/2612.48240",
+      "image_url": null,
+      "published_at": "2026-12-30T11:13:05Z",
+      "evidence": "moderate",
+      "extra": {
+        "study_type": "三个案例的预印本",
+        "notes": "包含人工领域指导、编排和外部大规模验证反馈，不能把总成果归为无人参与。"
+      }
+    },
+    {
+      "title": "阿里云 Qwen-Audio-4 实时语音模型可边交谈边执行任务",
+      "summary": "Model Studio 已列出 Qwen-Audio-4-Live、ASR 及 TTS 系列。其中 Live 采用前台语音模型与后台推理模型协作，支持双向打断、多轮任务修改、取消及待机模式；官方文档列出北京和新加坡区域、最大输入64K。",
+      "why_it_matters": "即时语音助手的竞争从能不能自然对话，转向边听边处理任务、可打断和执行反馈；目前核实的是 API 服务，不能视为开放模型权重。",
+      "category": "AI",
+      "tags": [
+        "Qwen",
+        "语音",
+        "全双工",
+        "Agent"
+      ],
+      "source_name": "阿里云 Model Studio",
+      "source_url": "https://help.aliyun.com/en/model-studio/qwen-audio-4-live",
+      "image_url": null,
+      "published_at": null,
+      "evidence": "strong",
+      "extra": {
+        "notes": "产品文档已核实，准确首次上线时刻未确认；性能为供应商说明。",
+        "related_url": "https://help.aliyun.com/en/model-studio/models"
+      }
+    },
+    {
+      "title": "PAGE：8B GUI 模型用中间进展奖励提升长任务成功率",
+      "summary": "PAGE 将成功轨迹拆成自动提取的检查条件，并用分层优势估计提供跨轨迹和子任务反馈。论文在三个 GUI 长任务场景报告8B模型平均成功率79.3%，较GRPO基线高16个百分点。",
+      "why_it_matters": "长任务的策略训练可能更多受益于可验证的中间进度，而不只是端到端最终奖励；小模型的成本优势值得结合真实桌面任务验证。",
+      "category": "AI",
+      "tags": [
+        "GUI Agent",
+        "强化学习",
+        "小模型",
+        "EMNLP"
+      ],
+      "source_name": "arXiv / EMNLP 2026",
+      "source_url": "https://arxiv.org/abs/2612.48089",
+      "image_url": null,
+      "published_at": "2026-12-30T09:31:40Z",
+      "evidence": "moderate",
+      "extra": {
+        "notes": "新提交arXiv版本；论文已收入EMNLP 2026，非12月30日首次发表。79.3%限于其三类场景。"
+      }
+    },
+    {
+      "title": "材料模拟 Agent 能较准确计算物性，但成本效率仍待提升",
+      "summary": "新研究构建能带和声子频率计算基准，把专业 Skills 与传统工作流引擎提供的可执行配方接入 Agent。作者发现部分材料属性预测精度已经不错，但在前沿材料模拟要求的计算效率上仍有差距。",
+      "why_it_matters": "针对科研场景，应同时验证准确性、资源预算和模拟参数选择，不应以完成任务的表面成功率替代科学质量。",
+      "category": "AI",
+      "tags": [
+        "AI for Science",
+        "材料科学",
+        "Skills",
+        "模拟"
+      ],
+      "source_name": "arXiv",
+      "source_url": "https://arxiv.org/abs/2612.47202",
+      "image_url": null,
+      "published_at": "2026-12-29T12:28:29Z",
+      "evidence": "moderate",
+      "extra": {
+        "notes": "预印本，于12月31日相关arXiv更新榜出现；作者实验尚待独立复现。"
+      }
+    },
+    {
+      "title": "中科院软件所 Yuan-Solver：同一框架报告全解2513个约束问题",
+      "summary": "团队12月25日发布研究成果，12月30日至31日媒体进一步关注。系统将 SAT、PBS、MIP 求解器置于共享算法库，由智能体动态组合算法并从求解历史提取可复用策略；作者在2024—2026竞赛测试集和MIPLIB2017中报告2513个去重实例全部求解。",
+      "why_it_matters": "这类可客观检验的搜索问题是自进化软件研究的高潜力领域，但已知基准上的全解不证明未知问题同样有效，还需比较整个研发预算、运行成本与保持集结果。",
+      "category": "CHINA",
+      "tags": [
+        "AI",
+        "组合优化",
+        "自进化",
+        "中科院"
+      ],
+      "source_name": "中国科学院软件研究所",
+      "source_url": "https://is.cas.cn/xwdt/kyjz/202612/t20261225_8330390.html",
+      "image_url": null,
+      "published_at": null,
+      "evidence": "moderate",
+      "extra": {
+        "publication_date": "2026-12-25",
+        "notes": "本次补收此前未入选成果；项目仓库公布作者测试数据与验证要求，尚不作为独立复现。",
+        "repo_url": "https://github.com/shaowei-cai-group/Yuan-Solver"
+      }
+    },
+    {
+      "title": "215人随机试验：硅胶输尿管支架未显著减轻术后一周疼痛",
+      "summary": "六家中心进行患者盲法随机研究，215名成人接受不同材质支架，194人完成一周评估。两项主要疼痛指标的组间差异均不显著；硅胶组术后第1—3天疼痛、满意度和工作能力的部分次要结果更好。",
+      "why_it_matters": "材料柔软等理论优势不一定转化为明确主要临床获益；次要探索性结果需要独立研究确认，不能直接据此更换治疗方案。",
+      "category": "MEDICINE",
+      "tags": [
+        "随机试验",
+        "泌尿外科",
+        "医疗器械",
+        "循证"
+      ],
+      "source_name": "JAMA Network Open",
+      "source_url": "https://cdn.jamanetwork.com/article-minimal/2858472",
+      "image_url": null,
+      "published_at": null,
+      "evidence": "strong",
+      "extra": {
+        "publication_date": "2026-12-30",
+        "study_type": "多中心随机试验",
+        "doi": "10.1001/jamanetworkopen.2026.50823"
+      }
+    },
+    {
+      "title": "胃食管腺癌精准治疗：CLDN18.2检测率提高，但近半仍未检测",
+      "summary": "来自 Flatiron Health 的回顾性队列纳入9047名至少做过一种生物标志物检测的患者。CLDN18.2检测比例由III期研究发表前的2.9%升至zolbetuximab获FDA批准后的49.8%；同时检测三种标志物者存在多种阳性重叠。",
+      "why_it_matters": "精准肿瘤治疗的成果能否落地还取决于检测覆盖率和时机，并非仅靠新药获批；真实世界观察不证明某种检测策略一定改善生存。",
+      "category": "MEDICINE",
+      "tags": [
+        "肿瘤",
+        "生物标志物",
+        "精准医学",
+        "真实世界研究"
+      ],
+      "source_name": "JAMA Network Open",
+      "source_url": "https://jamanetwork.com/journals/jamanetworkopen/fullarticle/2858469",
+      "image_url": null,
+      "published_at": null,
+      "evidence": "moderate",
+      "extra": {
+        "publication_date": "2026-12-30",
+        "study_type": "回顾性队列",
+        "doi": "10.1001/jamanetworkopen.2026.51161"
+      }
+    },
+    {
+      "title": "两个独立队列：较早绝经可能增强 APOE ε4 与认知下降的关联",
+      "summary": "研究纳入3137名绝经后女性，较早绝经与 APOE ε4 携带者的记忆下降、脑萎缩关联更强；其中一个有病理影像数据的队列也观察到与淀粉样蛋白负担相关的交互作用。总体效应幅度较小。",
+      "why_it_matters": "提示女性认知风险评估可研究遗传和内分泌交互，但观察性关联不能推出因果，也不能直接推论激素治疗可预防阿尔茨海默病。",
+      "category": "MEDICINE",
+      "tags": [
+        "阿尔茨海默病",
+        "流行病学",
+        "女性健康",
+        "APOE"
+      ],
+      "source_name": "JAMA Network Open",
+      "source_url": "https://jamanetwork.com/journals/jamanetworkopen/fullarticle/2858418",
+      "image_url": null,
+      "published_at": null,
+      "evidence": "moderate",
+      "extra": {
+        "publication_date": "2026-12-29",
+        "study_type": "两个独立观察性队列",
+        "doi": "10.1001/jamanetworkopen.2026.50783"
+      }
+    },
+    {
+      "title": "中国12月制造业PMI为49.5%，总产出扩张但新订单仍弱",
+      "summary": "统计局公布制造业PMI环比回升0.1个百分点至49.5%，生产指数51.2%，新订单49.3%；非制造业商务活动指数50.0%，综合PMI产出指数50.4%。大企业景气50.8%，中小企业分别48.1%和47.0%。",
+      "why_it_matters": "显示跨年经济总体产出有所扩张，但制造业需求及中小企业景气尚未形成同步复苏；后续观察新订单和企业盈利，而非仅看总量。",
+      "category": "MACRO",
+      "tags": [
+        "中国",
+        "PMI",
+        "制造业",
+        "需求"
+      ],
+      "source_name": "国家统计局",
+      "source_url": "https://www.stats.gov.cn/sj/zxfb/202612/t20261231_1966220.html",
+      "image_url": null,
+      "published_at": "2026-12-31T09:30:00+08:00",
+      "evidence": "strong",
+      "extra": {}
+    },
+    {
+      "title": "美国周度初请失业金升至18.8万人，续请人数小幅下降",
+      "summary": "截至12月26日一周，经季节调整的首次申领失业金人数18.8万，较修订后前周增加6000；4周平均18.625万。截至12月19日当周续请163.7万，减少1000。",
+      "why_it_matters": "初请小幅回升但续请未显著上升，尚不足以认定劳动市场趋势逆转；假期季节性可能影响周度数据，需结合后续非农数据。",
+      "category": "MACRO",
+      "tags": [
+        "美国",
+        "就业",
+        "利率",
+        "失业金"
+      ],
+      "source_name": "美国劳工部",
+      "source_url": "https://www.dol.gov/ui/data.pdf",
+      "image_url": null,
+      "published_at": "2026-12-31T08:30:00-05:00",
+      "evidence": "strong",
+      "extra": {
+        "notes": "劳工部当前周报PDF链接可能随下周更新，原始统计周与发布日期已标明。",
+        "source_archive_url": "https://www.dol.gov/index.php/newsroom/releases/?page=0"
+      }
+    },
+    {
+      "title": "中加贸易：部分农水产品暂停加征关税延长至2028年底",
+      "summary": "国务院关税税则委员会公告2026年第9号明确，2027年1月1日起至2028年12月31日继续不加征加拿大油渣饼、豌豆原100%附加关税，以及龙虾、蟹原25%附加关税；并停止对列明的部分虾、鱼、猪肉和海参等征收25%附加关税。",
+      "why_it_matters": "反映双边贸易关系阶段性调整，影响供应链价格和原产地采购；仅适用公告附件所列商品，不是取消全部对加关税。",
+      "category": "CHINA",
+      "tags": [
+        "关税",
+        "加拿大",
+        "贸易",
+        "农业"
+      ],
+      "source_name": "财政部 / 国务院关税税则委员会",
+      "source_url": "https://gss.mof.gov.cn/gzdt/zhengcefabu/202612/t20261231_4007735.htm",
+      "image_url": null,
+      "published_at": null,
+      "evidence": "strong",
+      "extra": {
+        "publication_date": "2026-12-31",
+        "effective_from": "2027-01-01",
+        "effective_to": "2028-12-31"
+      }
+    },
+    {
+      "title": "OpenVector 0.3.1：本地位图转矢量工具改善压缩噪声与曲线衔接",
+      "summary": "12月31日发布的版本改善JPEG噪声和渐变区分、颜色轮廓过渡，并修复编辑与导出一致性问题。提供Apple Silicon/Intel签名DMG、Linux及Windows包，CLI和Node API共用转换引擎。",
+      "why_it_matters": "对图标、手绘素材、旧照片边缘矢量化及离线制作有价值；Linux官方包要求glibc 2.39，老旧系统不宜直接假设兼容，作者测试也有明确未覆盖项。",
+      "category": "OPEN_SOURCE",
+      "tags": [
+        "Rust",
+        "矢量图",
+        "SVG",
+        "macOS",
+        "CLI"
+      ],
+      "source_name": "GitHub Release",
+      "source_url": "https://github.com/Microck/openvector/releases/tag/v0.3.1",
+      "image_url": null,
+      "published_at": null,
+      "evidence": "strong",
+      "extra": {
+        "publication_date": "2026-12-31",
+        "notes": "版本页报告CI和手工验证，未覆盖91份私有参考素材；不将作者测试视作独立性能评测。"
+      }
+    },
+    {
+      "title": "国产台式激光增强氟-19磁共振：特定样品实现大幅信号增强",
+      "summary": "中科院精密测量院报道，通过1.41T低场设备中的光化学超极化方法，在实验条件下氟-19波谱及成像信号相比分别增强9209倍、18630倍，并展示对氟苯酚类污染物的快速检测。",
+      "why_it_matters": "为便携式分析仪器和环境化学检测提供思路；是特定实验样品与增强方案，对普通临床MRI不宜直接外推。",
+      "category": "TECH",
+      "tags": [
+        "磁共振",
+        "高端仪器",
+        "化学分析",
+        "中国科研"
+      ],
+      "source_name": "中国科学院",
+      "source_url": "https://www.cas.cn/syky/202612/t20261228_5127471.shtml",
+      "image_url": null,
+      "published_at": null,
+      "evidence": "moderate",
+      "extra": {
+        "publication_date": "2026-12-30",
+        "notes": "研究机构披露实验结果；不等于低场设备已经全面替代高场设备。"
+      }
+    }
+  ]
+}
