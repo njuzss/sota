@@ -1,0 +1,394 @@
+{
+  "schema_version": 1,
+  "channel": "trending",
+  "date": "2027-01-01",
+  "generated_at": "2027-01-01T00:00:14.437Z",
+  "title": "Daily Trending Projects",
+  "summary": "新年首期聚焦本地视觉素材检索、可编辑的 GPU 创意工程与全双工多模态模型。GitHub 今日榜延续 Agent 技能与研究基础设施热度；Show HN 则出现多款小而精的离线语音、编码、建模和创意工具。13 项中2项持续热门再次入选，其余为最近七期未见的新发现。热度数字为本次公开榜单或原仓库快照，不等同实时精确24小时增速。",
+  "top_picks": [
+    "sunmodza/picgrep",
+    "shinyobjectz/raea",
+    "OpenBMB/MiniCPM-o"
+  ],
+  "items": [
+    {
+      "title": "sunmodza/picgrep",
+      "summary": "Rust 本地图像检索 CLI，将物体数量、位置、排除条件、OCR、CLIP 和相似照片查询组合起来；支持 macOS、Linux、Windows，以及本地 MCP。",
+      "why_it_matters": "适合在数千张相册、素材或截图里先筛选再交给 Agent，减少逐图上传及视觉上下文开销；模型需先下载，作者自测收益仍需自行验证。",
+      "category": "本地 AI / 图像搜索",
+      "tags": [
+        "Rust",
+        "CLI",
+        "MCP",
+        "OCR",
+        "相册"
+      ],
+      "source_name": "GitHub",
+      "source_url": "https://github.com/sunmodza/picgrep",
+      "image_url": null,
+      "published_at": null,
+      "evidence": "strong",
+      "extra": {
+        "repo": "sunmodza/picgrep",
+        "github_stars": 299,
+        "stars_growth": null,
+        "trend_signal": "Show HN 201分、39条评论；仓库299星。",
+        "language": "Rust",
+        "official_url": "https://github.com/sunmodza/picgrep",
+        "recommendation_type": "new_discovery",
+        "last_recommended_at": null,
+        "repeat_reason": null,
+        "trend_evidence_url": "https://news.ycombinator.com/item?id=51129845"
+      }
+    },
+    {
+      "title": "shinyobjectz/raea",
+      "summary": "本地 GPU 驱动的代码式视觉创作引擎，支持 TypeScript、Solid 与 Three.js，把视频、字幕、动画及交互场景放进可修改的工程。",
+      "why_it_matters": "比反复生成不可编辑的视频更适合 Agent 迭代精细剪辑、动态图形和演示；值得用同一段素材与现有 FFmpeg/Remotion 流程比较。",
+      "category": "创意工具",
+      "tags": [
+        "视频",
+        "动效",
+        "Agent",
+        "GPU",
+        "TypeScript"
+      ],
+      "source_name": "GitHub",
+      "source_url": "https://github.com/shinyobjectz/raea",
+      "image_url": null,
+      "published_at": null,
+      "evidence": "strong",
+      "extra": {
+        "repo": "shinyobjectz/raea",
+        "github_stars": 9372,
+        "stars_growth": "+430（Trending 今日）",
+        "trend_signal": "GitHub Trending 第7、今日新增430星；12月30日榜单快照7747星。",
+        "language": "TypeScript",
+        "official_url": "https://renderanything.ai",
+        "recommendation_type": "repeat_trending",
+        "last_recommended_at": "2026-12-30",
+        "repeat_reason": "本次榜单快照比上次增加1625星，且原仓库的文本选段和字幕联动能力与实际视频创作高度相关；不宣称今天新发布。",
+        "trend_evidence_url": "https://github.com/trending"
+      }
+    },
+    {
+      "title": "OpenBMB/MiniCPM-o",
+      "summary": "MiniCPM-o 5.5 开源实时多模态模型，35B 总参数、3B 激活 MoE，作者展示边听边看、边说话边调用工具的全双工交互。",
+      "why_it_matters": "值得研究离线语音视觉助手与 GUI 操控，尤其是持续多模态输入而不是单轮截图；不应把3B激活理解为仅需3B模型显存。",
+      "category": "AI / 多模态",
+      "tags": [
+        "语音",
+        "视觉",
+        "开源模型",
+        "Agent"
+      ],
+      "source_name": "GitHub",
+      "source_url": "https://github.com/OpenBMB/MiniCPM-o",
+      "image_url": null,
+      "published_at": null,
+      "evidence": "strong",
+      "extra": {
+        "repo": "OpenBMB/MiniCPM-o",
+        "github_stars": 27986,
+        "stars_growth": "+208（Trending 今日）",
+        "trend_signal": "12月29日官方开放权重及部署资料，今日上 GitHub Trending，新增208星。",
+        "language": "Python",
+        "official_url": "https://github.com/OpenBMB/MiniCPM-o",
+        "recommendation_type": "new_discovery",
+        "last_recommended_at": null,
+        "repeat_reason": null,
+        "trend_evidence_url": "https://github.com/trending"
+      }
+    },
+    {
+      "title": "firecrawl/firecrawl",
+      "summary": "为 Agent 提供网页搜索与结构化提取，官网仓库含本地单二进制、自托管服务与 SDK，支持将网页转成 Markdown 并通过 MCP 接入。",
+      "why_it_matters": "适合构建研究来源采集和可重复的阅读流程；本地版有独立价值，但不能保证所有网站可访问，也应尊重网站权限和服务条款。",
+      "category": "Agent / 数据采集",
+      "tags": [
+        "MCP",
+        "网页",
+        "Markdown",
+        "自托管"
+      ],
+      "source_name": "GitHub",
+      "source_url": "https://github.com/firecrawl/firecrawl",
+      "image_url": null,
+      "published_at": null,
+      "evidence": "strong",
+      "extra": {
+        "repo": "firecrawl/firecrawl",
+        "github_stars": 227236,
+        "stars_growth": "+1192（Trending 今日）",
+        "trend_signal": "GitHub Trending 第6、今日新增1192星；仓库文档可核实 Local 和自托管两种形态。",
+        "language": "TypeScript",
+        "official_url": "https://firecrawl.dev",
+        "recommendation_type": "new_discovery",
+        "last_recommended_at": null,
+        "repeat_reason": null,
+        "trend_evidence_url": "https://github.com/trending"
+      }
+    },
+    {
+      "title": "pgmesa/raxis",
+      "summary": "用较精简的 C++20 与 Python 绑定重建 PyTorch 的张量、算子和自动微分核心，支持 CPU 和 NVIDIA CUDA。",
+      "why_it_matters": "学习 TensorIterator、SIMD、归约、自微分的良好样本；作者明确不支持分布式、torch.compile 与半精度，不是生产 PyTorch 的完整替代。",
+      "category": "开发者工具 / ML",
+      "tags": [
+        "C++",
+        "Python",
+        "PyTorch",
+        "CUDA"
+      ],
+      "source_name": "GitHub",
+      "source_url": "https://github.com/pgmesa/raxis",
+      "image_url": null,
+      "published_at": null,
+      "evidence": "moderate",
+      "extra": {
+        "repo": "pgmesa/raxis",
+        "github_stars": 65,
+        "stars_growth": null,
+        "trend_signal": "Show HN 45分、2条评论；作者发文解释实现和明确边界。",
+        "language": "C++",
+        "official_url": "https://github.com/pgmesa/raxis",
+        "recommendation_type": "new_discovery",
+        "last_recommended_at": null,
+        "repeat_reason": null,
+        "trend_evidence_url": "https://news.ycombinator.com/item?id=51119028"
+      }
+    },
+    {
+      "title": "chuanqisun/warp-stt",
+      "summary": "浏览器中直接运行 WebAssembly 语音识别，配套16.92 MB Whistle 多语言模型与32 KB运行时，首次下载后可缓存离线使用。",
+      "why_it_matters": "适合做轻量网页录音和即时字幕原型；现有七种语言不含中文，作者速度自测不能直接外推到手机或其他硬件。",
+      "category": "语音 / Web",
+      "tags": [
+        "WASM",
+        "ASR",
+        "离线",
+        "浏览器"
+      ],
+      "source_name": "GitHub",
+      "source_url": "https://github.com/chuanqisun/warp-stt",
+      "image_url": null,
+      "published_at": null,
+      "evidence": "moderate",
+      "extra": {
+        "repo": "chuanqisun/warp-stt",
+        "github_stars": 5,
+        "stars_growth": null,
+        "trend_signal": "Show HN 15分、5条评论；官网 demo 可核实本地运行和模型体积。",
+        "language": null,
+        "official_url": "https://chuanqisun.github.io/warp-stt/",
+        "recommendation_type": "new_discovery",
+        "last_recommended_at": null,
+        "repeat_reason": null,
+        "trend_evidence_url": "https://news.ycombinator.com/item?id=51127639"
+      }
+    },
+    {
+      "title": "bytedance/deer-flow",
+      "summary": "开源长任务 Agent harness，将沙箱、记忆、工具、Skills、子 Agent 和消息入口组织进研究、代码及内容创作工作流。",
+      "why_it_matters": "可与已有研究室和长任务调度方案比较任务状态、失败恢复和工具隔离；成熟度和执行成本仍取决于接入模型及实际部署。",
+      "category": "Agent 框架",
+      "tags": [
+        "Harness",
+        "多Agent",
+        "研究",
+        "沙箱"
+      ],
+      "source_name": "GitHub",
+      "source_url": "https://github.com/bytedance/deer-flow",
+      "image_url": null,
+      "published_at": null,
+      "evidence": "strong",
+      "extra": {
+        "repo": "bytedance/deer-flow",
+        "github_stars": 88194,
+        "stars_growth": "+403（Trending 今日）",
+        "trend_signal": "GitHub Trending 第9、今日新增403星，仓库88,194星。",
+        "language": "Python",
+        "official_url": "https://deerflow.tech",
+        "recommendation_type": "new_discovery",
+        "last_recommended_at": null,
+        "repeat_reason": null,
+        "trend_evidence_url": "https://github.com/trending"
+      }
+    },
+    {
+      "title": "0x0funky/agent-sprite-forge",
+      "summary": "把角色、动作、地图等二维游戏资产制作封装为可用于编码 Agent 的 Skills，仓库还展示浏览器小游戏方向。",
+      "why_it_matters": "能用于桌面宠物、像素游戏和角色动作资产实验；实际跨动作一致性应以生成样片验收。",
+      "category": "创意工具 / Skills",
+      "tags": [
+        "像素画",
+        "游戏",
+        "Skills",
+        "桌宠"
+      ],
+      "source_name": "GitHub",
+      "source_url": "https://github.com/0x0funky/agent-sprite-forge",
+      "image_url": null,
+      "published_at": null,
+      "evidence": "strong",
+      "extra": {
+        "repo": "0x0funky/agent-sprite-forge",
+        "github_stars": 15832,
+        "stars_growth": "+1251（Trending 今日）",
+        "trend_signal": "GitHub Trending 第1、今日新增1251星；昨日榜单快照14735星。",
+        "language": "Python",
+        "official_url": "https://github.com/0x0funky/agent-sprite-forge",
+        "recommendation_type": "repeat_trending",
+        "last_recommended_at": "2026-12-31",
+        "repeat_reason": "连续榜首级热度仍在增长，最新榜单快照较昨日增加1097星；不将已有游戏能力当成当天新功能。",
+        "trend_evidence_url": "https://github.com/trending"
+      }
+    },
+    {
+      "title": "minimaxir/qoolr",
+      "summary": "Rust 实现的彩色视觉编码库，附 Python、JavaScript 和离线 Web 编解码，可定制色彩和形状。",
+      "why_it_matters": "作者称同面积文本容量约为普通 QR 十倍，并展示抗形变实验；适合离线小文件交换和创意图形，但普通扫码器无法识别，真实拍摄可靠性仍需复测。",
+      "category": "实验工具",
+      "tags": [
+        "视觉编码",
+        "Rust",
+        "Web",
+        "离线"
+      ],
+      "source_name": "GitHub",
+      "source_url": "https://github.com/minimaxir/qoolr",
+      "image_url": null,
+      "published_at": null,
+      "evidence": "moderate",
+      "extra": {
+        "repo": "minimaxir/qoolr",
+        "github_stars": 31,
+        "stars_growth": null,
+        "trend_signal": "Show HN 15分、9条评论；围绕编码容量和实际抗畸变有讨论。",
+        "language": "Rust",
+        "official_url": "https://qoolr.minimaxir.com",
+        "recommendation_type": "new_discovery",
+        "last_recommended_at": null,
+        "repeat_reason": null,
+        "trend_evidence_url": "https://news.ycombinator.com/item?id=51126393"
+      }
+    },
+    {
+      "title": "AdaShape",
+      "summary": "面向普通用户的参数化桌面 3D 建模器，0.4 Alpha 提供曲线、绘制截面、拉伸旋转、布尔运算、材质渲染及 3D 打印导出。",
+      "why_it_matters": "适合从 SVG 做实体道具、模型和产品图；Windows 11、Apple Silicon Mac 正在公开测试，Alpha 免费并不意味着正式版免费或开源。",
+      "category": "桌面工具 / 3D",
+      "tags": [
+        "CAD",
+        "macOS",
+        "Windows",
+        "3D打印"
+      ],
+      "source_name": "官网",
+      "source_url": "https://www.adashape.com/",
+      "image_url": null,
+      "published_at": null,
+      "evidence": "moderate",
+      "extra": {
+        "repo": null,
+        "github_stars": null,
+        "stars_growth": null,
+        "trend_signal": "0.4.0 发布获 Show HN 8分、3条评论；官方提供公开测试下载、演示和教程。",
+        "language": null,
+        "official_url": "https://www.adashape.com/",
+        "recommendation_type": "new_discovery",
+        "last_recommended_at": null,
+        "repeat_reason": null,
+        "trend_evidence_url": "https://news.ycombinator.com/item?id=51130642"
+      }
+    },
+    {
+      "title": "hatchet-dev/hatchet",
+      "summary": "以 Go 为核心的任务编排引擎，覆盖后台任务、事件驱动工作流与可持续执行，并提供多语言 SDK。",
+      "why_it_matters": "可用于对比 Agent 定时研究和任务系统的队列、并发、恢复机制，而不是再造一套轮询；引入前需评估部署和持久化成本。",
+      "category": "开发者工具 / 编排",
+      "tags": [
+        "Go",
+        "任务队列",
+        "DAG",
+        "Workflow"
+      ],
+      "source_name": "GitHub",
+      "source_url": "https://github.com/hatchet-dev/hatchet",
+      "image_url": null,
+      "published_at": null,
+      "evidence": "moderate",
+      "extra": {
+        "repo": "hatchet-dev/hatchet",
+        "github_stars": 8704,
+        "stars_growth": "+22（Trending 今日）",
+        "trend_signal": "GitHub Trending 第8、今日新增22星，热度增量有限但当前榜单具有持续工程价值。",
+        "language": "Go",
+        "official_url": "https://hatchet.run",
+        "recommendation_type": "new_discovery",
+        "last_recommended_at": null,
+        "repeat_reason": null,
+        "trend_evidence_url": "https://github.com/trending"
+      }
+    },
+    {
+      "title": "Kaiyao-Ge/vg-api",
+      "summary": "实验性 CPU/GPU 并行语言 VG，试图让编译器承担数据搬运、同步、内存布局及资源绑定等细节。",
+      "why_it_matters": "对研究跨 CPU/GPU 的计算和图形编程很有启发性；作者承认目前有的场景仍慢于 CUDA/Taichi，不是成熟替代品。",
+      "category": "实验开发工具",
+      "tags": [
+        "GPU",
+        "编译器",
+        "Vulkan",
+        "并行"
+      ],
+      "source_name": "GitHub",
+      "source_url": "https://github.com/Kaiyao-Ge/vg-api",
+      "image_url": null,
+      "published_at": null,
+      "evidence": "moderate",
+      "extra": {
+        "repo": "Kaiyao-Ge/vg-api",
+        "github_stars": 19,
+        "stars_growth": null,
+        "trend_signal": "Show HN 18分、2条评论；作者公开阐述编译器路线和性能局限。",
+        "language": null,
+        "official_url": "https://github.com/Kaiyao-Ge/vg-api",
+        "recommendation_type": "new_discovery",
+        "last_recommended_at": null,
+        "repeat_reason": null,
+        "trend_evidence_url": "https://news.ycombinator.com/item?id=51113247"
+      }
+    },
+    {
+      "title": "Foxmot",
+      "summary": "每天更新的小狐狸英文文字折叠谜题，玩家不断去掉单词，让剩余字母组合出目标词；提供屏幕阅读器、难度与本地进度。",
+      "why_it_matters": "一个极简而有创意的网页小游戏，适合借鉴每日谜题、轻互动故事和无障碍设计，非开源声明。",
+      "category": "趣味应用",
+      "tags": [
+        "Web",
+        "益智",
+        "设计",
+        "无障碍"
+      ],
+      "source_name": "官网",
+      "source_url": "https://foxmot.com/",
+      "image_url": null,
+      "published_at": null,
+      "evidence": "moderate",
+      "extra": {
+        "repo": null,
+        "github_stars": null,
+        "stars_growth": null,
+        "trend_signal": "Show HN 41分、17条评论；用户讨论谜题玩法和词典。",
+        "language": null,
+        "official_url": "https://foxmot.com/",
+        "recommendation_type": "new_discovery",
+        "last_recommended_at": null,
+        "repeat_reason": null,
+        "trend_evidence_url": "https://news.ycombinator.com/item?id=51103957"
+      }
+    }
+  ]
+}
