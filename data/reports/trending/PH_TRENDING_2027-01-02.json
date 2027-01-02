@@ -1,0 +1,314 @@
+{
+  "schema_version": 1,
+  "channel": "trending",
+  "date": "2027-01-02",
+  "generated_at": "2027-01-02T00:02:25.965Z",
+  "title": "Daily Trending Projects",
+  "summary": "本期聚焦本地开发接远端执行、编码技能评测和轻量工具，也收录了浏览器制图、全年计划与数学技能树。热度信号来自 GitHub Trending 日榜快照和 Show HN 发布，不等于独立核实的滚动 24 小时数据或长期采用。",
+  "top_picks": [
+    "calebj0seph/yonder",
+    "t8y2/motty",
+    "NVIDIA/SkillEvaluator"
+  ],
+  "items": [
+    {
+      "title": "calebj0seph/yonder",
+      "summary": "通过 SSH 把本地编辑实时同步到开发机，在远端执行命令前等待最新修改同步。",
+      "why_it_matters": "适合本地编辑、远端编译的工作流；先用测试仓库确认忽略目录与删除行为。",
+      "category": "远程开发",
+      "tags": [
+        "远程开发"
+      ],
+      "source_name": "GitHub",
+      "source_url": "https://github.com/calebj0seph/yonder",
+      "image_url": null,
+      "published_at": null,
+      "evidence": null,
+      "extra": {
+        "repo": "calebj0seph/yonder",
+        "official_url": "https://github.com/calebj0seph/yonder",
+        "language": null,
+        "github_stars": null,
+        "stars_growth": null,
+        "trend_source_url": "https://news.ycombinator.com/item?id=51148930",
+        "trend_signal": "近期在 Show HN 发布或展示，有公开社区讨论，不代表长期采用。",
+        "recommendation_type": "new_discovery"
+      }
+    },
+    {
+      "title": "t8y2/motty",
+      "summary": "把 SSH、SFTP、VNC、RDP 与端口转发放到同一个原生桌面窗口。",
+      "why_it_matters": "如果经常跨系统维护开发机，可以少切几个应用；先看目标系统与凭证管理方式。",
+      "category": "桌面 / 远程会话",
+      "tags": [
+        "桌面",
+        "远程会话"
+      ],
+      "source_name": "GitHub",
+      "source_url": "https://github.com/t8y2/motty",
+      "image_url": null,
+      "published_at": null,
+      "evidence": null,
+      "extra": {
+        "repo": "t8y2/motty",
+        "official_url": "https://github.com/t8y2/motty",
+        "language": "Go",
+        "github_stars": 6880,
+        "stars_growth": "+160（GitHub Trending 日榜快照）",
+        "trend_source_url": "https://github.com/trending",
+        "trend_signal": "GitHub Trending 当次日榜有星标关注，非精确滚动 24 小时指标。",
+        "recommendation_type": "new_discovery"
+      }
+    },
+    {
+      "title": "NVIDIA/SkillEvaluator",
+      "summary": "把兼容性、规则检查和真实 Agent 试跑组合成技能评测，并提供可复用的 CI 模板。",
+      "why_it_matters": "值得比较同一批任务在有无技能时的实际分数，而不只检查技能说明格式。",
+      "category": "Agent Skills / 评测",
+      "tags": [
+        "Agent Skills",
+        "评测"
+      ],
+      "source_name": "GitHub",
+      "source_url": "https://github.com/NVIDIA/SkillEvaluator",
+      "image_url": null,
+      "published_at": null,
+      "evidence": null,
+      "extra": {
+        "repo": "NVIDIA/SkillEvaluator",
+        "official_url": "https://github.com/NVIDIA/SkillEvaluator",
+        "language": "Python",
+        "github_stars": 5824,
+        "stars_growth": "+153（GitHub Trending 日榜快照）",
+        "trend_source_url": "https://github.com/trending",
+        "trend_signal": "GitHub Trending 当次日榜有星标关注，非精确滚动 24 小时指标。",
+        "recommendation_type": "new_discovery"
+      }
+    },
+    {
+      "title": "sutharjay1/porthog",
+      "summary": "查看本机监听端口、占用进程与内存。",
+      "why_it_matters": "本地服务启动提示端口冲突时，可先找出具体进程，不必交替试端口。",
+      "category": "开发工具",
+      "tags": [
+        "开发工具"
+      ],
+      "source_name": "GitHub",
+      "source_url": "https://github.com/sutharjay1/porthog",
+      "image_url": null,
+      "published_at": null,
+      "evidence": null,
+      "extra": {
+        "repo": "sutharjay1/porthog",
+        "official_url": "https://github.com/sutharjay1/porthog",
+        "language": null,
+        "github_stars": null,
+        "stars_growth": null,
+        "trend_source_url": "https://news.ycombinator.com/item?id=51145950",
+        "trend_signal": "近期在 Show HN 发布或展示，有公开社区讨论，不代表长期采用。",
+        "recommendation_type": "new_discovery"
+      }
+    },
+    {
+      "title": "VectorRabbit",
+      "summary": "将位图转换成可编辑的 SVG，直接运行在浏览器里。",
+      "why_it_matters": "可先用低色数图标试路径质量，复杂照片仍可能产生过多节点。",
+      "category": "浏览器 / 图形",
+      "tags": [
+        "浏览器",
+        "图形"
+      ],
+      "source_name": "官网",
+      "source_url": "https://off-by-some.github.io/VectorRabbit/",
+      "image_url": null,
+      "published_at": null,
+      "evidence": null,
+      "extra": {
+        "repo": null,
+        "official_url": "https://off-by-some.github.io/VectorRabbit/",
+        "language": null,
+        "github_stars": null,
+        "stars_growth": null,
+        "trend_source_url": "https://news.ycombinator.com/item?id=51141609",
+        "trend_signal": "近期在 Show HN 发布或展示，有公开社区讨论，不代表长期采用。",
+        "recommendation_type": "new_discovery"
+      }
+    },
+    {
+      "title": "ianchitdas/Cadence",
+      "summary": "本地年计划表，将十二个月排进一张不需滚动的墙历式网格。",
+      "why_it_matters": "适合看假期、交付日期和长期计划是否挤在同一段，而不是做全天候任务管理。",
+      "category": "Windows / 日程",
+      "tags": [
+        "Windows",
+        "日程"
+      ],
+      "source_name": "GitHub",
+      "source_url": "https://github.com/ianchitdas/Cadence",
+      "image_url": null,
+      "published_at": null,
+      "evidence": null,
+      "extra": {
+        "repo": "ianchitdas/Cadence",
+        "official_url": "https://github.com/ianchitdas/Cadence",
+        "language": null,
+        "github_stars": null,
+        "stars_growth": null,
+        "trend_source_url": "https://news.ycombinator.com/item?id=51145206",
+        "trend_signal": "近期在 Show HN 发布或展示，有公开社区讨论，不代表长期采用。",
+        "recommendation_type": "new_discovery"
+      }
+    },
+    {
+      "title": "PhotoBomb3D",
+      "summary": "把图片排成可打印、折叠的立方体纸模。",
+      "why_it_matters": "适合用原创照片或图案做小手工；先用普通纸确认比例和折线。",
+      "category": "创意 / 纸模型",
+      "tags": [
+        "创意",
+        "纸模型"
+      ],
+      "source_name": "官网",
+      "source_url": "https://henrygetz.github.io/PhotoBomb3D/",
+      "image_url": null,
+      "published_at": null,
+      "evidence": null,
+      "extra": {
+        "repo": null,
+        "official_url": "https://henrygetz.github.io/PhotoBomb3D/",
+        "language": null,
+        "github_stars": null,
+        "stars_growth": null,
+        "trend_source_url": "https://news.ycombinator.com/item?id=51143447",
+        "trend_signal": "近期在 Show HN 发布或展示，有公开社区讨论，不代表长期采用。",
+        "recommendation_type": "new_discovery"
+      }
+    },
+    {
+      "title": "Math Skill Trees",
+      "summary": "把数学技能整理成可探索的技能树。",
+      "why_it_matters": "可以顺着前置知识找学习缺口，图谱不能替代做题和反馈。",
+      "category": "数学教育",
+      "tags": [
+        "数学教育"
+      ],
+      "source_name": "官网",
+      "source_url": "https://mathy.game/skill-trees",
+      "image_url": null,
+      "published_at": null,
+      "evidence": null,
+      "extra": {
+        "repo": null,
+        "official_url": "https://mathy.game/skill-trees",
+        "language": null,
+        "github_stars": null,
+        "stars_growth": null,
+        "trend_source_url": "https://news.ycombinator.com/item?id=51152027",
+        "trend_signal": "近期在 Show HN 发布或展示，有公开社区讨论，不代表长期采用。",
+        "recommendation_type": "new_discovery"
+      }
+    },
+    {
+      "title": "Big Wide",
+      "summary": "尝试在 RSS 阅读与个人发布的基础上加入互动。",
+      "why_it_matters": "适合想了解开放订阅生态如何承载讨论的人；先查看回复的公开范围。",
+      "category": "RSS / 社区",
+      "tags": [
+        "RSS",
+        "社区"
+      ],
+      "source_name": "官网",
+      "source_url": "https://bigwide.net/",
+      "image_url": null,
+      "published_at": null,
+      "evidence": null,
+      "extra": {
+        "repo": null,
+        "official_url": "https://bigwide.net/",
+        "language": null,
+        "github_stars": null,
+        "stars_growth": null,
+        "trend_source_url": "https://news.ycombinator.com/item?id=51135410",
+        "trend_signal": "近期在 Show HN 发布或展示，有公开社区讨论，不代表长期采用。",
+        "recommendation_type": "new_discovery"
+      }
+    },
+    {
+      "title": "molarmuaz/SkillForum",
+      "summary": "自托管的操作知识登记和检索工具，底层用 SQLite，提供面向 Agent 的接口。",
+      "why_it_matters": "可用虚构案例验证跨会话能否找回既定流程，并检查如何处理错误条目。",
+      "category": "Agent / 知识库",
+      "tags": [
+        "Agent",
+        "知识库"
+      ],
+      "source_name": "GitHub",
+      "source_url": "https://github.com/molarmuaz/SkillForum",
+      "image_url": null,
+      "published_at": null,
+      "evidence": null,
+      "extra": {
+        "repo": "molarmuaz/SkillForum",
+        "official_url": "https://github.com/molarmuaz/SkillForum",
+        "language": null,
+        "github_stars": null,
+        "stars_growth": null,
+        "trend_source_url": "https://news.ycombinator.com/item?id=51150679",
+        "trend_signal": "近期在 Show HN 发布或展示，有公开社区讨论，不代表长期采用。",
+        "recommendation_type": "new_discovery"
+      }
+    },
+    {
+      "title": "DavidHDev/react-bits",
+      "summary": "为 React 或 Next.js 提供可定制的动画组件集合。",
+      "why_it_matters": "可给页面原型快速加动效；上线前检查低性能设备和减少动态效果设置。",
+      "category": "前端 / 动效",
+      "tags": [
+        "前端",
+        "动效"
+      ],
+      "source_name": "GitHub",
+      "source_url": "https://github.com/DavidHDev/react-bits",
+      "image_url": null,
+      "published_at": null,
+      "evidence": null,
+      "extra": {
+        "repo": "DavidHDev/react-bits",
+        "official_url": "https://github.com/DavidHDev/react-bits",
+        "language": "JavaScript",
+        "github_stars": 56638,
+        "stars_growth": "+374（GitHub Trending 日榜快照）",
+        "trend_source_url": "https://github.com/trending",
+        "trend_signal": "GitHub Trending 当次日榜有星标关注，非精确滚动 24 小时指标。",
+        "recommendation_type": "new_discovery"
+      }
+    },
+    {
+      "title": "firecrawl/firecrawl",
+      "summary": "面向 Agent 的网页抓取与结构化内容提取工具。",
+      "why_it_matters": "可用获授权页面实测正文抽取质量，注意请求权限和站点规则。",
+      "category": "Agent / 网页数据",
+      "tags": [
+        "Agent",
+        "网页数据"
+      ],
+      "source_name": "GitHub",
+      "source_url": "https://github.com/firecrawl/firecrawl",
+      "image_url": null,
+      "published_at": null,
+      "evidence": null,
+      "extra": {
+        "repo": "firecrawl/firecrawl",
+        "official_url": "https://github.com/firecrawl/firecrawl",
+        "language": "TypeScript",
+        "github_stars": 228291,
+        "stars_growth": "+912（GitHub Trending 日榜快照）",
+        "trend_source_url": "https://github.com/trending",
+        "trend_signal": "GitHub Trending 当次日榜有星标关注，非精确滚动 24 小时指标。",
+        "recommendation_type": "continued_trending",
+        "last_recommended_at": "2027-01-01",
+        "repeat_reason": "虽昨日入选，本次日榜仍显示明显星标信号。建议以同一批授权页面比较抽取质量，而非只看能否返回正文。"
+      }
+    }
+  ]
+}
