@@ -1,0 +1,257 @@
+{
+  "schema_version": 1,
+  "channel": "frontier",
+  "date": "2027-01-02",
+  "generated_at": "2027-01-02T00:03:38.772Z",
+  "title": "每日前沿简报",
+  "summary": "今日重点是编码智能体从失败现场恢复、机器人自主改进的能力回退，以及可维护的项目知识与Agent权限。医学方面，FDA更新药物安全信号，国内四中心研究验证了心脏MRI的增量预测价值；社保基金新规和美国精炼铜关税已生效。开源项目聚焦Agent技能工程和远程开发。",
+  "items": [
+    {
+      "title": "SWE-Steer：编码 Agent 从真实失败现场恢复，用户反馈价值远超盲目重试",
+      "summary": "164个任务取自82次真实长程编程失败，覆盖13个模型、6种Agent框架。作者在Claude Code中测得无引导纠错成功率4.9%—38.8%，GPT-6.1 Sol修复自身失败仅9.5%；给出具体行为差异后，各模型提升27.4—43.8个百分点，最高降低57%中位token消耗。",
+      "why_it_matters": "长任务暂停后，明确错误现象和预期行为往往比重复一句“继续”有效；结果来自该基准，不能直接推广到所有仓库。",
+      "category": "AI",
+      "tags": [
+        "Coding Agent",
+        "SWE-Steer",
+        "故障恢复"
+      ],
+      "source_name": "arXiv 预印本",
+      "source_url": "https://arxiv.org/abs/2612.50907",
+      "image_url": null,
+      "published_at": "2026-12-31T17:04:37Z",
+      "evidence": "moderate",
+      "extra": {}
+    },
+    {
+      "title": "Physical RSI Gym：机器人递归自我改进频繁出现能力回退",
+      "summary": "研究在统一框架中比较7种物理自我改进方法和3类机器人基准。作者发现66.7%的多轮更新轨迹发生性能回退；跨任务遗忘出现频率约为过拟合的2.6倍，积极迁移的初始优势在83.0%的案例中逐渐缩小。",
+      "why_it_matters": "区分一项操作练得更好和持续积累通用能力；启发式学习与机器人智能体需要冻结测试、跨任务迁移和回归验证。",
+      "category": "AI",
+      "tags": [
+        "具身智能",
+        "递归自我改进",
+        "评测"
+      ],
+      "source_name": "arXiv 预印本",
+      "source_url": "https://arxiv.org/abs/2612.50975",
+      "image_url": null,
+      "published_at": "2026-12-31T17:39:32Z",
+      "evidence": "moderate",
+      "extra": {}
+    },
+    {
+      "title": "Context Inheritance：强模型留下项目上下文，小模型更受益",
+      "summary": "论文提出让项目上下文随Git版本维护，预注册实验中，小型本地执行模型读取强模型编写的上下文后定位成功率提升26个百分点，而读取自身编写的上下文未见提升。前沿模型从自身失败中吸取教训的结果经多重比较校正未达显著。",
+      "why_it_matters": "支持将经过验证的项目约束和故障知识沉淀到可选择读取的文档，而不是每次继承完整冗长会话；实验覆盖仍有限。",
+      "category": "AI",
+      "tags": [
+        "仓库知识",
+        "AGENTS.md",
+        "上下文工程"
+      ],
+      "source_name": "arXiv / AgenticDev 2026",
+      "source_url": "https://arxiv.org/abs/2612.49326",
+      "image_url": null,
+      "published_at": "2026-12-29T06:48:11Z",
+      "evidence": "moderate",
+      "extra": {}
+    },
+    {
+      "title": "EarliestBlame：让 Agent 在失去低权限路径前就发现错误",
+      "summary": "研究模拟41种仅需汇总值的工作流，6个模型中4个至少22次先销毁数据源才保存汇总。作者按最早造成不必要敏感访问的动作训练模型，173个任务上Qwen2.5-14B相对基线提升9.8个百分点，Ministral-3-8B下降1.2个百分点。",
+      "why_it_matters": "最小权限不只是禁止最后一次读取，还需要保证操作顺序；这是模拟任务结果，尚不能证明真实企业环境的安全性。",
+      "category": "AI",
+      "tags": [
+        "Agent安全",
+        "最小权限",
+        "工具调用"
+      ],
+      "source_name": "arXiv 预印本",
+      "source_url": "https://arxiv.org/abs/2612.50914",
+      "image_url": null,
+      "published_at": "2026-12-31T17:07:14Z",
+      "evidence": "moderate",
+      "extra": {}
+    },
+    {
+      "title": "FDA药品安全监测：多种抗癌双特异性抗体出现间质性肺病待核信号",
+      "summary": "FDA在12月31日公布2026年第三季度AEMS安全信号，包含多种双特异性抗体的间质性肺病、CDK4/6抑制剂的进行性多灶性白质脑病、CGRP拮抗剂的感染与骨折，以及基因治疗产品的恶性肿瘤信号。监管机构仍在评估，多数并非确立因果关系或新禁忌。",
+      "why_it_matters": "上市后大规模监测可以发现临床试验未能确认的罕见风险，应看进一步证据及标签变化而非据此自行停药。",
+      "category": "MEDICINE",
+      "tags": [
+        "FDA",
+        "药物警戒",
+        "肿瘤免疫治疗"
+      ],
+      "source_name": "FDA AEMS",
+      "source_url": "https://www.fda.gov/drugs/fda-adverse-event-monitoring-system-aems/july-september-2026-new-safety-information-or-potential-signals-serious-risks-identified-fda-adverse",
+      "image_url": null,
+      "published_at": null,
+      "evidence": "moderate",
+      "extra": {
+        "published_date": "2026-12-31",
+        "notes": "官方潜在风险信号，证据等级不代表已确认药物造成不良事件。"
+      }
+    },
+    {
+      "title": "中国四中心研究：AI量化心肌梗死形态提供额外预后信息",
+      "summary": "研究纳入2017—2023年心肌梗死接受再灌注并做增强心脏MRI的1118名建模患者和893名独立验证患者。三个形态指标与主要心血管不良事件相关，加入传统变量后独立验证队列C指数提升0.103（95% CI 0.065—0.140）。",
+      "why_it_matters": "外部验证较单中心模型更可信，可能改进风险分层；这是预测研究，尚未证明AI指导治疗会降低事件率。",
+      "category": "MEDICINE",
+      "tags": [
+        "心血管",
+        "MRI",
+        "深度学习"
+      ],
+      "source_name": "JAMA Cardiology",
+      "source_url": "https://cdn.jamanetwork.com/article-minimal/2858514",
+      "image_url": null,
+      "published_at": null,
+      "evidence": "moderate",
+      "extra": {
+        "published_date": "2026-12-30"
+      }
+    },
+    {
+      "title": "全国社保基金境内投资新规正式施行，拓展长期资金工具箱",
+      "summary": "财政部、人社部第117号令自2027年1月1日起执行，增加存托凭证、基础设施公募REITs以及多种套保工具，并拓宽直接投资范围。境内外合并口径下，存款及利率类产品至少40%，信用固收、二级市场权益和直接股权分别不超过20%、40%、30%。",
+      "why_it_matters": "监管明确长周期考核与分散风险，也扩大资产配置灵活性，但比例上限不等于立即增仓或资金流入规模。",
+      "category": "MACRO",
+      "tags": [
+        "中国",
+        "社保基金",
+        "长期资金"
+      ],
+      "source_name": "财政部政策解读",
+      "source_url": "https://bgt.mof.gov.cn/zhuantilanmu/rdwyh/czyw/202612/t20261207_4006053.htm",
+      "image_url": null,
+      "published_at": null,
+      "evidence": "strong",
+      "extra": {
+        "published_date": "2026-12-07",
+        "effective_date": "2027-01-01",
+        "reason": "生效节点"
+      }
+    },
+    {
+      "title": "美国对精炼铜新增15%进口关税已生效",
+      "summary": "12月30日总统公告明确，从美国东部时间1月1日00:01起对列明的精炼铜产品征收15%进口税，2028年起将提高至30%，除非另行调整。范围以公告及税则附件为准。",
+      "why_it_matters": "铜是电力、电网和数据中心扩建的重要投入；需关注美国与国际铜价差、贸易流重新配置和实际成本传导，而非把税率直接等同商品涨幅。",
+      "category": "MACRO",
+      "tags": [
+        "铜",
+        "关税",
+        "AI基础设施"
+      ],
+      "source_name": "美国白宫总统公告",
+      "source_url": "https://www.whitehouse.gov/presidential-actions/2026/12/further-strengthening-actions-taken-to-adjust-imports-of-copper-into-the-united-states/?mod=livecoverage_web",
+      "image_url": null,
+      "published_at": null,
+      "evidence": "strong",
+      "extra": {
+        "published_date": "2026-12-30",
+        "effective_date": "2027-01-01"
+      }
+    },
+    {
+      "title": "国产卫星海面风场融合：0.125°、3小时的全球观测产品",
+      "summary": "中科院南海海洋所融合HY-2、FY-3及星载GNSS-R风观测，生成全球0.125度、3小时分辨率海面风场。约14.7万浮标匹配样本中，作者报告风速RMSE 1.0m/s、风向13.16°，并用台风个例展示眼墙梯度。",
+      "why_it_matters": "国产多源遥感结合高分辨率融合可为极端天气监测提供基础；个例和历史验证不等于预报业务已经部署。",
+      "category": "CHINA",
+      "tags": [
+        "国产卫星",
+        "海洋",
+        "气象"
+      ],
+      "source_name": "中国科学院南海海洋研究所",
+      "source_url": "https://www.cas.cn/syky/202612/t20261223_5127063.shtml",
+      "image_url": null,
+      "published_at": null,
+      "evidence": "moderate",
+      "extra": {
+        "published_date": "2026-12-31"
+      }
+    },
+    {
+      "title": "大豆SM1天然变异：有望同步改善蛋白数量和营养品质",
+      "summary": "华南植物园利用438份大豆种质关联分析发现SM1候选基因，结合敲除、过表达及转基因回补显示，增强SM1表达可提高蛋氨酸与总蛋白含量而未观察到含油量下降。成果发表于Plant Biotechnology Journal。",
+      "why_it_matters": "在实验条件下缓解蛋白与油脂的传统育种权衡，仍需多地区田间试验和品种稳定性、产量验证。",
+      "category": "CHINA",
+      "tags": [
+        "育种",
+        "植物蛋白",
+        "生物技术"
+      ],
+      "source_name": "中国科学院华南植物园",
+      "source_url": "https://www.cas.cn/syky/202612/t20261216_5126589.shtml",
+      "image_url": null,
+      "published_at": null,
+      "evidence": "moderate",
+      "extra": {
+        "published_date": "2026-12-31"
+      }
+    },
+    {
+      "title": "600毫米级光栅：精密波前测量尝试逐像素匹配解调",
+      "summary": "上海光机所团队分析大口径光栅波长调谐干涉的频率失配，既有方法在600毫米光栅测试中难以获得全视场结果。研究提出全场频率重建、逐像素匹配滤波方法，实验报告测量稳定性与重复性改善，成果发表于Optics Express。",
+      "why_it_matters": "精密光学检测是高端光学系统的基础环节；这不是EUV光刻机整机或曝光性能突破。",
+      "category": "TECH",
+      "tags": [
+        "光学计量",
+        "衍射光栅",
+        "精密制造"
+      ],
+      "source_name": "中国科学院上海光学精密机械研究所",
+      "source_url": "https://www.cas.cn/syky/202612/t20261228_5127473.shtml",
+      "image_url": null,
+      "published_at": null,
+      "evidence": "moderate",
+      "extra": {
+        "published_date": "2026-12-29"
+      }
+    },
+    {
+      "title": "NVIDIA SkillEvaluator：为Agent Skills建立分层评估和CI质量门槛",
+      "summary": "开源框架将检查分为静态质量与安全、语义重复检测、真实Agent运行三层，并提供GitHub/GitLab模板。单独静态质量打分可无密钥运行；完整安全及真实评估仍依赖扫描工具、模型和沙箱。GitHub Trending本轮显示153 stars today。",
+      "why_it_matters": "对于维护大量Skills的团队，可以把可加载性、安全和实际任务收益分开验证，避免仅检查格式就判断能力有效。",
+      "category": "OPEN_SOURCE",
+      "tags": [
+        "Skills",
+        "CI",
+        "Agent评价"
+      ],
+      "source_name": "NVIDIA / GitHub",
+      "source_url": "https://github.com/NVIDIA/SkillEvaluator",
+      "image_url": null,
+      "published_at": null,
+      "evidence": "moderate",
+      "extra": {
+        "trend_source": "https://github.com/trending",
+        "stars_today": 153,
+        "notes": "热度快照，不是首次发布；实际模型评估需单独验证。"
+      }
+    },
+    {
+      "title": "Motty：将SSH、SFTP与远程桌面汇入原生客户端",
+      "summary": "GitHub Trending本轮显示160 stars today。Go原生桌面客户端支持SSH、SFTP、端口转发与VNC/RDP，并集成AI助手及MCP，终端标签可分组、拆分及移动，另支持Docker浏览器模式。",
+      "why_it_matters": "面向多机器开发与远程运维的统一交互值得试用；实际内网兼容、认证安全及离线部署需另行验证。",
+      "category": "OPEN_SOURCE",
+      "tags": [
+        "SSH",
+        "SFTP",
+        "远程桌面"
+      ],
+      "source_name": "Motty / GitHub",
+      "source_url": "https://github.com/t8y2/motty",
+      "image_url": null,
+      "published_at": null,
+      "evidence": "moderate",
+      "extra": {
+        "trend_source": "https://github.com/trending",
+        "stars_today": 160,
+        "notes": "现有项目今日热度，非首次发布。"
+      }
+    }
+  ]
+}
